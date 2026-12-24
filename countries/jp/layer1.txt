@@ -1,0 +1,144 @@
+@ r0 | 0.000 0.320 0.150 | 18 | roofs and upper walls
+二階から目薬 | a man leans from an upper window and drips eye drops from a small bottle down to a man far below with his face up
+壁に耳あり障子に目あり | big human ears grow from a plaster wall and many eyes look through the holes of a paper screen at two whispering men
+風が吹けば桶屋が儲かる | wind blows hats and dust over a roof while a happy cooper on the ridge stacks wooden tubs and counts coins
+鳶が鷹を生む | in a nest on a roof ridge a plain brown kite looks amazed at a splendid young hawk that hatches from its egg
+雨垂れ石を穿つ | drops from the eaves fall in one line and have drilled a deep round hole in a big stone, a boy looks through the hole
+軒を貸して母屋を取られる | a guest with his bundles sits in the best room while the master of the house shivers outside under the eaves
+@ r1 | 0.000 0.460 0.150 | 27 | roofs and upper walls
+猫の額 | on a roof a cat with a tiny vegetable garden and a mini fence planted on its forehead, a gnome-sized farmer hoes there
+高みの見物 | three men sit on a roof ridge with sake and snacks and calmly watch the quarrel in the street below
+はしごを外される | a man stands helpless on a high roof while his friends run away below with the ladder
+梨のつぶて | a man in an upper window throws a pear with a letter tied to it over a wall and waits with his hand behind his ear
+箱入り娘 | a girl in a fine kimono sits in a big open wooden box in an upper window while her father guards the lid
+大黒柱 | a father in work clothes stands in the open front of a house as its main post and holds the whole roof on his head
+@ w2 | 0.745 0.450 0.153 | 26 | water and its banks
+河童の川流れ | a green river sprite with a dish on its head is swept away on its back by the river and waves its webbed hands
+立つ鳥跡を濁さず | a white heron with an apron sweeps the riverbank clean with a broom before it flies away, the water is clear as glass
+背水の陣 | a small samurai band with spears stands with its heels at the very edge of the river and water behind it
+渡りに船 | a traveller stands at the river with his sandals in his hand just as an empty boat with a smiling boatman glides up
+乗りかかった船 | a man has one foot on the bank and one in a departing boat and his legs stretch wide apart
+船頭多くして船山に上る | six boatmen with poles all shout different orders and their boat sits high on top of a rock by the shore
+@ w3 | 0.875 0.170 0.129 | 13 | water and its banks
+逃がした魚は大きい | a sad angler spreads his arms wide while a tiny fish jumps back in the water and its shadow is as big as a whale
+水と油 | a man in blue made of water and a man in yellow oily robes sit back to back in one boat and row in opposite directions
+魚心あれば水心 | a fish leaps from the river and offers a flower, and a hand of water rises to take it
+水を得た魚 | a big fish in a kimono dives from a bucket into the river and turns a somersault with joy
+濡れ手で粟 | a man dips wet hands in a tub of millet at the riverside and lifts them out thick with golden grain
+まな板の鯉 | a big carp lies calm on a cutting board on the bank while a cook sharpens his knife beside it
+@ w4 | 0.840 0.550 0.162 | 31 | water and its banks
+鯖を読む | a fishmonger at his boat counts mackerel very fast on his fingers and hides three of them behind his back
+@ k5 | 0.545 0.010 0.150 | 27 | the sky
+雲をつかむような話 | a man on a tall ladder grabs at a white cloud with both hands and it slips through his fingers
+飛ぶ鳥を落とす勢い | a proud lord on a mound puffs his cheeks and birds in the sky above tumble from his breath
+天に唾する | a man leans back and spits straight up at the sky, and the drops fall back on his own face
+足元から鳥が立つ | a big pheasant bursts up right between the feet of a man on a hilltop and lifts him in the air
+雷が落ちる | an angry father in thunder god's drums sits on a dark cloud and hurls a zigzag bolt at two naughty boys
+@ f6 | 0.000 0.120 0.130 | 13 | fields and hills in the distance
+朱に交われば赤くなる | a man in white walks into a group of people painted all in red and is already half red himself
+実るほど頭を垂れる稲穂かな | an old wise farmer bows deeply before a rice field whose heavy golden ears bow back at him
+蒔かぬ種は生えぬ | a lazy farmer waits before a bare field with a full seed bag at his feet, next to his neighbour's green field
+我田引水 | a sly farmer digs a ditch that leads all the water to his own rice field while his neighbour's field is dry
+桃栗三年柿八年 | a man with a very long beard sits and waits before a persimmon seedling, beside small peach and chestnut trees with fruit
+青は藍より出でて藍より青し | an old dyer in a pale blue robe bows to his young pupil, whose robe from the same indigo tub is far deeper blue
+@ f7 | 0.120 0.140 0.130 | 13 | fields and hills in the distance
+大山鳴動して鼠一匹 | a whole hill shakes and smokes, people run away, and one small mouse walks out of a hole
+柳の下にいつも泥鰌はいない | a man with a net waits under a willow by a field ditch where one empty puddle is left, a loach laughs from the next ditch
+山椒は小粒でもぴりりと辛い | a giant wrestler bites one tiny green pepper berry, and flames and tears burst from his face
+@ g8 | 0.495 0.370 0.146 | 21 | open ground between the scenes that are already there
+猫に小判 | a man lays shining oval gold coins before a cat, and the cat yawns and turns its back on them
+馬の耳に念仏 | a monk with prayer beads chants into the long ear of a bored horse that chews hay
+花より団子 | under a blossoming cherry branch a man turns his back to the flowers and stuffs his mouth with dumplings on sticks
+犬も歩けば棒に当たる | a dog trots along the road and bumps its nose straight into an upright wooden pole
+猿も木から落ちる | a surprised monkey falls upside down out of a pine tree while other monkeys on the branch cover their eyes
+石の上にも三年 | a bearded man sits with crossed legs on a bare rock, his robe covered with moss and a bird's nest on his head
+@ g9 | 0.480 0.510 0.158 | 29 | open ground between the scenes that are already there
+出る杭は打たれる | in a row of low wooden stakes one stake stands taller, and a man swings a big mallet down on it
+転ばぬ先の杖 | a careful young man walks with six walking sticks at once on a perfectly flat road
+七転び八起き | a man rises again with raised fists behind a row of seven round marks where he fell in the dust, beside a red round roly-poly daruma doll
+泣きっ面に蜂 | a weeping boy with a bump on his head is stung on the cheek by a big wasp
+目の上のたんこぶ | a man squints up at a huge round lump that grows right above his eye and blocks his view
+鬼に金棒 | a big red horned ogre in a tiger-skin loincloth and coat proudly receives a giant iron club with studs
+@ g11 | 0.625 0.640 0.169 | 35 | open ground between the scenes that are already there
+蛙の子は蛙 | a fat father frog in a striped kimono leads a row of small frogs in the same striped kimonos
+蛇に睨まれた蛙 | a big snake stares at a frog that stands stiff as a statue, with sweat drops on its forehead
+藪をつついて蛇を出す | a man pokes a bush with a long stick and a long angry snake shoots out at his face
+蛇足 | a painter adds four neat little legs in straw sandals to the picture of a snake on a sheet of paper, and his friends laugh
+虎の威を借る狐 | a small fox walks with its nose in the air right before a huge tiger while hares and deer bow down in fear
+狐の嫁入り | foxes in wedding kimonos walk in a line with paper umbrellas through a shower of rain in bright sunshine
+@ g12 | 0.435 0.660 0.171 | 36 | open ground between the scenes that are already there
+狐につままれる | a fox pinches the cheek of a dazed man who holds a handful of leaves where his money was
+捕らぬ狸の皮算用 | a hunter counts coins on an abacus and points at empty fur stretchers while a live fat raccoon dog watches from behind a tree
+狸寝入り | a raccoon dog lies under a quilt with one eye open and pretends to snore while a woman shakes a broom at it
+飼い犬に手を噛まれる | a small pet dog with a ribbon bites the sleeve and hand of its shocked master who holds out a bowl
+犬猿の仲 | a dog and a monkey in kimonos stand nose to nose, show their teeth and pull at the same rope
+猫の手も借りたい | a sweating farmer woman with bundles of rice hands a sickle to a cat that stands on its hind legs
+@ g13 | 0.200 0.690 0.174 | 37 | open ground between the scenes that are already there
+猫をかぶる | a rough big man with a wild beard wears a whole soft white cat on his head like a hat and smiles sweetly
+猫舌 | a man with cat ears sticks out his long tongue and blows in panic at a steaming bowl of noodles
+借りてきた猫 | a cat with a bundle on its back sits stiff and polite on a cushion between strangers who drink tea
+窮鼠猫を噛む | a mouse pressed in the corner of a fence bites the nose of a big cat, and the cat jumps with fright
+能ある鷹は爪を隠す | a noble hawk on a perch hides its big claws in soft mittens while a crow beside it waves its feet about
+鶴の一声 | a tall white crane on a stool opens its beak once and a whole crowd of quarrelling men falls silent
+@ g14 | 0.015 0.750 0.179 | 40 | open ground between the scenes that are already there
+鶴は千年亀は万年 | a crane and a turtle, both with long white beards, drink sake together at a tiny table
+掃き溜めに鶴 | a shining white crane stands elegantly on top of a heap of rubbish and broken pots
+鴨が葱を背負って来る | a cheerful duck walks up to a man at a cooking pot with a bundle of leeks tied on its back
+雀の涙 | a small sparrow cries one tiny tear in the big open palm of a disappointed man
+雀百まで踊り忘れず | a very old sparrow with a white beard and a stick dances with a fan before young sparrows
+@ g15 | 0.595 0.800 0.183 | 42 | open ground between the scenes that are already there
+閑古鳥が鳴く | a cuckoo sings on the empty bench of a tea stall whose keeper sleeps with his chin on his hand
+馬子にも衣装 | a muddy packhorse driver stands in a splendid silk robe before a mirror while his horse stares at him
+馬が合う | a man and a horse sit side by side on a bench, link arms and laugh over a cup of tea
+飛んで火に入る夏の虫 | big moths with silly happy faces fly straight into the flame of a paper lamp on a post
+蓼食う虫も好き好き | a caterpillar chews a bitter leaf with delight while the other insects pull sour faces
+@ g16 | 0.425 0.810 0.184 | 42 | open ground between the scenes that are already there
+虫の知らせ | a cricket whispers into the ear of a man who sits up on his mat with a worried face
+蟻の穴から堤も崩れる | a line of ants digs one small hole in an earth dam and the dam cracks from top to bottom over a shocked guard
+頭隠して尻隠さず | a man hides his head in a big basket while his broad back in a bright striped robe sticks out
+棚からぼた餅 | a man lies on his back under a wall shelf with his mouth open and a big sweet rice cake falls straight into it
+@ g17 | 0.765 0.700 0.174 | 38 | open ground between the scenes that are already there
+絵に描いた餅 | a hungry boy tries to bite rice cakes that are only painted on a hanging paper scroll
+餅は餅屋 | a samurai, a monk and a carpenter fail with sticky dough all over them while a rice cake maker calmly pounds perfect cakes in a mortar
+焼け石に水 | a man pours a tiny cup of water on a huge glowing red stone and only a puff of steam rises
+火に油を注ぐ | a man pours a jar of oil on a bonfire between two quarrelling neighbours and the flames shoot up
+顔から火が出る | a shy man covers his cheeks with his hands and flames shoot out of his bright red face
+@ g18 | 0.615 0.500 0.158 | 28 | open ground between the scenes that are already there
+爪に火をともす | a thin miser counts coins at night by the light of small flames that burn on his fingertips
+覆水盆に返らず | a man on his knees tries to scoop spilt water with his hands back into a tipped tray
+臭い物に蓋をする | a man holds his nose and presses a wooden lid on a jar from which green stink rises
+塵も積もれば山となる | an old woman sweeps tiny bits of dust to a heap that is already higher than a house, with a small flag of cloth on top
+三人寄れば文殊の知恵 | three simple men put their heads together, and a wise golden bodhisattva on a lion appears in the cloud above them
+三日坊主 | a man with a freshly shaved head throws off his monk's robe and runs from the temple gate toward a jug of sake
+@ g19 | 0.260 0.760 0.180 | 40 | open ground between the scenes that are already there
+仏の顔も三度 | a boy pats the face of a stone Buddha statue, and its calm smile has turned into an angry frown with red cheeks
+知らぬが仏 | a man smiles like a peaceful Buddha with a halo and does not see the thief who carries off his bundle behind him
+地獄の沙汰も金次第 | a fierce judge of hell in a tall hat smiles as a dead man in white slides gold coins over his desk
+@ g20 | 0.765 0.810 0.184 | 42 | open ground between the scenes that are already there
+触らぬ神に祟りなし | a man tiptoes in a wide circle round a grumpy thunder god who sleeps on the ground
+捨てる神あれば拾う神あり | one god throws a poor man out of a basket and another god catches him in his arms
+急がば回れ | a man who took a shortcut sinks in a bog, and a man on the long curved road walks past him with a smile
+@ g21 | 0.425 0.240 0.135 | 13 | open ground between the scenes that are already there
+千里の道も一歩から | an old traveller lifts one foot for the very first step on a road that winds away over all the hills
+可愛い子には旅をさせよ | a tearful mother and father wave to a tiny boy who sets out alone with a huge hat, a staff and a bundle
+子はかすがい | a small child holds the hands of a father and mother who turn away from each other, like a big iron clamp between two beams
+親のすねをかじる | a grown man with a beard gnaws at the shin of his patient old father like a dog with a bone
+目に入れても痛くない | a smiling grandfather holds a tiny grandchild right up to his wide open eye
+口は災いの元 | a man claps both hands on his mouth too late as small black imps jump out of it and pelt him
+@ g22 | 0.570 0.370 0.146 | 21 | open ground between the scenes that are already there
+口車に乗る | a simple man sits in a cart whose wheels are two big smiling mouths, pulled by a sly merchant
+良薬は口に苦し | a sick man pulls a terrible face over a bowl of black medicine while the doctor nods happily
+泥棒を捕らえて縄をなう | a man holds a thief by the collar with one hand and starts to twist a straw rope with the other hand and his feet
+後の祭り | a man in festival clothes with a fan runs up to an empty festival cart that others already take apart
+喉元過ぎれば熱さを忘れる | a man with steam still at his ears reaches with a smile for a second bowl of boiling soup
+腹が減っては戦ができぬ | a samurai in full armour sits down in the road and eats an enormous bowl of rice while the enemy waits politely
+@ g23 | 0.000 0.810 0.184 | 42 | open ground between the scenes that are already there
+武士は食わねど高楊枝 | a thin proud samurai with an empty bowl beside him cleans his teeth with a very long toothpick
+同じ釜の飯を食う | six friends of different trades dip their bowls in one giant iron rice pot
+@ g25 | 0.855 0.380 0.147 | 22 | open ground between the scenes that are already there
+早起きは三文の徳 | a man in a night robe stretches at sunrise and finds three small coins at his feet while his neighbour snores
+果報は寝て待て | a man sleeps on a mat with a smile while a treasure ship on wheels rolls up to his feet
+金は天下の回りもの | coins roll in a big ring from hand to hand round a circle of merchants, farmers and monks
+海老で鯛を釣る | a small boy at a puddle's edge holds a line with a tiny shrimp and drags home a huge red sea bream
+腐っても鯛 | a shabby old sea bream lies on a golden tray on a silk cushion, and fresh small fish bow to it
+帯に短し襷に長し | a woman holds a strip of cloth that does not close round her waist and trails far on the ground from her sleeves

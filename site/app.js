@@ -3,7 +3,7 @@ const { w: W, h: H, tile, scenes } = window.PAINTING;
 const $ = id => document.getElementById(id);
 const body = document.body, calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const top_ = Math.ceil(Math.log2(Math.max(W, H)));
-let current = -1;
+let current = -1, from = null; // from: the view before the card opened
 
 const view = OpenSeadragon({
   id: "map", prefixUrl: "", showNavigationControl: false, showNavigator: true,
@@ -71,22 +71,42 @@ view.addHandler("animation-start", () => tip.hidden = true);
 function show(i, instant) {
   i = (i + scenes.length) % scenes.length;
   const s = scenes[i];
+  if (current < 0) { $("card").style.pointerEvents = "none"; setTimeout(() => $("card").style.pointerEvents = "", 350); } // the tap that opens the card must not press it too
+  vp().visibilityRatio = .15; // a scene at the edge of the painting must not slide back under the card
+  if (current < 0) from = instant ? null : { i, zoom: vp().getZoom(), at: vp().getCenter() };
   rings[current]?.classList.remove("on"); rings[i].classList.add("on"); current = i;
   frame.hidden = false; view.updateOverlay(frame, vp().imageToViewportRectangle(...s.b));
   face(i); say(""); $("g").value = "";
   $("card").hidden = false; $("share").textContent = UI.share; body.classList.add("carded");
   if (innerWidth <= 900) toggleIndex(false);
   history.replaceState(null, "", "#" + s.id);
-  // fit the scene in the part of the screen that the card leaves free
-  const phone = innerWidth <= 640, c = $("card").getBoundingClientRect();
-  const free = phone ? { x: 0, y: 0, w: innerWidth, h: innerHeight - c.height } : { x: innerWidth > 900 ? c.width : 0, y: 0, w: innerWidth - (innerWidth > 900 ? c.width : 0), h: innerHeight };
-  const pad = 1.55, k = Math.min(free.w / (s.b[2] * pad), free.h / (s.b[3] * pad), 1.1); // screen px per painting px
+  fit(instant);
+  document.querySelectorAll("#rows button").forEach(b => b.setAttribute("aria-current", +b.dataset.i === i));
+  if (!open_(i) && matchMedia("(hover: hover) and (pointer: fine)").matches) $("g").focus({ preventScroll: true });
+}
+/** Fit the scene in the part of the screen that the card and the keyboard leave free. */
+function fit(instant) {
+  const s = scenes[current], c = $("card").getBoundingClientRect(), typing = body.classList.contains("typing");
+  const phone = innerWidth <= 640, side = !phone && (innerWidth > 900 || innerHeight <= 560), top = typing ? window.visualViewport?.offsetTop || 0 : phone ? 54 : 0;
+  const free = side ? { x: c.right, y: top, w: innerWidth - c.right - (innerWidth > 900 ? 0 : 62), h: (typing ? c.bottom : innerHeight) - top } : { x: 0, y: top, w: innerWidth, h: (phone ? c.top : innerHeight) - top };
+  const pad = 1.55, k = Math.min(free.w / (s.b[2] * pad), (free.w - (phone ? 124 : 0)) / s.b[2], free.h / (s.b[3] * pad), 1.1); // screen px per painting px
   const vw = innerWidth / k, vh = innerHeight / k;
   const x = s.b[0] + s.b[2] / 2 - (free.x + free.w / 2) / k, y = s.b[1] + s.b[3] / 2 - (free.y + free.h / 2) / k;
   vp().fitBounds(vp().imageToViewportRectangle(x, y, vw, vh), !!instant || calm);
-  document.querySelectorAll("#rows button").forEach(b => b.setAttribute("aria-current", +b.dataset.i === i));
-  if (!open_(i) && matchMedia("(hover: hover)").matches) $("g").focus({ preventScroll: true });
 }
+/** A phone keyboard lies over the page: set the card on top of it, small, so the scene stays in sight. */
+function keyboard() {
+  const v = window.visualViewport, up = v ? innerHeight - v.height * v.scale : 0;
+  const typing = current >= 0 && document.activeElement === $("g") && matchMedia("(pointer: coarse)").matches && (up > 120 || innerHeight < 430);
+  const lift = typing && v ? Math.max(0, Math.round(innerHeight - v.offsetTop - v.height)) : 0, was = body.style.getPropertyValue("--kb");
+  if (typing === body.classList.contains("typing") && was === lift + "px") return;
+  body.classList.toggle("typing", typing); body.style.setProperty("--kb", lift + "px");
+  if (current >= 0) fit();
+}
+for (const e of ["resize", "scroll"]) window.visualViewport?.addEventListener(e, keyboard);
+$("g").addEventListener("focus", keyboard); $("g").addEventListener("blur", () => setTimeout(keyboard, 60));
+view.addHandler("canvas-press", () => { if (body.classList.contains("typing")) $("g").blur(); }); // a touch on the painting puts the keyboard away
+$("go").onmousedown = e => e.preventDefault(); // keep the keyboard up while the judge thinks
 /** The question while the scene is in play, the saying and its meaning after that. */
 function face(i) {
   const s = scenes[i], o = open_(i), left = 3 - (game.s[s.id]?.t || 0);
@@ -95,7 +115,20 @@ function face(i) {
   else { $("left").textContent = UI.left.replace("{n}", left); $("pips").replaceChildren(...[0, 1, 2].map(k => Object.assign(document.createElement("i"), { className: k < left ? "" : "off" }))); }
 }
 const say = (t, kind = "") => { $("say").textContent = t; $("say").className = kind; };
-function hide() { $("card").hidden = true; frame.hidden = true; body.classList.remove("carded"); rings[current]?.classList.remove("on"); current = -1; history.replaceState(null, "", location.pathname); $("g").blur(); }
+/** Close the card and go back out to the view from before. After a walk through more scenes: the same zoom, at the last scene. */
+function hide(back) {
+  const s = scenes[current], far = from?.zoom ?? vp().getHomeZoom();
+  vp().visibilityRatio = .8;
+  if (s && back && vp().getZoom() > far * 1.05) {
+    if (!from) vp().goHome(calm);
+    else {
+      vp().zoomTo(far, null, calm);
+      vp().panTo(from.i === current ? from.at : vp().imageToViewportCoordinates(s.b[0] + s.b[2] / 2, s.b[1] + s.b[3] / 2), calm);
+      vp().applyConstraints(calm);
+    }
+  } else if (s) vp().applyConstraints(calm);
+  $("card").hidden = true; frame.hidden = true; body.classList.remove("carded"); rings[current]?.classList.remove("on"); current = -1; history.replaceState(null, "", location.pathname); $("g").blur();
+}
 const find = id => scenes.findIndex(s => s.id === id);
 function fromHash(instant) { const i = find(location.hash.slice(1)); if (i >= 0 && i !== current) show(i, instant); }
 function start() {
@@ -107,7 +140,7 @@ $("next").onclick = $("skip").onclick = () => show(onward());
 /** In play: the next scene that has no answer yet. After the game: the next scene. */
 function onward() { for (let k = 1; k <= scenes.length; k++) { const i = (current + k) % scenes.length; if (game.over || !open_(i)) return i; } return current + 1; }
 $("prev").onclick = () => show(current - 1);
-$("close").onclick = hide;
+$("close").onclick = () => hide(true);
 const copy = async (b, url) => { const t = b.textContent; try { await navigator.clipboard.writeText(url); b.textContent = UI.copied; setTimeout(() => b.textContent = t, 1800); } catch { prompt(UI.share, url); } };
 $("share").onclick = () => copy($("share"), `${location.origin}/c/${LAND}/${named()}/${scenes[current].id}`);
 
@@ -139,6 +172,7 @@ $("play").onsubmit = async e => {
   if (!here) return;
   if (m.s) { face(i); restart($("card"), m.s === "y" ? "pop" : "shake"); $("next").focus({ preventScroll: true }); }
   else { face(i); say(`${v.verdict === "close" ? UI.close : UI.wrong} ${v.hint || ""}`, v.verdict); restart($("card"), "shake"); $("g").select(); }
+  if (innerWidth <= 640 || body.classList.contains("typing")) fit(); // the card has a new height
   if (scenes.every((_, k) => open_(k))) setTimeout(finish, 1800);
 };
 function restart(el, c) { el.classList.remove("pop", "shake"); void el.offsetWidth; el.classList.add(c); }
@@ -213,7 +247,7 @@ if (!document.documentElement.requestFullscreen) $("full").hidden = true;
 view.innerTracker.keyDownHandler = view.innerTracker.keyHandler = null; // one keyboard map, below
 addEventListener("keydown", e => {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
-  if (e.key === "Escape") return $("index").hidden ? hide() : toggleIndex(false);
+  if (e.key === "Escape") return $("index").hidden ? hide(true) : toggleIndex(false);
   if (e.target.matches("input") || document.querySelector("dialog[open]")) return;
   const pan = (x, y) => { vp().panBy(new OpenSeadragon.Point(x, y).divide(vp().getZoom())); vp().applyConstraints(); };
   const k = {

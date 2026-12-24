@@ -1,0 +1,38 @@
+@ r0 | 0.145 0.350 0.128 | 22 | roofs and upper walls
+二階から目薬 | a man leans from an upper window and drips eye drops from a small bottle down to a man far below with his face up
+大黒柱 | a father in work clothes stands in the open front of a house as its main post and holds the whole roof on his head
+@ g1 | 0.285 0.540 0.137 | 35 | open ground between the scenes that are already there
+鬼の目にも涙 | a huge blue horned ogre sits on the ground and wipes big tears with a tiny handkerchief before a small kitten
+渡る世間に鬼はない | a tired traveller walks down a street of smiling people who all offer him tea, rice balls and a straw hat, and one of them hangs an ogre mask away on a nail
+来年の事を言えば鬼が笑う | a man points far ahead and makes big plans with a counting board, and a red ogre beside him holds its belly with laughter
+笑う門には福来る | a family laughs aloud at its garden gate as a fat smiling god of luck with a big sack walks in
+二兎を追う者は一兎をも得ず | a hunter runs with arms spread between two hares that flee in opposite directions
+井の中の蛙大海を知らず | a proud frog with a crown of leaves sits at the bottom of a cut-open stone well while the wide sea lies just behind the wall
+@ g2 | 0.300 0.650 0.145 | 41 | open ground between the scenes that are already there
+医者の不養生 | a coughing doctor with a towel on his head smokes and drinks sake while he forbids it to a patient
+紺屋の白袴 | a dyer with blue arms hangs up blue cloth and wears plain white trousers himself
+弘法も筆の誤り | a famous old monk with a giant brush stares in shock at a big ink blot on his white paper
+@ g3 | 0.410 0.540 0.137 | 35 | open ground between the scenes that are already there
+弘法筆を選ばず | a calm old monk paints a perfect bamboo with an old broom while a young man fusses over fifty fine brushes
+石橋を叩いて渡る | a nervous man taps a solid small stone bridge with a hammer before each step
+縁の下の力持ち | a strong man crouches under a wooden porch and holds it up with his back while people drink tea above him
+灯台下暗し | a man on his knees searches everywhere with his hands for his pipe, which lies in the dark right under a tall burning oil lamp stand
+@ g4 | 0.490 0.410 0.127 | 27 | open ground between the scenes that are already there
+提灯に釣り鐘 | a man carries a pole that has a tiny paper lantern on one end and a huge bronze temple bell on the other, and it tips over
+月とすっぽん | a snapping turtle and a full round moon that stands on the ground look at each other, both round
+暖簾に腕押し | a strong man pushes with all his might against a blank hanging door curtain and falls through it
+糠に釘 | a carpenter hammers nails into a tub of soft rice bran and every nail sinks away
+雨降って地固まる | two men who fought in the rain shake hands on ground that is now hard and shining under the sun
+瓢箪から駒 | a full-sized horse leaps out of the narrow neck of a small gourd before an amazed old man
+@ g5 | 0.580 0.720 0.150 | 44 | open ground between the scenes that are already there
+竹を割ったよう | a man splits a tall bamboo with one clean straight stroke and looks out with an open honest smile between the halves
+雨後の筍 | after a shower dozens of bamboo shoots with small faces shoot up all round a startled farmer
+どんぐりの背比べ | a row of small acorn people stand back to back and measure who is taller, all the same height
+@ g6 | 0.145 0.790 0.155 | 48 | open ground between the scenes that are already there
+瓜二つ | a melon is cut in two equal halves, and two men with exactly the same face hold one half each
+青菜に塩 | a cook sprinkles salt over a man with drooping green leaves for hair who hangs his head
+@ g7 | 0.455 0.300 0.119 | 19 | open ground between the scenes that are already there
+首を長くする | a woman at a gate has a neck as long as a heron and looks far over the fence down the road
+鼻が高い | a proud father has a nose as long as a broomstick and people have to duck under it
+足が棒になる | a tired traveller sits by the road and his legs have become two straight wooden poles
+耳にたこができる | a bored boy with a small red octopus on each ear listens to his grandfather's endless talk

@@ -1,6 +1,7 @@
 import { test, type Browser } from '@e2e-dev/web';
 import { expect } from 'e2e';
 
+declare const vp: () => any; // the map of the page
 const SAYING = 'The blind leading the blind';
 const idOf = (browser: Browser) => browser.evaluate((p: string) => (window as any).PAINTING.scenes.find((s: any) => s.p === p).id as string, SAYING);
 const judge = (browser: Browser, verdict: string, hint = 'Look at the hands') => browser.route(/\/api\/judge/, async (route) => { await route.fulfill({ json: { verdict, hint } }); });
@@ -58,6 +59,28 @@ test('a shared link opens the scene with the score to beat', async ({ app, brows
   await expect(browser.locator('#play')).toBeVisible();
   await expect(browser.locator('#by')).toContainText('43');
   const card = await browser.evaluate(async (q: string) => { const r = await fetch(`/api/card?c=en&n=43&q=${q}`); return `${r.status} ${r.headers.get('content-type')}`; }, id);
+  expect(card).toBe('200 image/png');
+});
+
+test('closing a scene goes back out to the view from before', async ({ app, browser }) => {
+  const zoom = () => browser.evaluate(() => { const v = vp(); return Math.round(10 * v.getZoom() / v.getHomeZoom()) / 10; }) as Promise<number>;
+  await app.open('/en/'); const id = await idOf(browser);
+  await browser.evaluate((q: string) => { (window as any).show((window as any).PAINTING.scenes.findIndex((s: any) => s.id === q)); }, id);
+  await expect(browser.locator('#play')).toBeVisible();
+  expect(await zoom()).toBeGreaterThan(1.5);
+  await browser.locator('#close').tap();
+  await expect(browser.locator('#card')).not.toBeVisible();
+  await expect.poll(zoom).toBe(1);
+});
+
+for (const [land, saying] of [['cn', '守株待兔'], ['jp', '猫に小判']] as const) test(`a saying in its own script counts: ${land}`, async ({ app, browser }) => {
+  await app.open(`/${land}/`);
+  const id = await browser.evaluate((p: string) => (window as any).PAINTING.scenes.find((s: any) => s.p === p).id as string, saying);
+  await app.open(`/${land}/?q=${id}`);
+  await browser.locator('#g').fill(saying);
+  await browser.locator('#go').tap();
+  await expect(browser.locator('#p')).toHaveText(saying);
+  const card = await browser.evaluate(async ([c, q]: string[]) => { const r = await fetch(`/api/card?c=${c}&n=7&q=${q}`); return `${r.status} ${r.headers.get('content-type')}`; }, [land, id]);
   expect(card).toBe('200 image/png');
 });
 

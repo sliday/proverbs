@@ -131,8 +131,17 @@ dialog::backdrop{background:rgba(25,17,10,.72)}
   .card h2{font-size:25px}
   .carded .tools{bottom:auto;top:var(--gap)}
   .index{left:var(--gap);width:auto}
+  .carded .tools :is(#marks,#full,#list){display:none}
   .navigator{display:none!important}
 }
-@media (max-height:560px){.navigator{display:none!important}}
+@media (max-height:560px){
+  .navigator{display:none!important}
+  .title h1{font-size:25px}#how{font-size:15.500px}.by{margin-top:6px!important;padding:4px 10px 5px}
+  .lands{flex-wrap:nowrap;overflow-x:auto;margin-top:3px;scrollbar-width:none}.lands a{flex:none}
+  .hud{padding:6px 16px 4px}.made{padding-bottom:6px}
+}
+@media (max-height:560px) and (max-width:640px){.title{width:calc(100vw - 2*var(--gap) - 54px)}}
+@media (max-height:560px) and (min-width:641px){:is(.carded,.listed) .title{display:none}}
+.typing :is(.title,.tools,.walk,.left,.card h2,.x){display:none}.typing .card{bottom:var(--kb,0px);padding:8px 12px 10px;max-height:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 #shut{background:var(--cream);z-index:1}

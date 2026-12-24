@@ -1,0 +1,9 @@
+@ r0 | 0.000 0.470 0.128 | 27 | roofs and upper walls
+头悬梁，锥刺股 | a sleepy student at an open window has his topknot tied by a cord to the roof beam and holds an awl above his knee
+远水救不了近火 | a roof corner burns while a man far away runs with one bucket from the distant hills, the owner waves in panic
+跑得了和尚，跑不了庙 | a monk runs off with his bundle while a calm creditor sits on the steps of the temple and pats its pillar
+拆东墙，补西墙 | a man pulls bricks out of one wall of his house to fill the hole in the opposite wall, both walls lean
+各人自扫门前雪，莫管他人瓦上霜 | a man sweeps snow only from his own doorstep in a perfect square and turns his back on the neighbour's white frosty roof
+上梁不正下梁歪 | a crooked roof beam sits on ever more crooked beams below it, father and son stand beneath and lean the same way
+@ f1 | 0.740 0.080 0.111 | 15 | fields and hills in the distance
+这山望着那山高 | a man on one green peak gazes with longing at the next peak, where another man gazes back at his

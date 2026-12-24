@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>中国俗语: 你能认出多少句？</title>
+<meta name="description" content="一幅巨大的中国古镇画卷，人们照着字面意思演出成语、谚语和歇后语。放大画面，把它们都找出来。">
+<meta property="og:title" content="中国俗语: 你能认出多少句？">
+<meta property="og:description" content="一幅巨大的中国古镇画卷，人们照着字面意思演出成语、谚语和歇后语。放大画面，把它们都找出来。">
+<meta property="og:image" content="https://sliday-proverbs.vercel.app/cn/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#231a12">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23a53a22'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23f3e6c8' stroke-width='3'/></svg>">
+<link rel="preload" href="/fonts/im-fell-dw-pica-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main id="map" aria-label="Zoomable painting"></main>
+
+<header class="title">
+  <div class="intro">
+    <p class="land">中国俗语</p>
+    <h1>你能认出多少句？</h1>
+    <p id="how">这幅画里演出了 146 句俗语。点一个场景，输入你想到的俗语。每个场景可以猜 3 次。</p>
+    <p id="by" class="by" hidden></p>
+    <nav class="lands"><a href="/en/" lang="en">England</a><a href="/pl/" lang="pl">Polska</a><a href="/uk/" lang="uk">Україна</a><a href="/us/" lang="en-US">United States</a><a href="/fr/" lang="fr">France</a><a href="/de/" lang="de">Deutschland</a><a href="/it/" lang="it">Italia</a><a href="/es/" lang="es">España</a><a href="/pt/" lang="pt">Portugal</a><a href="/nl/" lang="nl">Nederland</a><a href="/cn/" lang="zh-Hans" aria-current=page>中国</a><a href="/jp/" lang="ja">日本</a></nav>
+  </div>
+  <div class="hud">
+    <p id="score" aria-live="polite"></p>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="acts"><button id="give">我放弃，显示全部答案</button><button id="results" hidden>我的成绩</button></div>
+  </div>
+  <footer class="made">Made by <a href="https://x.com/staskulesh" target="_blank" rel="noopener">@staskulesh</a> <a class="egg" href="https://aichess.co/static/easter-egg/index.html" title="🎃">🐇</a></footer>
+</header>
+
+<nav class="tools" aria-label="Map controls">
+  <button id="zin" aria-label="放大" title="放大 (+)"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button id="zout" aria-label="缩小" title="缩小 (-)"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button id="home" aria-label="整幅画" title="整幅画 (0)"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM8 10h8v4H8z"/></svg></button>
+  <button id="marks" aria-label="显示或隐藏圆圈" aria-pressed="true" title="显示或隐藏圆圈 (H)"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+  <button id="full" aria-label="全屏" title="全屏 (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button id="list" aria-label="全部俗语" aria-expanded="false" aria-controls="index" title="全部俗语 (/)"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+</nav>
+
+<article id="card" class="card" hidden>
+  <button id="close" class="x" aria-label="很接近了。"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <form id="play" autocomplete="off">
+    <h2><label for="g">这是哪句俗语？</label></h2>
+    <div class="try"><input id="g" maxlength="140" placeholder="输入俗语" enterkeyhint="go" autocapitalize="sentences" spellcheck="false"><button id="go">猜</button></div>
+    <p class="left"><span id="pips" aria-hidden="true"></span><span id="left"></span></p>
+    <p id="say" aria-live="polite"></p>
+    <div class="walk"><button type="button" id="skip">跳过</button><button type="button" id="friend" class="quiet">问问朋友</button></div>
+  </form>
+  <div id="read">
+    <p id="stamp"></p>
+    <h2 id="p"></h2>
+    <p id="m"></p>
+    <div class="walk"><button id="prev">上一个</button><button id="next">下一个</button><button id="share" class="quiet">复制链接</button></div>
+  </div>
+</article>
+
+<aside id="index" class="index" hidden aria-label="全部俗语">
+  <label for="q">查找俗语</label>
+  <input id="q" type="search" placeholder="虎、马、鱼……" autocomplete="off">
+  <ol id="rows"></ol>
+</aside>
+
+<dialog id="end">
+  <button id="shut" class="x" aria-label="很接近了。"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <img id="pic" alt="" width="1080" height="1350">
+  <div>
+    <h2 id="done"></h2>
+    <p id="rank"></p>
+    <button id="dare" class="main">向朋友挑战</button>
+    <p class="links"><a id="x" target="_blank" rel="noopener">X</a><a id="wa" target="_blank" rel="noopener">WhatsApp</a><a id="tg" target="_blank" rel="noopener">Telegram</a><button id="copy">复制链接</button><a id="save" download="proverbs.png">保存图片</a></p>
+    <button id="again" class="quiet">再玩一次</button>
+  </div>
+</dialog>
+<dialog id="sure"><p>要显示全部答案并结束游戏吗？</p><div class="walk"><button id="yes">全部显示</button><button id="no" class="quiet">继续玩</button></div></dialog>
+
+<noscript><img src="/cn/painting.jpg" alt="中国俗语" style="width:100%"></noscript>
+<script src="/vendor/openseadragon.min.js"></script>
+<script src="/cn/scenes.js"></script>
+<script>window.UI={"scene": "第 {i} 幕，共 {n} 幕", "prev": "上一个", "next": "下一个", "share": "复制链接", "copied": "链接已复制", "close": "很接近了。", "find": "查找俗语", "hint": "虎、马、鱼……", "none": "这座小镇里没有这句俗语。换个更短的词试试。", "zin": "放大", "zout": "缩小", "home": "整幅画", "marks": "显示或隐藏圆圈", "full": "全屏", "list": "全部俗语", "how": "滚动或双指缩放，点圆圈查看俗语。", "goal": "你能认出多少句？", "howto": "这幅画里演出了 146 句俗语。点一个场景，输入你想到的俗语。每个场景可以猜 3 次。", "ask": "这是哪句俗语？", "ph": "输入俗语", "guess": "猜", "left": "还能猜 {n} 次", "think": "正在看画……", "right": "对，就是这句！", "wrong": "不对。", "out": "次数用完了。答案是：", "skip": "跳过", "friend": "问问朋友", "give": "我放弃，显示全部答案", "sure": "要显示全部答案并结束游戏吗？", "yes": "全部显示", "no": "继续玩", "score": "已认出 {n} / {t} 句", "mine": "我认出了 {n} / {t} 句", "done": "你认出了 {n} / {t} 句", "all": "你全都认出来了！", "beat": "你能超过我吗？", "cardq": "你能认出这一句吗？", "stuck": "我卡住了，帮帮我！", "again": "再玩一次", "challenge": "向朋友挑战", "save": "保存图片", "by": "你的朋友认出了 {n} 句。你能超过吗？", "by0": "你的朋友卡在这里了。你能帮忙吗？", "err": "裁判没有回应，这次不算。", "empty": "你认出的俗语会出现在这里。", "text": "一幅画里藏着 {t} 句俗语，我认出了 {n} 句。你能超过我吗？", "textq": "这是哪句俗语？我卡住了。", "results": "我的成绩", "ranks": ["过路客", "放牛娃", "集市闲人", "茶馆名嘴", "镇上长老", "勃鲁盖尔的得力助手"]};window.LAND="cn"</script>
+<script src="/app.js"></script>
+</body>
+</html>

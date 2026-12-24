@@ -24,7 +24,7 @@ Country data is in `countries/<code>/`. The large master files are not in this r
 cd site && npm install && cd ..
 npm install
 OPENROUTER_API_KEY=... node src/dev.mjs     # http://localhost:4180
-npm run test:e2e                            # 5 tests, desktop and phone, no key needed
+npm run test:e2e                            # 8 tests, desktop and phone, no key needed
 LIVE_JUDGE=1 npm run test:e2e               # also asks the real judge
 ```
 
