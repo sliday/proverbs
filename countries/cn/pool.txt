@@ -1,0 +1,150 @@
+# kind | proverb | visual | meaning
+g | 画蛇添足 | a painter adds four little feet to a snake on a long sheet of silk while two rivals point and laugh | 多此一举，反而坏事。
+g | 守株待兔 | a lazy farmer leans on a tree stump with an open sack and waits, a hare sits safely behind his back | 不想努力，只等好运。
+g | 对牛弹琴 | a scholar plays a long zither with great feeling to a water buffalo that chews grass and looks away | 对不懂的人讲道理，白费劲。
+g | 塞翁失马，焉知非福 | a calm old man sits by an empty stable while his lost horse trots home and brings a second fine horse along | 坏事也可能变成好事。
+g | 亡羊补牢 | a farmer hammers planks over a big hole in his sheep pen while a wolf trots off with one sheep on its back | 出了问题及时补救还不晚。
+g | 掩耳盗铃 | a thief with his eyes squeezed shut and cotton in both ears carries off a big loud bronze bell while neighbours stare | 自己骗自己。
+g | 井底之蛙 | a proud frog sits at the bottom of a cut-open stone well and measures the small round patch of sky above with a ruler, a turtle looks down over the rim | 见识太少，还以为什么都懂。
+g | 狐假虎威 | a fox struts with its nose in the air in front of a big tiger, and deer, hares and monkeys bow in fear | 借别人的势力吓唬人。
+g | 自相矛盾 | an arms seller holds a spear in one hand and a shield in the other, and a boy pushes the spear point against the shield | 说话做事前后不一致。
+g | 杯弓蛇影 | a guest at a table shakes with fear at a tiny snake shape in his wine cup, a curved bow hangs on a post right above him | 疑神疑鬼，自己吓自己。
+g | 买椟还珠 | a customer hugs a beautiful carved box and hands the big shining pearl back to the puzzled jeweller | 只看外表，不识真正的价值。
+g | 盲人摸象 | six men with cloth blindfolds feel an elephant, one hugs a leg like a pillar, one holds the tail like a rope, and they argue | 只知道一部分，就以为是全部。
+g | 黔驴技穷 | a donkey kicks its hind legs in the air as hard as it can while a tiger sits close by and yawns | 仅有的一点本事也用完了。
+g | 螳臂当车 | a tiny green mantis stands in the road with raised arms before the huge wheel of an ox cart, the driver leans down to look | 力量太小，却硬要阻挡。
+g | 螳螂捕蝉，黄雀在后 | on one low branch a cicada sings, a mantis reaches for it, a yellow bird leans over the mantis, and a boy aims a slingshot at the bird | 只顾眼前利益，不知身后有险。
+g | 滥竽充数 | in a row of court musicians with reed mouth organs one sweating man holds his instrument upside down and pretends to play | 没有本事，混在里面凑数。
+g | 南辕北辙 | a traveller in a horse carriage points happily forward while an old man behind him points the opposite way to a distant city | 行动和目的正好相反。
+g | 画饼充饥 | a hungry thin man bites into a big round cake that is only painted on a sheet of paper, his real bowl is empty | 用空想安慰自己。
+g | 望梅止渴 | thirsty soldiers with dry flasks drool and smile at a far plum tree full of plums that their general points to | 用想象来安慰自己。
+g | 指鹿为马 | a haughty minister puts a saddle on a spotted deer and shows it as a horse, and frightened officials nod | 故意颠倒黑白。
+g | 鸡飞蛋打 | a hen flies out of a woman's hands while her basket tips over and all the eggs smash on the ground | 两头都落空，什么也没得到。
+g | 骑虎难下 | a terrified man clings to the neck of a running tiger and looks down at the ground, he dares not jump | 事情做到一半，想停也停不了。
+g | 虎头蛇尾 | an odd beast walks by with a huge roaring tiger head in front and a thin little snake tail behind, children giggle at the tail | 开始很有劲，最后草草了事。
+g | 狗拿耗子，多管闲事 | a proud dog holds a mouse by the tail while an offended cat with folded paws glares at it | 管了不该自己管的事。
+g | 猫哭耗子，假慈悲 | a cat in a white mourning scarf cries huge tears into a handkerchief beside a tiny mouse grave and peeks out with one hungry eye | 假装同情别人。
+g | 肉包子打狗，有去无回 | a man throws steamed buns at a dog to drive it off, and the fat happy dog catches one in the air beside a pile of buns | 东西给出去就收不回来了。
+g | 狗咬吕洞宾，不识好人心 | a kind bearded Taoist with a sword on his back offers a bone to a dog, and the dog bites his long sleeve | 不领别人的好意。
+g | 打草惊蛇 | a man beats tall grass with a stick, and a big snake with wide eyes shoots up and flees | 行动不小心，让对方有了防备。
+g | 杀鸡焉用牛刀 | a cook staggers under a knife as long as a door while one tiny chick looks up at him | 小事不必费大力气。
+g | 以卵击石 | an angry man throws an egg at a huge boulder, yolk runs down the stone, and more eggs wait in his basket | 不自量力，必然失败。
+g | 鹤立鸡群 | one tall white crane stands calmly in a crowd of small brown hens that stare up at it | 在一群人中特别出众。
+g | 赶鸭子上架 | a man with a stick pushes a fat unwilling duck up a ladder to a high wooden perch | 逼人做做不到的事。
+g | 热锅上的蚂蚁 | big black ants hop and run in circles on the bottom of a hot iron wok over a fire | 急得团团转。
+g | 兔子不吃窝边草 | a polite hare steps out of its burrow, walks past thick grass at its own door and carries a basket to grass far away | 不损害身边人的利益。
+g | 狡兔三窟 | a grinning hare pops out of one of three burrows while a hunter with a net watches the wrong hole | 准备好多条退路。
+g | 初生牛犊不怕虎 | a tiny calf with stubby horns stands nose to nose with a surprised big tiger and sticks out its tongue | 年轻人胆子大，什么都不怕。
+g | 牛头不对马嘴 | a man tries to fit a wooden mask of a horse's mouth on the head of an ox, and it does not fit at all | 回答的和问的完全不相干。
+g | 九牛一毛 | a boy holds up one single hair with two fingers in front of nine big water buffaloes in a tight herd | 数量极少，微不足道。
+g | 与虎谋皮 | a polite tailor bows with scissors and a tape and asks a tiger for its striped fur, the tiger raises an eyebrow | 要对方放弃利益，不可能。
+g | 老虎屁股摸不得 | a cheeky boy on tiptoe reaches a finger to a sleeping tiger's rump while his friends hide behind a jar | 厉害的人不能惹。
+g | 朝三暮四 | a man shows three chestnuts in one hand and four in the other to a circle of monkeys, half of them cheer and half of them scream | 主意变来变去，不专一。
+g | 拍马屁 | a smiling servant bows and pats the round rump of a rich man's smug horse with both hands | 讨好有权有势的人。
+g | 好马不吃回头草 | a proud white horse walks forward with its nose high and ignores the thick green grass behind its tail | 离开了就不再回头。
+g | 老马识途 | a grey-bearded old horse with a lantern in its teeth leads a line of lost soldiers who scratch their heads | 有经验的人能带好路。
+g | 千里送鹅毛，礼轻情意重 | a dusty traveller with torn shoes kneels and offers one single white goose feather on a big silk cushion to a moved friend | 礼物虽小，情意很深。
+g | 猪八戒照镜子，里外不是人 | a pig-headed man in a monk's robe looks in a round bronze mirror and sees the same pig face look back | 两边都不讨好。
+g | 人怕出名猪怕壮 | an enormous fat pig tries to hide behind a thin bamboo pole from a butcher, beside a famous man who hides from a crowd of admirers | 太出名会招来麻烦。
+g | 老鼠过街，人人喊打 | a big rat runs over the street and people chase it with brooms, shoes, ladles and an umbrella | 坏人人人都恨。
+g | 人心不足蛇吞象 | a small snake opens its mouth as wide as it can round the foot of a calm elephant | 贪心没有止境。
+g | 一朝被蛇咬，十年怕井绳 | a man with a bandaged ankle jumps back in terror from a coiled well rope and bucket | 受过一次伤害，就总是害怕。
+g | 覆水难收 | a man on his knees tries to scoop spilled water from the earth back into an overturned basin with his hands | 事情做了就无法挽回。
+g | 水滴石穿 | small drops fall from a bamboo pipe through a neat round hole in a thick boulder, an old man looks through the hole from below | 坚持不懈就能成功。
+g | 只要功夫深，铁杵磨成针 | an old woman rubs a thick iron rod on a wet stone, its tip is already a fine needle, and a boy watches amazed | 有恒心，再难的事也能成。
+g | 滴水之恩，当涌泉相报 | a man brings a whole cart of full water barrels to an old woman who once gave him the little cup in her hand | 受人小恩，要大大报答。
+g | 缘木求鱼 | a man with a fishing net climbs high in a tree and searches the leaves for fish, his empty bucket hangs on a branch | 方法不对，不可能成功。
+g | 纸包不住火 | a nervous man wraps a blazing fire in a sheet of paper, and flames and smoke burst out through the holes | 真相总会暴露。
+g | 飞蛾扑火 | a swarm of large moths flies straight at a burning oil lamp on a stand, one wears a tiny helmet | 自己找死，自取灭亡。
+g | 雪中送炭 | a kind man brings a basket of glowing charcoal to a shivering old man who sits in a small round patch of snow | 在别人最困难时给予帮助。
+g | 锦上添花 | a woman sews one more big flower on a brocade robe that is already covered with flowers | 让好的东西更好。
+g | 王婆卖瓜，自卖自夸 | an old melon seller hugs a huge melon, kisses it and holds her thumb up to herself, buyers roll their eyes | 自己夸自己的东西好。
+g | 强扭的瓜不甜 | a man twists a small green melon off its vine with all his strength, his friend bites a slice and pulls a sour face | 勉强的事没有好结果。
+g | 捡了芝麻，丢了西瓜 | a man bends to pick up a few tiny sesame seeds while his big watermelon rolls away behind him and bursts | 因小失大。
+g | 囫囵吞枣 | a man tips a whole basket of red dates into his mouth, date-shaped lumps show down his long throat | 不加思考就全盘接受。
+g | 吃着碗里的，看着锅里的 | a man eats from a full bowl, but his greedy eyes stretch out on stalks toward a steaming pot | 贪心不足。
+g | 巧妇难为无米之炊 | a clever cook with a ladle stands before a cold stove and turns an empty rice jar upside down, a mouse shrugs inside | 没有条件，再能干也做不成。
+g | 心急吃不了热豆腐 | an impatient man hops with a burnt tongue, a steaming block of white tofu wobbles on his chopsticks | 办事不能太着急。
+g | 刀子嘴，豆腐心 | a scolding woman has a knife for a tongue, and through her open jacket shows a soft heart cut from white tofu | 说话厉害，心地很软。
+g | 鸡蛋里挑骨头 | a stern man searches a cracked egg with tweezers for bones, piles of opened eggs surround him, and the cook despairs | 故意挑毛病。
+g | 新官上任三把火 | an eager official in a brand-new hat runs with a torch between three big bonfires, his clerks fan away the smoke | 刚上任时特别有干劲。
+g | 三个和尚没水喝 | three thirsty monks sit back to back with folded arms round an empty water tub, the carrying pole and pails lie on the ground | 人多互相推，事情没人做。
+g | 临时抱佛脚 | a desperate student with scattered blank books hugs the giant stone foot of a huge seated Buddha statue | 平时不准备，事到临头才着急。
+g | 丈二和尚，摸不着头脑 | a monk as tall as a house stands with a puzzled smile while small people on a ladder stretch and cannot reach his head | 弄不清是怎么回事。
+g | 不撞南墙不回头 | a stubborn man with three bumps on his forehead runs head first at a brick wall that is already dented | 非常固执，不听劝告。
+g | 此地无银三百两 | a man points nervously at a blank wooden sign on a fresh heap of earth from which silver ingots stick out, a neighbour grins | 想隐瞒，反而暴露了。
+g | 班门弄斧 | a cocky boy swings a big axe at a crooked stool in front of an old master carpenter and his perfect wooden pagoda | 在行家面前卖弄本领。
+g | 磨刀不误砍柴工 | a calm woodcutter sharpens his axe beside a tall stack of wood, his rival sweats and hits a log with a blunt axe | 准备充分，办事更快。
+g | 换汤不换药 | a doctor pours fresh broth in a pot where the same old roots and herbs lie, the patient watches with doubt | 只变形式，内容没变。
+g | 三个臭皮匠，顶个诸葛亮 | on a seesaw three humble shoemakers with leather aprons balance one wise man with a white feather fan | 人多智慧多。
+g | 众人拾柴火焰高 | a line of villagers each brings one stick, and their common fire rises higher than a house | 大家出力，事情就办得好。
+g | 五十步笑百步 | a runaway soldier without a helmet points and laughs at another runaway soldier only a little further ahead | 自己也一样，还笑话别人。
+g | 偷鸡不成蚀把米 | a thief lies on his face with a torn sack of rice, and the hen he wanted eats all his rice | 没占到便宜，反而吃亏。
+g | 羊毛出在羊身上 | a man proudly gives a half-shorn sheep a wool scarf, and the yarn still runs from the sheep's own back | 得到的好处其实出自自己。
+g | 顺手牵羊 | a stroller with an innocent face looks at the sky and leads away a sheep on a rope from behind its shepherd | 顺便拿走别人的东西。
+g | 解铃还须系铃人 | a tiger with a golden bell on its neck holds still while one nervous man unties the ribbon, a crowd points at him | 谁惹的问题谁来解决。
+g | 树倒猢狲散 | an old tree topples over and a crowd of monkeys with little bundles jumps off and flees in all directions | 靠山一倒，跟随的人就散了。
+g | 前人栽树，后人乘凉 | an old man waters a tiny sapling, and beside it children nap in the shade of a huge tree | 前人造福后人。
+g | 一碗水端平 | a grandmother walks on tiptoe with a brim-full bowl exactly level between two children who watch the water closely | 对待大家要公平。
+g | 秀才遇到兵，有理说不清 | a thin scholar with a scroll explains and lifts a finger, a huge soldier in armour picks his ear with a chopstick | 跟不讲理的人说不通。
+g | 宰相肚里能撑船 | a smiling minister lies on his back, his giant open robe forms a round lake on his belly, and a boatman poles a small boat on it | 心胸宽大，能容人。
+g | 有钱能使鬼推磨 | a pale long-haired ghost pushes a heavy millstone round while a rich man drops coins in its hand | 有钱什么事都能办到。
+g | 依葫芦画瓢 | a painter looks at a gourd on a table and paints exactly the same shape, a cut gourd ladle, with his tongue out | 照样子模仿，没有新意。
+g | 不知葫芦里卖的什么药 | a mysterious pedlar with a giant closed gourd on his back smiles, and a curious crowd shakes it and peeps in the neck | 不知道他打什么主意。
+g | 打肿脸充胖子 | a skinny man in a big robe slaps his own round red puffy cheeks and poses as a rich fat man beside a real one | 没有实力，硬装有面子。
+g | 搬起石头砸自己的脚 | a man who meant to throw a big rock drops it on his own foot and hops, his intended target walks on | 想害别人，结果害了自己。
+g | 胸有成竹 | a confident painter with a brush has real green bamboo that grows out of the front of his robe, his silk is still empty | 做事之前心里已有把握。
+g | 笑里藏刀 | a man bows with a sweet smile to his friend and hides a big curved knife behind his back | 外表友好，内心狠毒。
+g | 闻鸡起舞 | at a crowing rooster two young men in half-tied nightclothes leap with swords in a dance, a neighbour covers his ears | 抓紧时间，勤奋努力。
+r | 叶公好龙 | a man in a robe full of dragon patterns dives under his table as a real friendly dragon puts its head in at the window | 嘴上说喜欢，其实害怕。
+r | 狗急跳墙 | a dog with wild eyes leaps over a high white wall with its tail on end, two men with sticks stop below | 走投无路时会不顾一切。
+r | 近水楼台先得月 | a man on a waterside balcony scoops the round moon out of the sky with a net while people far below stretch in vain | 条件方便的人先得好处。
+r | 头悬梁，锥刺股 | a sleepy student at an open window has his topknot tied by a cord to the roof beam and holds an awl above his knee | 学习非常刻苦。
+r | 凿壁偷光 | a poor boy reads by one beam of light that comes through a small hole in the wall from his neighbour's bright room | 家境贫穷仍然刻苦学习。
+r | 隔墙有耳 | two men whisper beside a white wall from which one giant human ear grows | 说秘密要小心有人偷听。
+r | 墙头草，两边倒 | grass on top of a wall has small human faces, it bows to a man who blows from the left and then to a man on the right | 没有主见，谁强就跟谁。
+r | 远水救不了近火 | a roof corner burns while a man far away runs with one bucket from the distant hills, the owner waves in panic | 慢的办法解决不了急事。
+r | 跑得了和尚，跑不了庙 | a monk runs off with his bundle while a calm creditor sits on the steps of the temple and pats its pillar | 人能逃走，责任逃不掉。
+r | 拆东墙，补西墙 | a man pulls bricks out of one wall of his house to fill the hole in the opposite wall, both walls lean | 勉强应付，没解决根本问题。
+r | 各人自扫门前雪，莫管他人瓦上霜 | a man sweeps snow only from his own doorstep in a perfect square and turns his back on the neighbour's white frosty roof | 只管自己，不管别人。
+r | 上梁不正下梁歪 | a crooked roof beam sits on ever more crooked beams below it, father and son stand beneath and lean the same way | 上面的人不好，下面就学坏。
+r | 画龙点睛 | a painter touches the eye of a dragon on a white wall with his brush, and the dragon bursts out of the wall in a cloud | 关键一笔，使内容更精彩。
+r | 天下乌鸦一般黑 | a row of identical black crows sits on a roof ridge, a man with a lantern compares them one by one and gives up | 坏人到哪里都一样坏。
+r | 开门见山 | a man opens his front door and a whole green mountain stands right against the doorstep and fills the doorway | 说话直接，不绕弯子。
+r | 鸠占鹊巢 | a fat dove snores in a nest on a roof corner while two angry magpies with bundles stand outside | 强占别人的地方。
+w | 刻舟求剑 | a man in a small boat carves a notch in the boat's side and points down to look for the sword he dropped far behind | 不懂得随情况变化。
+w | 鹬蚌相争，渔翁得利 | on the bank a clam pinches the long beak of a snipe, and a grinning fisherman lifts both into his basket | 双方争斗，第三者得利。
+w | 癞蛤蟆想吃天鹅肉 | a warty toad on a lotus leaf holds chopsticks, wears a napkin and gazes up at a white swan | 想得到根本得不到的东西。
+w | 猴子捞月 | a chain of monkeys hangs from a willow branch, the lowest one grabs at the round moon's reflection in the water | 白费力气，一场空。
+w | 竹篮打水一场空 | a woman pulls a bamboo basket out of the canal and all the water runs out through the holes on her shoes | 白费力气，什么也没得到。
+w | 大水冲了龙王庙 | a flood lifts a tiny temple off its base, and the angry dragon king with crown and whiskers clings to its roof | 自己人不认识自己人。
+w | 过河拆桥 | a man on the bank pulls the last planks off a small wooden footbridge he has just crossed, his helper stands stuck on the other side | 达到目的就抛弃帮助过的人。
+w | 船到桥头自然直 | a boat drifts sideways to the bridge as its boatman naps with a smile, and its bow turns neatly to the open arch | 到时候总会有办法。
+w | 脚踏两条船 | a man stands with one foot in each of two boats that drift apart, his legs are nearly in a split | 三心二意，两边都想占。
+w | 逆水行舟，不进则退 | two men row hard against a strong current, and a third who rests his oar slides backward in his boat | 不努力就会落后。
+w | 浑水摸鱼 | a man stirs muddy water with a pole while his partner grabs confused fish with both hands | 趁混乱捞好处。
+w | 放长线，钓大鱼 | a patient angler lets out a very long line from a huge spool, far off a fish bigger than his boat comes near | 耐心布局，争取更大收获。
+w | 姜太公钓鱼，愿者上钩 | a white-bearded old man fishes with a straight needle that hangs above the water, and a fish jumps up to bite it | 自己心甘情愿上当。
+w | 三天打鱼，两天晒网 | a lazy fisherman snores in a hammock made of his drying net, cobwebs cover his boat and fish laugh in the water | 做事没有恒心。
+w | 泥菩萨过江，自身难保 | a clay statue of a round smiling deity wades through the river and its legs melt to mud in the water | 自己都顾不了，帮不了别人。
+w | 按下葫芦浮起瓢 | a man in the water pushes a gourd under with one hand, and another gourd pops up and hits his chin | 这个问题刚解决，那个又来了。
+w | 鲤鱼跳龙门 | a golden carp leaps up a small waterfall through a stone gate, and its front half is already a dragon | 通过努力，地位大大提高。
+f | 拔苗助长 | a farmer in a paddy pulls each rice seedling upward with both hands, the row behind him droops | 急于求成，反而坏事。
+f | 愚公移山 | an old man, his sons and grandsons carry a big mountain away in small baskets, a neighbour shakes his head | 有决心，再难的事也能做到。
+f | 山中无老虎，猴子称大王 | a monkey with a leaf crown sits on a rock throne on a hill and small animals bow, a tiger sleeps far off | 没有能人，普通人也当头。
+f | 不入虎穴，焉得虎子 | a brave man crawls into a dark cave on a hillside to a tiger cub, the big tiger's eyes glow behind it | 不冒险就不能成功。
+f | 种瓜得瓜，种豆得豆 | one farmer hugs a giant melon in his patch, his neighbour holds a giant bean pod in the next patch | 做什么事，得什么结果。
+f | 芝麻开花节节高 | a happy family climbs a very tall flowering sesame stalk like a ladder, each one stands on a higher joint | 生活越来越好。
+f | 瓜田李下 | a man bends to tie his shoe in a melon patch and another fixes his hat under a plum tree, a farmer watches them with suspicion | 容易让人怀疑的场合。
+f | 有眼不识泰山 | a man with a hand over his brows searches the horizon and does not see the huge mountain right before his nose | 认不出厉害的人物。
+f | 这山望着那山高 | a man on one green peak gazes with longing at the next peak, where another man gazes back at his | 总觉得别人的更好。
+f | 一山不容二虎 | two tigers push each other chest to chest on top of one tiny steep hill, there is room for only one | 两个强者很难共处。
+f | 一个萝卜一个坑 | a farmer kneels at a row of neat round holes, and exactly one white radish with a small face sits in each | 每人都有自己的位置。
+f | 三顾茅庐 | three travellers wait politely with gifts and snow on their hats outside a straw hut, inside a scholar naps | 真心诚意地多次邀请。
+k | 杞人忧天 | a trembling man holds up a long pole against the sky and wears a big pot on his head, a small piece of sky has a crack | 担心不必要的事。
+k | 惊弓之鸟 | an archer twangs an empty bow without an arrow, and a wild goose tumbles from the sky in pure fright | 受过惊吓，一点动静就害怕。
+k | 天上掉馅饼 | big round stuffed pies rain from a cloud, and a man runs with an open mouth and an outstretched apron | 不劳而获的好事。
+k | 一人得道，鸡犬升天 | a white-bearded man rises on a cloud, and his hens, rooster and dog fly up behind him | 一人得势，亲友都沾光。
+k | 煮熟的鸭子飞了 | a shiny brown roast duck flaps off its platter into the air, a cook with chopsticks jumps after it | 到手的东西又没了。
+k | 空中楼阁 | a splendid pavilion floats on a cloud with nothing under it, a builder on a ladder that is too short scratches his head | 不切实际的幻想。
+k | 雷声大，雨点小 | a fierce thunder god beats a ring of drums on a dark cloud, and one tiny drop falls on a man with a giant umbrella | 声势很大，行动很少。

@@ -13,7 +13,7 @@ export async function GET(req) {
     messages: [
       { role: "system", content: `You judge a game. A painting acts out a proverb word for word; the player types which proverb it is.
 Reply with JSON only: {"verdict":"right"|"close"|"wrong","hint":"..."}.
-right = the same saying as ANSWER. Accept typos, missing small words, a known variant, a translation, or another established proverb that has the same meaning and also fits the picture.
+right = the same saying as ANSWER. Accept typos, missing small words, a known variant, a translation, pinyin or romaji, or another established proverb that has the same meaning and also fits the picture.
 close = the player has the main idea or a key object, but the saying is incomplete or is another saying.
 wrong = anything else.
 hint = at most 14 words in the language "${land.lang}", one concrete thing to look at in the picture. Never use the main words of ANSWER. Empty when right.

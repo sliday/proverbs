@@ -3,7 +3,7 @@ The local log knows prompt and size. Replicate's own list adds runs that were st
 import collections, json, os, re, sys, requests
 from nb3 import PRICE, ROOT
 NAMES = {"England": "tudor england|english village|england", "Poland": "polish|poland", "Ukraine": "ukrain", "United States": "american|united states", "France": "burgund|french|france", "Germany": "german", "Italy": "italian|italy|tuscan",
-         "Spain": "spanish|spain|la mancha|castil", "Portugal": "portug", "Netherlands": "dutch|holland|netherlands"}
+         "Spain": "spanish|spain|la mancha|castil", "Portugal": "portug", "Netherlands": "dutch|holland|netherlands", "China": "chinese|china", "Japan": "japan|edo-period"}
 def country(t):
     """The country named first; the opening words of a prompt describe the place, later ones say what it must not look like."""
     hit = [(m.start(), c) for c, r in NAMES.items() if (m := re.search(r, t))]

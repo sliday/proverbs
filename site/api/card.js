@@ -20,6 +20,9 @@ export async function GET(req) {
   const text = el({ flexDirection: "column", justifyContent: "space-between", alignItems: "flex-start", padding: tall ? "44px 56px 48px" : "50px 44px 46px 54px", ...(tall ? { height: 590, width: W } : { width: 560, height: H }) },
     score, el({ flexDirection: "column", alignItems: "flex-start" }, call, el({ fontSize: tall ? 32 : 26, color: "#d9c08a", marginTop: 18 }, host)));
   const art = img(pic, tall ? { width: W, height: 760 } : { width: 640, height: H });
-  return new ImageResponse(el({ width: W, height: H, background: "#231a12", flexDirection: tall ? "column" : "row", fontFamily: fam }, ...(tall ? [art, text] : [text, art])),
+  const page = el({ width: W, height: H, background: "#231a12", flexDirection: tall ? "column" : "row", fontFamily: fam }, ...(tall ? [art, text] : [text, art]));
+  const lang = { "zh-Hans": "zh-CN", ja: "ja-JP" }[land.lang], tag = e => { if (e?.props) { e.props.lang = lang; [e.props.children].flat().forEach(tag); } };   // the same character has another shape in each language
+  if (lang) tag(page);
+  return new ImageResponse(page,
     { width: W, height: H, fonts, headers: { "cache-control": "public, max-age=3600, s-maxage=2592000" } });
 }
