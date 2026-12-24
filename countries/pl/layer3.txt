@@ -1,0 +1,71 @@
+@ r0 | 0.760 0.530 0.112 | 48 | roofs and upper walls
+Lepszy wróbel w garści niż gołąb na dachu | a man on a ladder at the eaves holds a sparrow in his fist and looks at a fat pigeon on the roof ridge
+@ w1 | 0.890 0.440 0.114 | 39 | water and its banks
+Pokazać, gdzie raki zimują | an angry man holds another by the ear and points at crayfish under a river bank
+Przepaść jak kamień w wodę | a man on the bank stares at rings in the water where a big stone has just gone in
+Łowić ryby w mętnej wodzie | a sly man fishes in a brown, muddy part of the river
+Potrzebny jak dziura w moście | a man stands on a small footbridge and looks down at a big hole in its boards
+Płynąć pod prąd | a man rows alone up the river while ducks and logs float down past him
+@ k2 | 0.205 0.010 0.112 | 36 | the sky
+Obiecać komuś gwiazdkę z nieba | a man on a tall ladder takes one shining star from the sky for a girl
+Leje jak z cebra | a hand in a dark cloud pours water from a big wooden bucket on a man
+@ f3 | 0.130 0.110 0.098 | 17 | fields and hills in the distance
+Szukać wiatru w polu | a man runs in an open field with a butterfly net and tries to catch the wind
+Nie czas żałować róż, gdy płoną lasy | a woman weeps over one broken rose while trees burn behind her
+@ g4 | 0.910 0.100 0.093 | 18 | open ground between the scenes that are already there
+Złapał Kozak Tatarzyna, a Tatarzyn za łeb trzyma | two warriors in old costume hold each other tight by collar and hair, neither can move
+Obiecywać gruszki na wierzbie | a smooth talker shows a crowd a willow tree hung with big yellow pears
+Nie mów hop, póki nie przeskoczysz | a proud boy shouts with arms up in mid-jump over a ditch, his foot already slides on the muddy edge
+Pieczone gołąbki nie lecą same do gąbki | a lazy man lies on his back with his mouth wide open and waits, a roast pigeon on a plate stays out of reach
+Słowo się rzekło, kobyłka u płotu | a man with a sour face hands the reins of a mare tied to a fence to a grinning nobleman
+Na pochyłe drzewo wszystkie kozy skaczą | five goats climb all over one leaning tree
+@ g5 | 0.505 0.210 0.100 | 18 | open ground between the scenes that are already there
+Ziarnko do ziarnka, a zbierze się miarka | an old woman drops single grains in a nearly full wooden measure
+Nie dla psa kiełbasa | a dog sits and stares at a ring of sausage that a woman holds high above it
+Trafiło się jak ślepej kurze ziarno | a hen with a cloth tied over its eyes holds one golden grain in its beak
+Kuć żelazo, póki gorące | a smith beats a glowing red bar on an anvil, sparks fly
+Nie ma róży bez kolców | a young man sucks his bleeding finger beside a rose bush, a rose in his other hand
+Apetyt rośnie w miarę jedzenia | a very fat man at a table heaped with empty plates pulls a whole roast pig to himself
+@ g6 | 0.000 0.610 0.125 | 51 | open ground between the scenes that are already there
+Łyżka dziegciu w beczce miodu | a man pours a spoon of black tar in an open barrel of golden honey, a beekeeper holds his head in horror
+Ten się śmieje, kto się śmieje ostatni | a small man laughs and points at two bullies who sit stuck in a mud pool
+@ g7 | 0.365 0.430 0.114 | 38 | open ground between the scenes that are already there
+Czekać jak kania dżdżu | a large brown kite bird stands on a dry post with its open beak turned up to the sky
+Nie zasypiać gruszek w popiele | a man snores by a dead campfire while pears burn black in the ash
+Kopać się z koniem | a man and a horse kick each other, the man flies backwards
+Podrzucić komuś kukułcze jajo | a man in a cuckoo mask slips one huge speckled egg in the basket of a woman
+@ g8 | 0.475 0.610 0.125 | 51 | open ground between the scenes that are already there
+Strzelać z armaty do wróbla | a gunner fires a big cannon at one tiny sparrow on a post
+Wylać dziecko z kąpielą | a woman tips a wooden tub, water and a baby slide out together
+@ g9 | 0.240 0.680 0.130 | 56 | open ground between the scenes that are already there
+Owijać w bawełnę | a man wraps a big scroll round and round in fluffy white cotton wool
+Rzucać perły przed wieprze | a lady throws pearls from a box to three muddy pigs
+@ g10 | 0.210 0.320 0.107 | 29 | open ground between the scenes that are already there
+Trzymać język za zębami | a man holds his own long tongue with his teeth and both hands
+Wpuścić kogoś w maliny | a man pushes his friend head first in a thick raspberry bush, only the legs show
+Zrobić kogoś na szaro | two boys with brushes paint an angry man grey from head to foot
+Siedzieć cicho jak mysz pod miotłą | a mouse hides under a big broom that leans on a post, a cat walks past
+Grać pierwsze skrzypce | a fiddler with a giant violin stands in front of a small village band that bows to him
+Rzucać kłody pod nogi | a man rolls logs in front of the feet of a runner who trips
+@ g11 | 0.435 0.100 0.093 | 18 | open ground between the scenes that are already there
+Głową muru nie przebijesz | a man runs with his head at a stone wall, stars round his head
+Dzielić włos na czworo | a scholar with a lens splits one long hair with a tiny knife
+Wilk syty i owca cała | a fat wolf with a full round belly naps beside a calm sheep that chews grass
+Wilk w owczej skórze | a wolf stands among sheep with a sheepskin tied on its back
+Czarna owca | one black sheep stands apart, a row of white sheep turn their backs to it
+Kozioł ofiarny | a sad goat with a sign of guilt round its neck stands while five people point at it
+@ g12 | 0.570 0.530 0.120 | 46 | open ground between the scenes that are already there
+Koń by się uśmiał | a horse stands on its hind legs, holds its belly and laughs with all its teeth
+Zjeść z kimś beczkę soli | two old friends sit at an open barrel of salt and eat from it with spoons
+@ g13 | 0.735 0.210 0.100 | 18 | open ground between the scenes that are already there
+Znać się jak łyse konie | two bald horses with no mane rub their heads together like old friends
+Ni pies, ni wydra | a strange animal, half dog and half otter, sits and two farmers scratch their heads
+Kręcić bicz na siebie | a man plaits a long whip while its end already strikes his own back
+Ręka rękę myje | two officials wash each other's hands in one basin and wink
+Fortuna kołem się toczy | a big wooden wheel rolls, a king rides on its top and a beggar hangs under it
+Wieszać na kimś psy | a poor man stands with six small dogs that hang by their teeth on his coat
+@ g14 | 0.880 0.570 0.123 | 49 | open ground between the scenes that are already there
+Strachy na Lachy | a scarecrow lifts its arms at a nobleman who laughs with his hands on his hips
+Kto pyta, nie błądzi | a traveller with a staff asks an old woman at a crossroads post, she points the way
+@ g15 | 0.285 0.180 0.098 | 17 | open ground between the scenes that are already there
+Kto mieczem wojuje, od miecza ginie | two knights lie on the ground, each with the sword of the other in his armour

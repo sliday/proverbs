@@ -1,0 +1,153 @@
+@ r0 | 0.135 0.540 0.150 | 21 | roofs and upper walls
+Als de kat van huis is, dansen de muizen op tafel | mice dance on a laid table on the flat porch roof with a fiddle and a cheese, a cat with a travel bag leaves
+De huik naar de wind hangen | a man on a roof ridge holds out his long hooded cloak on a pole and turns it with the wind
+Uit zijn dak gaan | a madly happy man shoots up through the red roof tiles with raised arms, and tiles fly around him
+Iets van de daken schreeuwen | a man on the ridge of a roof shouts through his hands, and every window below has a listener with a hand at the ear
+Geld over de balk gooien | a man in a loft door throws handfuls of coins over a thick hoisting beam, and people below catch them in hats
+De vuile was buiten hangen | a woman hangs terribly dirty shirts and stained socks on a line between two upper windows, and neighbours point
+@ r1 | 0.070 0.680 0.150 | 28 | roofs and upper walls
+Hoog van de toren blazen | a tiny puffed-up man blows an enormous trumpet from the top of a tower, and birds flee
+De muren hebben oren | big pink ears grow from the brick wall of a house, and two whispering men below notice them with fright
+Onder de pannen zijn | a snug man in a nightcap lies in bed under a lifted blanket of red roof tiles on the roof and smiles
+Toen was het huis te klein | a furious giant father has outgrown a small house, his arms stick out of the windows and his head out of the roof
+Daar kan de schoorsteen niet van roken | a thin man on a roof holds one tiny coin over a cold chimney and looks down it, his family shivers at the window
+Wie in een glazen huis zit, moet niet met stenen gooien | a man in a little house of glass panes on a flat roof throws a stone, and his own wall cracks
+@ r2 | 0.240 0.400 0.150 | 15 | roofs and upper walls
+Beter één vogel in de hand dan tien in de lucht | a man on a ladder at the eaves holds one small bird safe in his fist, and ten birds fly off above the roof
+@ w3 | 0.820 0.180 0.130 | 13 | water and its banks
+Tegen de stroom in zwemmen | a red-faced man in a shirt swims hard one way in the water, while a whole shoal of fish and ducks pass him the other way
+Achter het net vissen | a sad fisherman lowers his small net right behind a huge full net that others have already pulled across the water
+De grote vissen eten de kleine | a chain of fish on the water surface, each with a smaller fish in its open mouth, from giant pike to tiny minnow
+Zo glad als een aal | three men on the bank grab one long eel, it slips through all their hands and they slide over each other
+Iemand met een kluitje in het riet sturen | a gentleman hands a poor man a clod of earth and points him into tall reeds, where he sinks to his knees
+Stille wateren hebben diepe gronden | a man steps from a boat in smooth shallow-looking water and only his hat stays afloat, a quiet girl on the bank smiles
+@ w4 | 0.760 0.460 0.154 | 17 | water and its banks
+Het water staat hem aan de lippen | a man in a hat stands in the canal with the water exactly at his lower lip, and a duck looks him in the eye
+In troebel water vissen | a sly angler stirs up brown mud with a stick and pulls purses and fish from the cloudy water
+Schoon schip maken | a crew with brooms and brushes scrubs a barge until it sparkles, and old junk and a grumpy rat fly overboard
+Een spiering uitgooien om een kabeljauw te vangen | an angler dangles a tiny silver fish on his hook, and a cod as large as his boat opens its mouth for it
+Roeien met de riemen die je hebt | two cheerful men row a boat with a soup ladle and a broom
+Een oogje in het zeil houden | a sailing barge has one giant watchful human eye on its brown sail, and a boy who steals an apple freezes
+@ w5 | 0.705 0.170 0.129 | 13 | water and its banks
+De ratten verlaten het zinkende schip | a line of rats with tiny bags walks down the rope of a barge that sinks with its stern under water
+@ k6 | 0.000 0.010 0.150 | 27 | the sky
+Eén zwaluw maakt nog geen zomer | a single swallow flies over a man who sits in thin summer clothes on the last patch of snow
+Het regent pijpenstelen | thousands of long white clay pipe stems pour down from a dark cloud on people with baskets on their heads
+Luchtkastelen bouwen | a dreamy mason on a ladder lays bricks for a castle that stands on a white cloud
+Een gat in de lucht springen | a very happy man leaps so high that he leaves a man-shaped hole in the sky
+De gebraden duiven vliegen je niet in de mond | a lazy man lies on a cloud with his mouth wide open, and roasted pigeons with wings fly past him
+@ f7 | 0.000 0.160 0.130 | 13 | fields and hills in the distance
+Hoge bomen vangen veel wind | one very tall tree bends almost double in a gale and loses its leaves, the low bushes around it stand still
+Men noemt geen koe bont, of er zit een vlekje aan | a farmer inspects a wildly spotted cow with a lens and points at one more tiny spot
+Het hazenpad kiezen | a man in a helmet throws away his spear and runs down a field path in the middle of a group of hares
+Het is niet alles goud wat er blinkt | a peasant bites a shining yellow stone in the field and holds his sore jaw, a heap of the same stones beside him
+Het gras bij de buren is altijd groener | a cow in a good meadow stretches its neck over the fence to the neighbour's bright green grass, and his cow does the same
+Een klap van de molen gekregen hebben | a dizzy man with stars round his head staggers away from a windmill whose sail has just knocked off his hat
+@ f8 | 0.120 0.160 0.130 | 13 | fields and hills in the distance
+Wie het eerst komt, het eerst maalt | a sleepy winner with a sack of grain stands first at the mill door, a long row of late farmers with sacks grumbles
+Door de bomen het bos niet zien | a lost man with a map presses his nose against one tree trunk and looks for the wood that stands around him
+Bergen verzetten | a small tireless woman pushes a whole little mountain on a wheelbarrow across the flat meadow
+Met de noorderzon vertrekken | a family tiptoes over the dike with beds and pans on a handcart under a small cold sun, the landlord snores by the road
+@ g9 | 0.370 0.590 0.165 | 22 | open ground between the scenes that are already there
+Met het hoofd tegen de muur lopen | a stubborn man in shirt sleeves runs head first into a free-standing brick wall, his hat flies off and bricks crack
+De kat de bel aanbinden | a man in a breastplate and helmet nervously ties a big brass bell round the neck of a large grumpy cat
+Paarlen voor de zwijnen werpen | an elegant woman scatters shiny white pearls from a dish before fat pigs that sniff at them without interest
+Als het kalf verdronken is, dempt men de put | a farmer shovels earth into a round well while the soaked legs of a calf stick out of it
+De een scheert schapen, de ander varkens | two men sit side by side, one shears a woolly sheep with a big heap of wool, the other shears a squealing pig and gets only a few bristles
+Veel geschreeuw en weinig wol | a pig screams with its mouth wide open while a man with shears holds up one single tiny hair and people cover their ears
+@ g10 | 0.305 0.750 0.179 | 27 | open ground between the scenes that are already there
+Tussen twee stoelen in de as zitten | a surprised man sits on the ground in a heap of grey ash exactly between two empty chairs
+De ene hand wast de andere | two men bend over one tub, and each scrubs the other man's hand with soap
+Een gegeven paard moet je niet in de bek kijken | a horse with a big red bow round its neck, a man pulls its lips apart and inspects its teeth with a lens, the giver looks hurt
+De appel valt niet ver van de boom | an apple with a round face lies beside a small tree, next to a father and son with the same huge nose and the same hat
+Wie een kuil graaft voor een ander, valt er zelf in | a man with a spade tumbles head first into the pit that he has just dug, and his neighbour strolls past unharmed
+Blaffende honden bijten niet | a tiny dog barks furiously at a calm milkmaid, its open mouth shows no teeth at all
+@ g11 | 0.695 0.760 0.180 | 27 | open ground between the scenes that are already there
+De kat uit de boom kijken | a man sits on a stool with folded arms and stares patiently up at a cat on the branch of a small tree
+Een kat in de zak kopen | a buyer opens a sack at a market stall and a cat jumps out in his face, while the seller counts coins
+Oude bomen moet men niet verplanten | two men with spades try to lift an old tree in a tub, the bark of the tree has an old bearded face that weeps
+Wie boter op zijn hoofd heeft, moet uit de zon blijven | a man with a big yellow lump of butter on his head melts in the sunshine, the grease runs down his face
+Met de deur in huis vallen | a man falls flat on top of a loose wooden door on the floor of an open porch, and a family at the table drops its spoons
+De hond in de pot vinden | a late man lifts the lid of the family cooking pot and finds a dog inside that licks it clean
+@ g12 | 0.565 0.500 0.158 | 19 | open ground between the scenes that are already there
+Van de wal in de sloot raken | a man climbs out of a muddy hollow and steps straight into a deeper ditch full of water
+Schoenmaker, blijf bij je leest | a cobbler with a shoe last in his belt tries to shave a customer and has made a terrible mess of the soap
+Wie zijn billen brandt, moet op de blaren zitten | a man in smoking breeches jumps up from a hot stove and lowers himself with a painful face onto a hard stool
+De pot verwijt de ketel dat hij zwart ziet | a sooty black pot with a face and little arms points an angry finger at an equally sooty black kettle
+Vele handen maken licht werk | a dozen people lift a complete small wooden shed with ease and smile, a barrel of ale stands ready
+De koe bij de horens vatten | a small brave milkmaid grips a huge cow by both horns and looks it straight in the eye
+@ g13 | 0.000 0.810 0.184 | 28 | open ground between the scenes that are already there
+Oude koeien uit de sloot halen | two men pull a very old, bony, muddy cow with a grey beard out of a ditch with ropes
+De kip met de gouden eieren slachten | a greedy man raises an axe above a surprised hen that sits in a basket of shining golden eggs
+Er als de kippen bij zijn | hens and people in bonnets race side by side with stretched necks to a man who spills grain from a bag
+Met de kippen op stok gaan | a man in a nightcap sits asleep on a perch in a row of sleeping hens while the sun still shines
+Beter een half ei dan een lege dop | a content man spoons half a boiled egg, beside him a sad man looks into an empty eggshell
+Op eieren lopen | a man walks barefoot on tiptoe with raised arms over a path completely covered with whole eggs
+@ g14 | 0.510 0.330 0.143 | 12 | open ground between the scenes that are already there
+Een appeltje met iemand te schillen hebben | an angry woman with rolled sleeves peels an apple and points at a man who shrinks on the bench opposite
+Appels met peren vergelijken | a scholar measures an apple on one scale and a pear on the other with a deep frown
+Eén rotte appel in de mand maakt al het gave fruit te schand | a woman holds her nose at one black apple with a wicked grin in a basket, and the red apples next to it turn brown
+Met de gebakken peren zitten | a lonely man sits at a table behind a mountain of baked pears while his friends sneak away
+Zachte heelmeesters maken stinkende wonden | a timid surgeon dabs a huge bandaged foot with a feather, and everyone around holds their nose
+De kruik gaat zo lang te water tot zij breekt | a girl at the pump holds only the ear of a jug, the rest lies in pieces in a puddle at her feet
+@ g15 | 0.170 0.810 0.184 | 28 | open ground between the scenes that are already there
+De spijker op de kop slaan | a carpenter hits a giant nail right on its flat head, and the watchers clap
+Spijkers op laag water zoeken | a fussy man with a lantern crawls through a nearly dry puddle and collects rusty nails in a sieve
+Het paard achter de wagen spannen | a farmer ties a horse to the back of a loaded hay wagon, so horse and man pull in opposite directions
+Over het paard getild | a crowd lifts a vain young man so high that he sails over the saddle and off the other side of the horse
+Een olifant in een porseleinkast | an elephant stands among shelves of blue and white Delft plates that crash to the ground, the shopkeeper tears at his hair
+De beer is los | a brown bear with a broken chain dances away, and market people climb on tables and barrels
+@ g16 | 0.000 0.450 0.153 | 17 | open ground between the scenes that are already there
+Iemand een loer draaien | a jester turns a rag puppet on a string to distract a gentleman, and pulls the chair away from behind him
+Iemand een rad voor ogen draaien | a trickster spins a small painted wheel right in front of a man's crossed eyes and takes the purse from his belt
+Iemand een oor aannaaien | a tailor with needle and thread sews a third large donkey ear onto the hat of a trusting man
+Iemand bij de neus nemen | a laughing woman leads a silly man in a circle by his long nose with two fingers
+Het neusje van de zalm | a fishwife offers the tip of a giant salmon on a velvet cushion to a delighted fat gentleman
+Boter bij de vis | a fishwife holds a fish in one hand and holds out the other palm, the buyer must put a lump of butter in it
+@ g17 | 0.470 0.810 0.184 | 28 | open ground between the scenes that are already there
+Een open deur intrappen | a man in heavy boots kicks with all his force at a door frame whose door stands wide open, and flies through it
+Wie niet sterk is, moet slim zijn | a small boy lifts a giant stone with a long lever while a strong man sweats next to it without success
+Zoals de waard is, vertrouwt hij zijn gasten | a shifty innkeeper with a stolen spoon in his sleeve chains every mug to the table before his guests
+Buiten de waard rekenen | three guests cheerfully divide coins at an outdoor table, and behind them stands the innkeeper with a very long slate of chalk strokes
+Wie het laatst lacht, lacht het best | an old man on a barrel roars with laughter while three young mockers with wet faces have stopped laughing
+De beste stuurlui staan aan wal | five fat men with pipes on a bench shout advice and point at a ship's wheel that a poor sailor turns
+@ g18 | 0.825 0.750 0.179 | 27 | open ground between the scenes that are already there
+Als er één schaap over de dam is, volgen er meer | one sheep crosses a narrow earth dam over a ditch, and a long queue of sheep trots after it
+Een wolf in schaapskleren | a wolf wears a woolly sheepskin with buttons in the middle of a flock, its grey tail and teeth show
+Bij de duivel te biecht gaan | a man kneels and whispers into the ear of a horned devil who sits on a chair and secretly smiles
+Een kaars voor de duivel branden | a careful man lights a tall candle before a wooden devil statue and bows with his hat in his hand
+Wie wind zaait, zal storm oogsten | a sower throws little puffs of air from his seed basket, and behind him whirlwinds grow from the furrows and take his hat
+Een ezel stoot zich geen twee keer aan dezelfde steen | a donkey with a bandaged knee steps politely round a big stone, and its rider falls over the same stone
+@ g19 | 0.105 0.370 0.146 | 14 | open ground between the scenes that are already there
+Al draagt een aap een gouden ring, het is en blijft een lelijk ding | a monkey in a silk dress admires a gold ring on its finger in a hand mirror, and the maids giggle
+Nu komt de aap uit de mouw | a card player lifts his arm and a small monkey tumbles out of his wide sleeve onto the table
+De kogel is door de kerk | an iron cannon ball has flown clean through a small model church, and the relieved builders shake hands
+Haastige spoed is zelden goed | a running baker with one shoe trips over his own apron, and his loaves fly through the air
+De morgenstond heeft goud in de mond | an early riser in a nightshirt yawns toward the light, and his open mouth shines full of gold coins
+Wie het kleine niet eert, is het grote niet weerd | a man kicks a small copper coin away, and a big sack of gold on legs turns its back on him
+@ g20 | 0.385 0.290 0.140 | 12 | open ground between the scenes that are already there
+Water naar de zee dragen | a sweating man with a yoke and two full buckets pours water into a huge pond that already overflows
+Dweilen met de kraan open | a woman mops a big puddle on her knees while a barrel tap behind her keeps running at full force
+De druppel die de emmer doet overlopen | one last drop falls from a jug into a brim-full bucket and a flood bursts over the shoes of an angry woman
+De bloemetjes buiten zetten | a whole family in party hats carries pots of flowers out of the door and dances round them with mugs
+Een vinger in de pap hebben | a sly man sticks one finger in the big porridge pot of a family that eats, and stirs with it
+Zijn neus in andermans zaken steken | a man with an enormously long nose pokes it into the open chest of two surprised merchants
+@ g21 | 0.450 0.640 0.169 | 23 | open ground between the scenes that are already there
+Kaas van iets gegeten hebben | a wise fat man with half a giant yellow cheese under his arm explains a clock to three hungry pupils
+Zich de kaas niet van het brood laten eten | a stout woman slaps the hand of a man who tries to pull the slice of cheese off her bread with his teeth
+Met zijn neus in de boter vallen | a traveller trips on a step and lands with his face deep in a tub of golden butter, and smiles
+Iemand het gras voor de voeten wegmaaien | a mower cuts the grass right in front of another mower's toes, who stands with a raised scythe and nothing left
+Als twee honden vechten om een been, loopt de derde ermee heen | two dogs wrestle in the dust while a third small dog trots away happily with their big bone
+Een spaak in het wiel steken | a grinning man pushes a thick stick between the spokes of a rolling cart wheel and the driver tips forward
+@ g22 | 0.600 0.810 0.184 | 28 | open ground between the scenes that are already there
+Als de vos de passie preekt, boer, pas op je ganzen | a fox in a long black gown speaks from a small pulpit to a row of listening geese, a farmer spreads his arms to guard them
+Iets niet onder stoelen of banken steken | a proud man puts a giant ham and a trumpet high on top of a chair and a bench for all to see, a boy finds nothing beneath them
+Met grote heren is het slecht kersen eten | a rich lord in a lace collar eats cherries from a bowl and spits the stones in the face of a poor man beside him
+Van een mug een olifant maken | a frightened man points at a tiny mosquito on a post, whose shadow on a white sheet has the shape of a huge elephant
+@ g23 | 0.570 0.270 0.138 | 12 | open ground between the scenes that are already there
+Je moet de huid niet verkopen voordat de beer geschoten is | a hunter takes coins from a furrier for a bear skin, while the living bear looks over his shoulder
+Als je van de duivel spreekt, trap je op zijn staart | two gossiping women lean together, and one stands on the long tail of a small red devil who yelps behind them
+De wijste geeft toe | two rams with hats meet on a narrow plank over a ditch, and one steps back with a polite bow
+Door de mand vallen | a surprised man drops through the broken bottom of a big wicker basket that hangs from a wooden post
+Iemand om de tuin leiden | a smiling woman leads a blindfolded man by the hand round and round the outside of a small fenced garden
+Met twee maten meten | a grain merchant fills a huge jug for a rich lady and a thimble-sized jug for a poor widow

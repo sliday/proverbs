@@ -1,0 +1,13 @@
+@ h0 | .395 .840 .150 | 55 | open ground between the scenes that are already there
+Hunger is the best sauce | a ragged man eats an old boot with delight, a knife and fork in his hands
+Many a slip between cup and lip | a man lifts a goblet to his mouth and trips, the wine flies over his face
+@ h1 | .040 .200 .120 | 14 | open ground between the scenes that are already there
+Leaving no stone unturned | a man on his knees turns over stones, a long trail of turned stones behind him
+Enough is as good as a feast | a small woman happily eats one bowl of soup beside a groaning man with a huge belly
+The proof of the pudding is in the eating | a judge-like man with a napkin tastes a huge round steaming pudding
+@ h2 | .600 .740 .130 | 58 | open ground between the scenes that are already there
+Love is blind | a blindfolded bridegroom kisses a goat in a bridal veil on the cheek
+@ h3 | .240 .250 .115 | 20 | open ground between the scenes that are already there
+You can't make an omelette without breaking eggs | a cheerful cook smashes eggs with a hammer over a pan, yolk on his face
+Fine words butter no parsnips | a flatterer bows and speaks to a dish of dry parsnips while an old wife waits with an empty butter dish
+The way to a man's heart is through his stomach | a woman feeds a spoon of pie to a man whose shirt is open and shows a painted red heart on his belly

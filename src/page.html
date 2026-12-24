@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{title}}: {{goal}}</title>
+<meta name="description" content="{{desc}}">
+<meta property="og:title" content="{{title}}: {{goal}}">
+<meta property="og:description" content="{{desc}}">
+<meta property="og:image" content="{{origin}}/{{code}}/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#231a12">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23a53a22'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23f3e6c8' stroke-width='3'/></svg>">
+<link rel="preload" href="/fonts/im-fell-dw-pica-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main id="map" aria-label="Zoomable painting"></main>
+
+<header class="title">
+  <div class="intro">
+    <p class="land">{{title}}</p>
+    <h1>{{goal}}</h1>
+    <p id="how">{{howto}}</p>
+    <p id="by" class="by" hidden></p>
+    <nav class="lands">{{countries}}</nav>
+  </div>
+  <div class="hud">
+    <p id="score" aria-live="polite"></p>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="acts"><button id="give">{{give}}</button><button id="results" hidden>{{results}}</button></div>
+  </div>
+</header>
+
+<nav class="tools" aria-label="Map controls">
+  <button id="zin" aria-label="{{zin}}" title="{{zin}} (+)"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button id="zout" aria-label="{{zout}}" title="{{zout}} (-)"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button id="home" aria-label="{{home}}" title="{{home}} (0)"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM8 10h8v4H8z"/></svg></button>
+  <button id="marks" aria-label="{{marks}}" aria-pressed="true" title="{{marks}} (H)"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+  <button id="full" aria-label="{{full}}" title="{{full}} (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button id="list" aria-label="{{list}}" aria-expanded="false" aria-controls="index" title="{{list}} (/)"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+</nav>
+
+<article id="card" class="card" hidden>
+  <button id="close" class="x" aria-label="{{close}}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <form id="play" autocomplete="off">
+    <h2><label for="g">{{ask}}</label></h2>
+    <div class="try"><input id="g" maxlength="140" placeholder="{{ph}}" enterkeyhint="go" autocapitalize="sentences" spellcheck="false"><button id="go">{{guess}}</button></div>
+    <p class="left"><span id="pips" aria-hidden="true"></span><span id="left"></span></p>
+    <p id="say" aria-live="polite"></p>
+    <div class="walk"><button type="button" id="skip">{{skip}}</button><button type="button" id="friend" class="quiet">{{friend}}</button></div>
+  </form>
+  <div id="read">
+    <p id="stamp"></p>
+    <h2 id="p"></h2>
+    <p id="m"></p>
+    <div class="walk"><button id="prev">{{prev}}</button><button id="next">{{next}}</button><button id="share" class="quiet">{{share}}</button></div>
+  </div>
+</article>
+
+<aside id="index" class="index" hidden aria-label="{{list}}">
+  <label for="q">{{find}}</label>
+  <input id="q" type="search" placeholder="{{hint}}" autocomplete="off">
+  <ol id="rows"></ol>
+</aside>
+
+<dialog id="end">
+  <button id="shut" class="x" aria-label="{{close}}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <img id="pic" alt="" width="1080" height="1350">
+  <div>
+    <h2 id="done"></h2>
+    <p id="rank"></p>
+    <button id="dare" class="main">{{challenge}}</button>
+    <p class="links"><a id="x" target="_blank" rel="noopener">X</a><a id="wa" target="_blank" rel="noopener">WhatsApp</a><a id="tg" target="_blank" rel="noopener">Telegram</a><button id="copy">{{share}}</button><a id="save" download="proverbs.png">{{save}}</a></p>
+    <button id="again" class="quiet">{{again}}</button>
+  </div>
+</dialog>
+<dialog id="sure"><p>{{sure}}</p><div class="walk"><button id="yes">{{yes}}</button><button id="no" class="quiet">{{no}}</button></div></dialog>
+
+<noscript><img src="/{{code}}/painting.jpg" alt="{{title}}" style="width:100%"></noscript>
+<script src="/vendor/openseadragon.min.js"></script>
+<script src="/{{code}}/scenes.js"></script>
+<script>window.UI={{ui_json}};window.LAND="{{code}}"</script>
+<script src="/app.js"></script>
+</body>
+</html>

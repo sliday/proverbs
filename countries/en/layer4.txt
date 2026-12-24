@@ -1,0 +1,64 @@
+@ g0 | 0.490 0.190 0.105 | 16 | open ground between the scenes that are already there
+Many a slip between cup and lip | a man lifts a goblet to his mouth and trips, the wine flies over his face
+The proof of the pudding is in the eating | a judge-like man with a napkin tastes a huge round steaming pudding
+Hunger is the best sauce | a ragged man eats an old boot with delight, a knife and fork in his hands
+You can't make an omelette without breaking eggs | a cheerful cook smashes eggs with a hammer over a pan, yolk on his face
+Fine words butter no parsnips | a flatterer bows and speaks to a dish of dry parsnips while an old wife waits with an empty butter dish
+Enough is as good as a feast | a small woman happily eats one bowl of soup beside a groaning man with a huge belly
+@ g1 | 0.105 0.660 0.137 | 49 | open ground between the scenes that are already there
+The way to a man's heart is through his stomach | a woman feeds a spoon of pie to a man whose shirt is open and shows a painted red heart on his belly
+Love is blind | a blindfolded bridegroom kisses a goat in a bridal veil on the cheek
+@ g2 | 0.260 0.660 0.137 | 49 | open ground between the scenes that are already there
+Marry in haste, repent at leisure | a couple run hand in hand while a second couple sit chained back to back on a bench
+Beauty is in the eye of the beholder | a man gazes in rapture through a magnifying glass at a very ugly woman who smiles
+@ g3 | 0.655 0.190 0.105 | 16 | open ground between the scenes that are already there
+A new broom sweeps clean | a proud young servant sweeps with a huge new broom and sweeps even the old servant away
+Cut your coat according to your cloth | a tailor fits a fat man with a coat that is far too tiny, a small scrap of cloth in hand
+Clothes make the man | an ass in a rich doctor's gown and hat receives bows from two peasants
+An old ox makes a straight furrow | an old grey ox pulls a plough and leaves one perfectly straight line
+Don't put new wine in old bottles | an old leather wineskin bursts and sprays red wine over a man with a funnel
+He would give you the shirt off his back | a bare-chested man hands his own shirt to a shivering beggar
+@ g4 | 0.000 0.660 0.137 | 49 | open ground between the scenes that are already there
+Charity begins at home | a rich woman gives bread to strangers while her own thin child tugs at her skirt
+Beggars can't be choosers | a beggar turns up his nose at a pair of old shoes that a boy offers
+@ g5 | 0.865 0.700 0.140 | 52 | open ground between the scenes that are already there
+If wishes were horses, beggars would ride | a ragged beggar gallops on a see-through pale ghostly white horse
+Let bygones be bygones | two old enemies bury a sword in a small hole together
+@ g6 | 0.695 0.710 0.140 | 52 | open ground between the scenes that are already there
+To have an axe to grind | a man with sly eyes grinds an axe on a round grindstone while he smiles at a visitor
+@ g7 | 0.260 0.410 0.120 | 32 | open ground between the scenes that are already there
+A bad penny always turns up | a housewife opens her door-high chest and the same grinning rogue with a coin for a face climbs out
+Great oaks from little acorns grow | a tiny acorn in an old man's palm, and a boy beside him measures it with a very long ruler
+As the twig is bent, so grows the tree | a teacher bends a small sapling, and beside it a boy leans at the same angle
+Spare the rod and spoil the child | a fat child sits on a throne of cushions and throws sweets at his kneeling parents
+@ g8 | 0.335 0.260 0.110 | 19 | open ground between the scenes that are already there
+Fools rush in where angels fear to tread | a jester runs laughing into a patch of thistles while a small angel stops at the edge
+Give him enough rope and he'll hang himself | a man is wound from head to foot in a huge tangle of rope and trips over it, a patient neighbour holds the coil
+Waste not, want not | an old wife saves a single crumb with great care in a chest full of crumbs
+Pride comes before a fall | a very proud gentleman with his nose in the air steps on a cabbage leaf and slips
+Haste makes waste | a running baker drops all his pies
+You can't fit a quart into a pint pot | a man pours a very large jug in a tiny mug and the beer floods his shoes
+@ g9 | 0.425 0.850 0.150 | 60 | open ground between the scenes that are already there
+To split hairs | two scholars with a tiny axe split one long hair on a chopping block
+@ g10 | 0.520 0.650 0.136 | 49 | open ground between the scenes that are already there
+To have a bee in your bonnet | a woman hops with a giant bee stuck in her bonnet
+To have a frog in your throat | a singer opens his mouth and a green frog looks out of it
+@ g11 | 0.600 0.450 0.123 | 35 | open ground between the scenes that are already there
+Cat got your tongue? | a smug cat holds a long pink tongue in its paws before a man who points to his open mouth
+To carry coals to Newcastle | a sweating man drags a sack of coal up to a heap of coal as high as a house
+To buy a pig in a poke | a buyer peers in a wriggling sack and finds a cat's face, the seller counts his money
+@ g12 | 0.690 0.330 0.114 | 25 | open ground between the scenes that are already there
+To go the whole hog | a man sits at a table and starts to eat an entire roast pig alone
+To have your head in the clouds | a very tall thin man whose head is hidden in a small low cloud walks into a bucket
+To follow like sheep | men with sheep's heads walk one behind another behind a shepherd's crook
+To separate the sheep from the goats | a judge at a small gate sends sheep left and goats right
+To play second fiddle | a big fiddler with a huge fiddle hides a sad little one with a tiny fiddle
+To face the music | a frightened man in a nightcap stands before six loud trumpeters who blow in his face
+@ g13 | 0.465 0.440 0.122 | 34 | open ground between the scenes that are already there
+To blow your own trumpet | a vain man blows a trumpet that bends round to his own ear
+To be tied to your mother's apron strings | a grown bearded man is tied to the long apron strings of a small old woman
+To wear the trousers | a wife proudly pulls on her husband's breeches while he stands in his shirt
+@ g15 | 0.145 0.850 0.150 | 60 | open ground between the scenes that are already there
+To put a sock in it | a woman stuffs a long woollen stocking in the mouth of a shouting man
+@ g16 | 0.560 0.170 0.104 | 16 | open ground between the scenes that are already there
+To be like chalk and cheese | a white chalk-faced thin man and a round yellow cheese-faced fat man sit back to back

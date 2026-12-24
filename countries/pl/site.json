@@ -1,0 +1,4 @@
+{"lang":"pl","name":"Polska","order":2,"title":"Polskie przysłowia",
+"lede":"{{count}} przysłów i powiedzeń odegranych dosłownie w jednej polskiej wsi.",
+"desc":"Jeden wielki obraz polskiej wsi, w której ludzie dosłownie odgrywają polskie przysłowia. Przybliż i znajdź je wszystkie.",
+"ui":{"scene":"Scena {i} z {n}","prev":"Poprzednia","next":"Następna","share":"Kopiuj link","copied":"Skopiowano link","close":"Zamknij","find":"Znajdź przysłowie","hint":"kot, koń, diabeł…","none":"Nie ma takiego przysłowia w tej wsi. Spróbuj krótszego słowa.","zin":"Przybliż","zout":"Oddal","home":"Cały obraz","marks":"Pokaż lub ukryj punkty","full":"Pełny ekran","list":"Wszystkie przysłowia","how":"Przewijaj lub szczypnij, aby przybliżyć. Naciśnij punkt, aby przeczytać."}}

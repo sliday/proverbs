@@ -1,0 +1,181 @@
+# kind | proverb | visual | meaning
+g | Gdzie kucharek sześć, tam nie ma co jeść | six stout women cooks in headscarves quarrel round one empty overturned cauldron, a hungry man holds an empty bowl | Gdy za dużo osób robi to samo, nic z tego nie wychodzi.
+g | Nie chwal dnia przed zachodem słońca | a man dances and toasts with a mug while a thunder cloud drops hail just behind him | Nie ciesz się, zanim sprawa się skończy.
+g | Kto pod kim dołki kopie, ten sam w nie wpada | a man with a spade falls head first in the pit he has just dug, his intended victim walks by calmly | Kto szkodzi innym, sam na tym ucierpi.
+g | Darowanemu koniowi w zęby się nie zagląda | a horse with a red ribbon, a man prises its mouth open and looks at the teeth, the giver is hurt | Prezentów się nie krytykuje.
+g | Nie dziel skóry na niedźwiedziu | two hunters draw chalk lines on the back of a living brown bear that looks round at them | Nie dziel zysku, którego jeszcze nie masz.
+g | Kto rano wstaje, temu Pan Bóg daje | an early riser in a nightshirt stretches as a shower of bread loaves and apples falls from a ray of light in his arms | Wczesne wstawanie się opłaca.
+g | Baba z wozu, koniom lżej | an angry stout woman jumps from a wagon with her bundle, and the horses smile and prance | Bez kłopotliwej osoby jest łatwiej.
+g | Trafiła kosa na kamień | a mower's scythe strikes a big stone, sparks fly and the blade breaks | Ktoś trafił na równie twardego przeciwnika.
+g | Jak sobie pościelesz, tak się wyśpisz | a man lies in a bed of thorns and stones that he makes up himself in the open | Sam odpowiadasz za skutki swoich czynów.
+g | Co za dużo, to niezdrowo | a hugely swollen man lies on his back among empty dishes with one last dumpling at his lips | Nadmiar szkodzi.
+g | Nosił wilk razy kilka, ponieśli i wilka | four sheep carry a wolf that is tied by its feet to a pole | Kto długo krzywdzi innych, w końcu sam wpadnie.
+g | Dopóty dzban wodę nosi, dopóki mu się ucho nie urwie | a girl stares at the broken ear of a clay jug in her hand as the jug smashes and water splashes | Wszystko ma swój kres.
+g | Mądry Polak po szkodzie | a nobleman in a red kontusz robe slaps his forehead beside his cart with a broken wheel in a ditch | Rozum przychodzi, gdy jest już za późno.
+g | Gość w dom, Bóg w dom | a family bows with bread and salt to a dusty wanderer whose hat shines like a halo | Gościa trzeba przyjąć z honorem.
+g | Bez pracy nie ma kołaczy | a sweating baker's wife kneads dough beside big round cakes, a lazy man holds out an empty plate | Kto nie pracuje, ten nic nie ma.
+g | Jak Kuba Bogu, tak Bóg Kubie | two peasants hit each other at the same moment with the same kind of sack | Dostajesz to, co sam dajesz.
+g | Zamienił stryjek siekierkę na kijek | a proud old uncle walks off with a thin stick while a grinning man keeps his good axe | Zrobił zły interes.
+g | Nie taki diabeł straszny, jak go malują | a painter paints a terrible monster on canvas while his model, a small shy devil, sits on a stool | Rzecz jest mniej groźna, niż się wydaje.
+g | Gdzie diabeł nie może, tam babę pośle | a tired devil leans on a wall and points the way to an old woman with rolled sleeves | Kobieta poradzi sobie tam, gdzie inni nie mogą.
+g | Pasuje jak wół do karety | a big ox is harnessed to an elegant golden carriage with a puzzled coachman | Zupełnie nie pasuje.
+g | Pasuje jak kwiatek do kożucha | a bearded man in a heavy sheepskin coat has one enormous pink flower pinned on it | Ozdoba zupełnie nie na miejscu.
+g | Wyskoczył jak filip z konopi | a hare with wide eyes jumps out of a patch of tall hemp in front of startled people | Odezwał się nagle i niemądrze.
+g | Raz kozie śmierć | a brave goat with a helmet on its head marches with closed eyes over a plank toward a wolf | Trzeba zaryzykować.
+g | Przyszła koza do woza | a stubborn goat kneels before a wagon full of hay and begs its owner | Kto wcześniej odmawiał, teraz sam prosi.
+g | Kruk krukowi oka nie wykole | two black ravens in judge's collars shake wings and cover each other's eyes gently | Swój swojemu nie zaszkodzi.
+g | Jajko mądrzejsze od kury | an egg with little legs and glasses lectures a hen from a stump | Młody poucza doświadczonego.
+g | Gdyby kózka nie skakała, toby nóżki nie złamała | a goat with one leg in a big bandage leans on a crutch beside a fence | Kto nie uważa, ten sobie szkodzi.
+g | Zapomniał wół, jak cielęciem był | an old ox with a cane scolds a playful calf | Starsi zapominają, że byli młodzi.
+g | Krowa, która dużo ryczy, mało mleka daje | a cow bellows with a wide open mouth, and a milkmaid shows one single drop in her pail | Kto dużo mówi, mało robi.
+g | Nie kupuj kota w worku | a buyer opens a sack at the market and an angry cat looks out | Sprawdź, zanim kupisz.
+g | Pierwsze koty za płoty | several cats fly in an arc over a wicker fence, a man wipes his hands with a smile | Pierwsza próba może się nie udać.
+g | Odwracać kota ogonem | a sly man turns a cat round by its tail so that its back faces a confused woman | Przekręcać fakty.
+g | Biegać jak kot z pęcherzem | a cat with a blown-up bladder tied to its tail races in panic | Biegać nerwowo bez celu.
+g | Ciągnie wilka do lasu | a wolf in a peasant's shirt on a chain leans with longing toward a birch wood | Natura zawsze wygra.
+g | Nie wywołuj wilka z lasu | a foolish boy blows a horn at the trees and a wolf's head looks out behind him | Nie prowokuj nieszczęścia.
+g | O wilku mowa | gossips at a table point and shout as a wolf politely enters with a hat in its paw | Zjawił się ten, o kim mówiono.
+g | Patrzeć jak sroka w gnat | a magpie stares with one eye at a big bone on the ground | Wpatrywać się uporczywie.
+g | Złapać dwie sroki za ogon | a man holds two magpies by their tails as they pull him in opposite directions | Robić dwie rzeczy naraz.
+g | Każda sroka swój ogon chwali | three magpies in a row show off their own long tails with a hand mirror | Każdy chwali to, co jego.
+g | Nie mój cyrk, nie moje małpy | a calm peasant walks past with his back turned while monkeys in little jackets wreck a small travelling circus tent | To nie moja sprawa.
+g | Robić z igły widły | a smith proudly shows a tiny needle in one hand and a giant pitchfork in the other to a frightened crowd | Przesadnie wyolbrzymiać.
+g | Szukać igły w stogu siana | a man is waist-deep in a scattered haystack with a candle | Szukać czegoś prawie niemożliwego do znalezienia.
+g | Rzucać grochem o ścianę | an angry woman throws handfuls of dry peas at a log wall and they bounce back | Mówić komuś na próżno.
+g | Lać wodę | a stout orator on a barrel speaks as he pours water from two jugs, listeners stand in the puddle | Mówić dużo i bez treści.
+g | Kłamstwo ma krótkie nogi | a liar with very short legs runs in vain from a pursuer who catches his collar | Kłamstwo szybko wychodzi na jaw.
+g | Prawda w oczy kole | a woman holds up a mirror to a man who covers his eyes, sharp rays strike his face | Prawdy nie lubimy słuchać.
+g | Mieć muchy w nosie | a sulky lady sits with crossed arms while three big flies walk out of her nose | Być obrażonym i kapryśnym.
+g | Bułka z masłem | a tiny child carries a huge buttered roll above its head with one finger | Coś bardzo łatwego.
+g | Wpaść jak śliwka w kompot | a man with a round purple plum body falls in an enormous pot of compote | Znaleźć się nagle w kłopocie.
+g | Flaki z olejem | a dull speaker on a stool makes a whole bench of peasants fall asleep on each other over bowls of tripe | Coś bardzo nudnego.
+g | Musztarda po obiedzie | a servant runs with a huge mustard pot to a table where the guests already sleep over empty plates | Pomoc przyszła za późno.
+g | Obiecanki cacanki, a głupiemu radość | a rich man shows an empty hand with a big gesture and a simple man dances with joy | Obietnice bez pokrycia.
+g | Bogatemu diabeł dzieci kołysze | a devil gently rocks a gilded cradle beside a sleeping rich man on a pile of money | Bogatym wszystko przychodzi łatwo.
+g | Biednemu zawsze wiatr w oczy | a ragged man leans in a strong wind that blows leaves in his face, beside him a rich man stands in calm air | Biedny ma zawsze pod górę.
+g | Syty głodnego nie rozumie | a fat man with a goose leg shrugs before a very thin man with an empty bowl | Kto ma dość, nie pojmie cudzej biedy.
+g | Pańskie oko konia tuczy | a landowner with one enormous eye stares at a very fat shiny horse | Dobry gospodarz sam wszystkiego dogląda.
+g | Wolnoć, Tomku, w swoim domku | a man rides a horse and fires a horn inside his own tiny open-fronted hut, plaster falls on the neighbour | U siebie każdy robi, co chce.
+g | Wart Pac pałaca, a pałac Paca | a pompous nobleman hugs a small model palace, both equally crooked | Jeden wart drugiego.
+g | Szlachcic na zagrodzie równy wojewodzie | a poor nobleman in patched robes and a sabre stands proudly on a stool, eye to eye with a grand governor | Każdy wolny człowiek jest równy możnemu.
+g | Zastaw się, a postaw się | a man in only his shirt carries out his last chair to a pawnbroker while guests feast at his rich table | Wydać ostatni grosz, żeby się pokazać.
+g | Nadzieja matką głupich | a dreamy mother in green feeds three grown men in fool's caps on her lap | Nie licz na samo szczęście.
+g | Z pustego i Salomon nie naleje | a crowned king tips a jug upside down over a cup and nothing comes out | Nie da się dać tego, czego nie ma.
+g | Czym chata bogata, tym rada | a poor smiling couple offer a single onion and a jug on a cloth to guests | Dzielimy się tym, co mamy.
+g | Kto daje i odbiera, ten się w piekle poniewiera | a boy tugs a toy horse back from a little girl, and a small devil pulls him by the trouser leg to a smoking hole | Prezentów się nie zabiera.
+g | Gdzie dwóch się bije, tam trzeci korzysta | two men wrestle in the dust while a third walks off with their sausage | Spór dwóch daje zysk trzeciemu.
+g | Indyk myślał o niedzieli, a w sobotę łeb mu ścięli | a turkey in a Sunday hat dreams on a stump, and behind it a cook hides an axe behind her back | Plany mogą się nagle skończyć.
+g | Kogut na własnych śmieciach śmielszy | a small rooster with puffed chest stands on a dung heap and scares a large dog | U siebie każdy jest odważny.
+g | Uderz w stół, a nożyce się odezwą | a man bangs his fist on a table, and a pair of scissors with a face jumps up and shouts | Winny sam się zdradza.
+g | Mieć węża w kieszeni | a miser reaches in his coat pocket and a big snake looks out of it, a waiter stands with the bill board | Być skąpym.
+g | Wiercić dziurę w brzuchu | a small woman turns a big carpenter's hand drill against the padded belly of a bored husband | Męczyć kogoś ciągłym proszeniem.
+g | Stroić się w cudze piórka | a crow with peacock feathers tied to its tail struts before laughing birds | Chwalić się cudzą zasługą.
+g | Nie szata zdobi człowieka | a pig in a rich embroidered nobleman's coat stands beside a noble old man in rags | Wygląd nie świadczy o wartości.
+g | Jak cię widzą, tak cię piszą | a clerk with a quill draws a portrait of a man in a fine hat, whose back side is all rags | Ludzie oceniają po wyglądzie.
+g | Czego Jaś się nie nauczył, tego Jan nie będzie umiał | a big bearded man sits squeezed in a tiny school bench among small children and cannot read | Trzeba się uczyć za młodu.
+g | Czym skorupka za młodu nasiąknie, tym na starość trąci | an old woman sniffs a broken clay pot and holds her nose, beside her a child pours milk in a new pot | Nawyki z młodości zostają na zawsze.
+g | Niedaleko pada jabłko od jabłoni | an apple tree with a man's face, and under it apples with the same face and moustache | Dzieci są podobne do rodziców.
+g | Stara miłość nie rdzewieje | two very old lovers hug a shining heart-shaped padlock beside a heap of rusty iron | Pierwszego uczucia się nie zapomina.
+g | Kto się lubi, ten się czubi | a boy and a girl pull each other's hair and blush | Drobne kłótnie są oznaką sympatii.
+g | Serce nie sługa | a big red heart with legs runs away from a master who holds out a servant's apron | Uczuciom nie można rozkazać.
+g | Jak pies z kotem | a dog and a cat in peasant clothes quarrel across a small table with a broken plate | Żyć w ciągłej kłótni.
+g | Dobrymi chęciami piekło jest wybrukowane | a devil lays paving stones shaped like red hearts on a road that ends in a smoking pit | Same dobre zamiary nie wystarczą.
+g | Mówił dziad do obrazu | an old beggar talks and gestures to a painted portrait on an easel that stares away | Mówić do kogoś, kto nie słucha.
+g | Porywać się z motyką na słońce | a small man on a haystack swings a hoe at a low golden sun with a face | Brać się za rzecz niemożliwą.
+g | Na złodzieju czapka gore | a thief runs through the crowd with his fur cap in flames | Winny zdradza się sam.
+g | Okazja czyni złodzieja | a man looks at an open unguarded purse on a bench and his hand already grows long toward it | Łatwa sposobność kusi.
+g | Diabeł tkwi w szczegółach | a watchmaker looks through a big lens at a clock, in whose wheels sits a tiny red devil | Trudności kryją się w drobiazgach.
+g | Mieć dwie lewe ręce | a clumsy man with two left hands holds a broken chair and a hammer | Być bardzo niezręcznym.
+g | Siedzieć jak na szpilkach | a nervous man sits on a stool full of long upright pins | Bardzo się niecierpliwić.
+g | Złapał Kozak Tatarzyna, a Tatarzyn za łeb trzyma | two warriors in old costume hold each other tight by collar and hair, neither can move | Zwycięzca sam wpadł w pułapkę.
+r | Wyrzucić drzwiami, wróci oknem | a man is pushed out of the inn's door while the same man climbs back in through the window next to it | Natręta trudno się pozbyć.
+r | Gdy kota nie ma, myszy harcują | mice in Kraków costume dance and play a double bass on the roof while a cat leaves with a travel bag | Bez nadzoru każdy robi, co chce.
+r | Kto sieje wiatr, ten zbiera burzę | an old man on a roof throws a puff of wind from a bag and a whirlwind lifts the shingles and his hat | Złe czyny wracają ze zdwojoną siłą.
+r | Lepszy wróbel w garści niż gołąb na dachu | a man on a ladder at the eaves holds a sparrow in his fist and looks at a fat pigeon on the roof ridge | Lepsza mała rzecz pewna niż duża niepewna.
+r | Ściany mają uszy | big human ears grow from the log wall next to two whispering women | Uważaj, co mówisz, ktoś może słuchać.
+r | Nie od razu Kraków zbudowano | on a flat roof a patient mason lays the first brick of a tiny model of Kraków's church towers | Wielkie dzieła wymagają czasu.
+r | Wleźć na głowę | a small child stands on the head of a patient grandfather on the porch and pulls his ears | Zupełnie kogoś zdominować.
+r | Gdzie drwa rąbią, tam wióry lecą | a woodcutter chops logs beside the wall and flying chips stick in the hats and soup of the people round him | Przy dużej pracy zdarzają się szkody.
+r | Dać komuś kosza | a proud girl in the window drops an empty basket on the head of a suitor with flowers | Odrzucić zalotnika.
+r | Pijany jak bela | two men carry a stiff drunken man, rolled like a bale of cloth, out of the inn | Bardzo pijany.
+w | Tonący brzytwy się chwyta | a man up to his neck in the water grabs at an open razor that lies on a floating plank | W rozpaczy łapiemy się wszystkiego.
+w | Cicha woda brzegi rwie | a quiet modest girl sits by a calm river while the bank behind her falls away with a surprised man | Spokojni ludzie potrafią zaskoczyć.
+w | Nie wchodzi się dwa razy do tej samej rzeki | a philosopher in a toga lifts one wet foot from the river and looks at it in doubt | Nic nie zdarza się dwa razy tak samo.
+w | Ryba psuje się od głowy | a giant fish on the bank has a rotten green head with a crown, and people hold their noses | Zło zaczyna się od przywódców.
+w | Gdy się człowiek spieszy, to się diabeł cieszy | a running man falls from the footbridge with his baskets while a little devil on the rail claps | Pośpiech prowadzi do błędów.
+w | Czuć się jak ryba w wodzie | a happy man in shirt and hat lies in the stream among fish and smokes a pipe | Czuć się swobodnie i na miejscu.
+w | Na bezrybiu i rak ryba | a hungry angler puts one small crayfish with pride on a huge plate | Gdy brak dobrego, wystarczy gorsze.
+w | Dzieci i ryby głosu nie mają | a row of children and big fish sit side by side on a bench with cloths tied over their mouths, an old man raises a finger | Dzieci mają milczeć przy dorosłych.
+w | Woda na młyn | a sly man pours one more bucket on the mill wheel and rubs his hands | Coś, co pomaga czyjejś sprawie.
+w | Pływać jak siekiera | a man sinks straight down with an axe tied to his belt, only bubbles and his hat remain | Zupełnie nie umieć pływać.
+w | Kto nie ryzykuje, ten nie pije szampana | a man walks on a thin rope over the river to a bottle and a glass on the far post | Bez ryzyka nie ma nagrody.
+w | Nabić kogoś w butelkę | a trickster pushes a small gentleman with a stick into a giant green glass bottle on the bank | Oszukać kogoś.
+k | Jedna jaskółka wiosny nie czyni | a single swallow flies over a shivering man in summer clothes on a patch of snow | Jeden dobry znak to za mało.
+k | Bujać w obłokach | a dreamer lies in a cradle that swings from a white cloud | Marzyć i nie widzieć rzeczywistości.
+k | Obiecywać złote góry | a trickster in the air on a cloud paints shining golden mountains above the real ones | Składać obietnice bez pokrycia.
+k | Spadł jak z nieba | a smiling man with a loaf of bread falls gently out of the sky into the arms of a family | Pojawił się w najlepszej chwili.
+r | Z deszczu pod rynnę | a man flees from the rain right under a broken gutter that pours all its water on his head | Z jednego kłopotu w gorszy.
+g | Obiecywać gruszki na wierzbie | a smooth talker shows a crowd a willow tree hung with big yellow pears | Obiecywać rzeczy niemożliwe.
+g | Modli się pod figurą, a diabła ma za skórą | a pious man kneels at the roadside shrine while a little red devil looks out from under the collar of his coat | Udaje pobożnego, a jest zły.
+f | Dać kurze grzędę, ona: wyżej siędę | a hen stands on top of a very tall ladder on a perch and still flaps higher, a farmer scratches his head | Kto dostaje mało, zaraz chce więcej.
+f | Nie wszystko złoto, co się świeci | a peasant bites a shining yellow stone in the field, a heap of the same stones beside him | Ładny wygląd może mylić.
+f | Gdyby babcia miała wąsy, toby była dziadkiem | a grandmother with a huge grey moustache sits like a grandfather with a pipe | Nie ma sensu gdybać.
+f | W marcu jak w garncu | a man stirs a big pot from which snow, sun rays, rain and wind rise together | Pogoda w marcu ciągle się zmienia.
+f | Kwiecień plecień, bo przeplata trochę zimy, trochę lata | a girl braids a long plait, one strand of snow and one of flowers | W kwietniu pogoda jest zmienna.
+f | Hulaj dusza, piekła nie ma | a wild dancer in a white soul's shirt leaps over a fire while a devil hides behind a closed trapdoor | Bawić się bez zahamowań.
+f | Wyjść jak Zabłocki na mydle | a sad nobleman pulls from the river an empty net crate that foams with dissolved soap | Stracić na interesie.
+f | Każdy kij ma dwa końce | a man hits with a long stick and its other end strikes his own head | Każda sprawa ma dwie strony.
+f | Co ma wisieć, nie utonie | a hat hangs on a tall pole over water, and a sad man with a rope looks up at it | Losu się nie uniknie.
+f | Szewc bez butów chodzi | a cobbler with a fine pair of boots in his hands stands barefoot in the mud | Fachowiec nie dba o własne potrzeby.
+g | Nie mów hop, póki nie przeskoczysz | a proud boy shouts with arms up in mid-jump over a ditch, his foot already slides on the muddy edge | Nie ciesz się z sukcesu, zanim go nie osiągniesz.
+g | Pieczone gołąbki nie lecą same do gąbki | a lazy man lies on his back with his mouth wide open and waits, a roast pigeon on a plate stays out of reach | Bez wysiłku nic się samo nie zdarzy.
+g | Słowo się rzekło, kobyłka u płotu | a man with a sour face hands the reins of a mare tied to a fence to a grinning nobleman | Danego słowa trzeba dotrzymać.
+g | Na pochyłe drzewo wszystkie kozy skaczą | five goats climb all over one leaning tree | Słabego wszyscy wykorzystują.
+g | Ziarnko do ziarnka, a zbierze się miarka | an old woman drops single grains in a nearly full wooden measure | Małe oszczędności z czasem dają dużo.
+g | Nie dla psa kiełbasa | a dog sits and stares at a ring of sausage that a woman holds high above it | To dobro nie jest dla ciebie.
+g | Trafiło się jak ślepej kurze ziarno | a hen with a cloth tied over its eyes holds one golden grain in its beak | Mieć niezasłużone, przypadkowe szczęście.
+g | Kuć żelazo, póki gorące | a smith beats a glowing red bar on an anvil, sparks fly | Działaj, póki jest dobra okazja.
+g | Nie ma róży bez kolców | a young man sucks his bleeding finger beside a rose bush, a rose in his other hand | Każda dobra rzecz ma też złe strony.
+g | Apetyt rośnie w miarę jedzenia | a very fat man at a table heaped with empty plates pulls a whole roast pig to himself | Kto ma, chce mieć jeszcze więcej.
+g | Łyżka dziegciu w beczce miodu | a man pours a spoon of black tar in an open barrel of golden honey, a beekeeper holds his head in horror | Mała wada psuje dużą, dobrą całość.
+g | Ten się śmieje, kto się śmieje ostatni | a small man laughs and points at two bullies who sit stuck in a mud pool | Prawdziwy zwycięzca jest znany dopiero na końcu.
+g | Czekać jak kania dżdżu | a large brown kite bird stands on a dry post with its open beak turned up to the sky | Czekać na coś z wielką tęsknotą.
+g | Nie zasypiać gruszek w popiele | a man snores by a dead campfire while pears burn black in the ash | Nie zaniedbywać spraw, których trzeba pilnować.
+g | Kopać się z koniem | a man and a horse kick each other, the man flies backwards | Walczyć z kimś dużo silniejszym nie ma sensu.
+g | Podrzucić komuś kukułcze jajo | a man in a cuckoo mask slips one huge speckled egg in the basket of a woman | Zrzucić na kogoś swój kłopot.
+g | Strzelać z armaty do wróbla | a gunner fires a big cannon at one tiny sparrow on a post | Używać za dużych środków do małej sprawy.
+g | Wylać dziecko z kąpielą | a woman tips a wooden tub, water and a baby slide out together | Razem ze złym wyrzucić też to, co dobre.
+g | Owijać w bawełnę | a man wraps a big scroll round and round in fluffy white cotton wool | Nie mówić czegoś wprost.
+g | Rzucać perły przed wieprze | a lady throws pearls from a box to three muddy pigs | Dawać coś cennego temu, kto tego nie doceni.
+g | Trzymać język za zębami | a man holds his own long tongue with his teeth and both hands | Zachować tajemnicę, milczeć.
+g | Wpuścić kogoś w maliny | a man pushes his friend head first in a thick raspberry bush, only the legs show | Celowo wprowadzić kogoś w błąd.
+g | Zrobić kogoś na szaro | two boys with brushes paint an angry man grey from head to foot | Oszukać lub ośmieszyć kogoś.
+g | Siedzieć cicho jak mysz pod miotłą | a mouse hides under a big broom that leans on a post, a cat walks past | Siedzieć bardzo cicho ze strachu.
+g | Grać pierwsze skrzypce | a fiddler with a giant violin stands in front of a small village band that bows to him | Być najważniejszym w grupie.
+g | Rzucać kłody pod nogi | a man rolls logs in front of the feet of a runner who trips | Utrudniać komuś działanie.
+g | Głową muru nie przebijesz | a man runs with his head at a stone wall, stars round his head | Nie wygrasz z przeszkodą nie do pokonania.
+g | Dzielić włos na czworo | a scholar with a lens splits one long hair with a tiny knife | Zajmować się zbyt drobnymi szczegółami.
+g | Wilk syty i owca cała | a fat wolf with a full round belly naps beside a calm sheep that chews grass | Rozwiązanie, z którego obie strony są zadowolone.
+g | Wilk w owczej skórze | a wolf stands among sheep with a sheepskin tied on its back | Zły człowiek, który udaje dobrego.
+g | Czarna owca | one black sheep stands apart, a row of white sheep turn their backs to it | Ktoś, kto przynosi wstyd swojej rodzinie.
+g | Kozioł ofiarny | a sad goat with a sign of guilt round its neck stands while five people point at it | Ktoś, na kogo zrzuca się cudzą winę.
+g | Koń by się uśmiał | a horse stands on its hind legs, holds its belly and laughs with all its teeth | Coś jest tak głupie, że aż śmieszne.
+g | Zjeść z kimś beczkę soli | two old friends sit at an open barrel of salt and eat from it with spoons | Znać kogoś bardzo długo i dobrze.
+g | Znać się jak łyse konie | two bald horses with no mane rub their heads together like old friends | Znać się od lat, na wylot.
+g | Ni pies, ni wydra | a strange animal, half dog and half otter, sits and two farmers scratch their heads | Coś, czego nie da się określić.
+g | Kręcić bicz na siebie | a man plaits a long whip while its end already strikes his own back | Samemu sprowadzać na siebie kłopoty.
+g | Ręka rękę myje | two officials wash each other's hands in one basin and wink | Nieuczciwi ludzie wzajemnie sobie pomagają.
+g | Fortuna kołem się toczy | a big wooden wheel rolls, a king rides on its top and a beggar hangs under it | Raz ma się szczęście, raz nieszczęście.
+g | Wieszać na kimś psy | a poor man stands with six small dogs that hang by their teeth on his coat | Mówić o kimś bardzo źle.
+g | Strachy na Lachy | a scarecrow lifts its arms at a nobleman who laughs with his hands on his hips | Pogróżki, których nie trzeba się bać.
+g | Kto pyta, nie błądzi | a traveller with a staff asks an old woman at a crossroads post, she points the way | Warto pytać, gdy się czegoś nie wie.
+g | Kto mieczem wojuje, od miecza ginie | two knights lie on the ground, each with the sword of the other in his armour | Przemoc wraca do tego, kto jej używa.
+f | Szukać wiatru w polu | a man runs in an open field with a butterfly net and tries to catch the wind | Szukać czegoś, czego nie da się znaleźć.
+f | Nie czas żałować róż, gdy płoną lasy | a woman weeps over one broken rose while trees burn behind her | Nie martw się drobiazgiem, gdy dzieje się tragedia.
+w | Pokazać, gdzie raki zimują | an angry man holds another by the ear and points at crayfish under a river bank | Dać komuś nauczkę.
+w | Przepaść jak kamień w wodę | a man on the bank stares at rings in the water where a big stone has just gone in | Zniknąć bez śladu.
+w | Łowić ryby w mętnej wodzie | a sly man fishes in a brown, muddy part of the river | Korzystać z zamieszania dla własnego zysku.
+w | Potrzebny jak dziura w moście | a man stands on a small footbridge and looks down at a big hole in its boards | Całkiem niepotrzebny.
+w | Płynąć pod prąd | a man rows alone up the river while ducks and logs float down past him | Działać inaczej niż wszyscy.
+k | Obiecać komuś gwiazdkę z nieba | a man on a tall ladder takes one shining star from the sky for a girl | Obiecywać rzeczy niemożliwe.
+k | Leje jak z cebra | a hand in a dark cloud pours water from a big wooden bucket on a man | Pada bardzo mocny deszcz.

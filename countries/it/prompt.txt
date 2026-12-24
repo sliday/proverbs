@@ -1,0 +1,11 @@
+Image 1 is one crop of a huge fresco and tempera painting of an old Italian hill town, in the Italian tradition of the 14th and 15th centuries (Ambrogio Lorenzetti, Benozzo Gozzoli, Vittore Carpaccio). The place is Italy. It shows {where}. Image 2 shows only how early Italian masters paint faces, cloth and light: never copy its people or buildings.
+
+Edit Image 1 as a strict local inpaint. Same camera, same framing, same zoom, same buildings in the same place, same colours. Keep a band of about 7% along all four edges exactly as it is. Keep every person, animal and object that is already there.
+
+Add these {n} separate small scenes. Each one must be complete, readable at a glance, and acted out literally:
+{items}
+
+Composition: spread the scenes over the whole crop at natural, irregular places on the ground, on roofs, in windows, on water or in the sky as each one needs. Not in rows, not in a grid. Let them overlap in depth a little, some partly behind walls, carts or other people, as in a crowded genre picture. Do not merge two scenes in one, do not leave one out, do not paint one twice.
+Scale: a standing adult is about {pct}% of the image height, a bit smaller higher up in the picture. Figures are large, close together and fill the ground: little bare earth stays between scenes, yet every scene still reads separately.
+Style: Italian townspeople and peasants of the 14th and 15th centuries: belted tunics, coloured hose, red caps and draped hoods, straw hats, long gowns with laced sleeves, white veils and aprons, some merchants in brocade robes; expressive, funny, warm faces; fine tempera and fresco brushwork with crisp contours, clear even daylight, soft contact shadows on the ground.
+No text, no letters, no labels, no numbers, no frame, nothing modern.

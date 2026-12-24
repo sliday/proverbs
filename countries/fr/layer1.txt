@@ -1,0 +1,138 @@
+@ r0 | 0.050 0.430 0.150 | 22 | roofs and upper walls
+Crier sur tous les toits | a man on a roof ridge shouts through a big brass horn while others on each roof cup their ears
+Les murs ont des oreilles | large pink ears grow from the stone wall beside two whispering men
+Jeter l'argent par les fenêtres | a gentleman at an upper window throws handfuls of gold coins out while people below catch them in aprons
+Quand le chat n'est pas là, les souris dansent | mice in clogs dance in a ring to a fiddle on the roof while a cat with a suitcase walks away below
+Grimper aux rideaux | an overjoyed man in a nightshirt climbs the long curtains that hang out of an upper window
+Mettre la clé sous la porte | a sad innkeeper with a bundle on his back kneels to slide a giant key under the closed door
+@ r1 | 0.190 0.530 0.150 | 28 | roofs and upper walls
+Il faut qu'une porte soit ouverte ou fermée | a stubborn man holds a door exactly half open while two people push it from both sides
+À bon chat, bon rat | a fat cat and an equally big rat with a wooden sword fence on the roof ridge
+Être au bout du rouleau | a worn-out man on a gallery hangs from the last strip of a long unrolled scroll that falls down the wall
+Avoir pignon sur rue | a proud merchant leans from a window and strokes the pointed gable of his fine house while passers-by bow
+Avoir la tête près du bonnet | a furious man at a window with a tight steaming cap on his head shakes his fist at a tiny bird
+La nuit, tous les chats sont gris | five grey cats of the same shape sit on the roof under a dark cloth held like night, a woman with a lantern cannot find hers
+@ w2 | 0.680 0.400 0.149 | 20 | water and its banks
+Il n'est pire eau que l'eau qui dort | a quiet pool snores under a nightcap while a giant pike's jaws rise behind a carefree bather in shirt and hat
+Les petits ruisseaux font les grandes rivières | children pour tiny cups of water from the bank in small streams that join in the wide river
+Se noyer dans un verre d'eau | a panicking man splashes and calls for help inside a giant drinking glass on the river bank
+Noyer le poisson | a man at the bank pours a jug of water over a big indignant fish and holds it under
+Être heureux comme un poisson dans l'eau | a smiling man in shirt and hat floats among smiling fish and smokes a pipe
+Tant va la cruche à l'eau qu'à la fin elle se casse | a girl at the wash-house holds only the handle of a jug as the pieces and water fall at her feet
+@ w3 | 0.845 0.520 0.159 | 26 | water and its banks
+Donner un coup d'épée dans l'eau | a knight in armour strikes the river with a long sword and only splashes himself
+Mener quelqu'un en bateau | a winking boatman rows a trusting gentleman round in small circles in a flat boat
+Se jeter à l'eau | a nervous man in his Sunday suit pinches his nose and leaps from the bridge toward the river
+Nager entre deux eaux | a swimmer in a frock coat glides under the surface between a red boat and a blue boat and waves to both
+Vogue la galère | a cheerful family with a feast drifts away in a leaking galley without oars and waves goodbye
+Tomber à l'eau | a proud inventor on the bank watches his big rolled plan and model machine drop in the river
+@ w4 | 0.820 0.790 0.182 | 37 | water and its banks
+De l'eau a coulé sous les ponts | an old man on the bridge looks down at the river that carries away his toy horse, wedding hat and calendar
+@ k5 | 0.430 0.010 0.150 | 27 | the sky
+Une hirondelle ne fait pas le printemps | one swallow flies over a shivering man in summer clothes on a small cloud of snow
+Bâtir des châteaux en Espagne | a dreamer with a trowel builds a shining castle on a floating cloud
+Décrocher la lune | a man on an endless ladder unhooks a pale crescent moon from a nail in the sky
+Avoir la tête dans les nuages | a giraffe-necked dreamer rises with his head inside a small white cloud, his hat floats beside it
+Il pleut des cordes | thick brown ropes fall from a dark cloud on a man with an umbrella
+@ f6 | 0.000 0.130 0.130 | 13 | fields and hills in the distance
+Avoir une faim de loup | a man in a field with a wolf's head and a napkin devours a whole roast ham at a small table
+Séparer le bon grain de l'ivraie | a farmer with a sieve sorts golden wheat in one heap and black weeds in another
+Marcher sur des œufs | a man on tiptoe crosses a field path covered with white eggs
+Être haut comme trois pommes | a tiny child stands back to back with a stack of three apples of the same height
+Couper l'herbe sous le pied | a sly man with a scythe cuts the grass right under the lifted foot of a walker who loses balance
+En avril, ne te découvre pas d'un fil | a man in spring blossom wears five coats and a scarf while his neighbour in a shirt shivers under snowflakes
+@ f7 | 0.120 0.140 0.130 | 13 | fields and hills in the distance
+Noël au balcon, Pâques aux tisons | a couple in shirtsleeves holds a decorated fir on a sunny balcony, next to them a couple with painted eggs shivers by a fire
+On récolte ce que l'on sème | a surprised farmer digs up thistles where he drops thistle seeds, his neighbour lifts big turnips
+Faire l'école buissonnière | three boys with slates and satchels hide and laugh inside a bush while a teacher looks for them
+Ne pas y aller par quatre chemins | a man walks straight through a hedge from a crossroads where four winding paths begin
+@ g8 | 0.440 0.390 0.148 | 19 | open ground between the scenes that are already there
+L'habit ne fait pas le moine | a grinning fox in a brown monk's robe folds its paws, its bushy tail sticks out behind and a stolen hen peeps from the sleeve
+Mettre la charrue avant les bœufs | a farmer pushes his plough in front of two puzzled oxen that stand behind it
+Qui vole un œuf vole un bœuf | a small boy hides an egg in his cap while his bigger twin next to him drags away a huge ox on a rope
+Il ne faut pas vendre la peau de l'ours avant de l'avoir tué | two hunters sell a furrier the coat of a living brown bear that stands behind them and listens
+Pierre qui roule n'amasse pas mousse | a clean round boulder rolls down the path past three still stones thick with green moss, a man runs after it with a handful of moss
+C'est en forgeant qu'on devient forgeron | an apprentice at an anvil hammers a horseshoe beside a long row of crooked ones that get better and better, the old smith nods
+@ g9 | 0.440 0.530 0.160 | 26 | open ground between the scenes that are already there
+Quand on parle du loup, on en voit la queue | gossiping women at a table freeze as a long grey wolf's tail waves from behind the wall beside them
+Les cordonniers sont les plus mal chaussés | a cobbler at his bench full of splendid boots has bare toes that stick out of his ruined shoes
+Chat échaudé craint l'eau froide | a wet cat with a bandaged paw leaps in terror from a small bowl of cold water, a steaming kettle stands behind
+À cheval donné on ne regarde pas les dents | a horse with a big ribbon bow has its lips pulled open by a man with a magnifying glass, the giver looks hurt
+L'appétit vient en mangeant | a man at a table eats a mountain of food and opens his mouth wider for a whole ham, empty plates tower beside him
+On ne fait pas d'omelette sans casser des œufs | a cook with a huge frying pan stands knee-deep in broken eggshells and smashes one more egg
+@ g10 | 0.320 0.700 0.174 | 34 | open ground between the scenes that are already there
+Mieux vaut tard que jamais | a very old bridegroom with a white beard hurries with flowers to an equally old bride who waits with cobwebs on her veil
+Tout ce qui brille n'est pas or | a man bites a shiny yellow pebble and holds his sore jaw, a pile of the same glittering pebbles lies at his feet
+La nuit porte conseil | a man sleeps in a bed in the open while an owl in spectacles whispers in his ear under a small lantern
+Rien ne sert de courir, il faut partir à point | a tortoise steps calmly over a finish ribbon as a sweating hare races far behind it
+Qui va à la chasse perd sa place | a hunter with a gun comes back to find a big dog seated in his armchair at the table with his napkin on
+Qui se ressemble s'assemble | three men with identical huge noses, moustaches and red hats walk arm in arm with three dogs that look the same
+@ g11 | 0.000 0.760 0.180 | 36 | open ground between the scenes that are already there
+Tel père, tel fils | a man with a big moustache and pipe walks beside a small boy with the same moustache, pipe, hat and paunch
+Quand le vin est tiré, il faut le boire | a man lies under the open tap of a barrel and gulps as the red wine keeps running and friends point at his mouth
+Après la pluie, le beau temps | a man half under a dripping umbrella holds out his hand, half of him soaked and half in bright sun among flowers
+Loin des yeux, loin du cœur | a man at the far end of a long road shades his eyes, and a red heart on a thread has dropped from the hand of his distracted sweetheart
+Bien mal acquis ne profite jamais | a thief opens his stolen sack and finds that the gold coins run away on tiny legs
+Charité bien ordonnée commence par soi-même | a plump man at a soup pot ladles the first huge bowl to himself while a line of people waits with bowls
+@ g12 | 0.165 0.810 0.184 | 38 | open ground between the scenes that are already there
+Il n'y a pas de fumée sans feu | villagers follow a thick column of smoke to a haystack, a man sits on it and tries to hide the flames with his coat
+L'argent ne fait pas le bonheur | a rich man weeps on a heap of gold coins while a ragged family dances round a fiddle
+L'enfer est pavé de bonnes intentions | a little red devil lays heart-shaped paving stones on a path that ends at a smoking hole
+Qui aime bien châtie bien | a mother hugs her muddy son with one arm and pulls his ear with the other
+Tourner autour du pot | a nervous man walks round and round a giant clay pot in a worn circular track while his listener yawns
+@ g13 | 0.620 0.810 0.184 | 38 | open ground between the scenes that are already there
+Mettre les pieds dans le plat | a man stands with both boots in a huge dish of stew on the table before shocked dinner guests
+Poser un lapin | a young man with flowers waits by a bench and finds a large rabbit in a bonnet seated in his sweetheart's place
+Avoir un chat dans la gorge | a singer with a wide open mouth has a cat's head and paws sticking out of it
+Donner sa langue au chat | a puzzled man offers his very long tongue on a plate to a pleased cat
+Appeler un chat un chat | a schoolmaster points with a stick at a cat on a stool and bows to it, pupils with fancy hats offer it a crown
+@ g14 | 0.450 0.810 0.184 | 38 | open ground between the scenes that are already there
+Avoir d'autres chats à fouetter | a harassed man with a feather whisk faces a long line of impatient cats and waves away a neighbour
+Il n'y a pas de quoi fouetter un chat | a stern man lifts a whip and stops before a tiny innocent kitten beside one drop of spilt milk
+Acheter chat en poche | a market buyer pays for a tied sack from which a cat's paw and tail stick out
+S'entendre comme chien et chat | a dog and a cat in peasant clothes pull at two ends of one tablecloth over a laid table
+Se regarder en chiens de faïence | two glazed white china dogs with blue spots sit nose to nose and stare, two angry men sit behind them in the same pose
+@ g15 | 0.835 0.640 0.169 | 31 | open ground between the scenes that are already there
+Les chiens aboient, la caravane passe | three small dogs bark at a line of calm loaded camels that walks past with noses in the air
+Bon chien chasse de race | a proud old hound watches her tiny puppy point at a partridge in exactly her own pose
+Peigner la girafe | a man on a tall ladder combs the neck of a bored giraffe with a big comb
+Verser des larmes de crocodile | a crocodile in a black mourning veil weeps huge tears in a handkerchief beside an empty plate
+Prendre le taureau par les cornes | a small farmer grips a large bull by both horns and looks it in the eye
+Ménager la chèvre et le chou | a man stands between a hungry goat and a giant cabbage and strokes them both at arm's length
+@ g16 | 0.575 0.440 0.152 | 22 | open ground between the scenes that are already there
+Devenir chèvre | an exasperated man at a desk sprouts goat's horns and a beard as children scream round him
+Revenons à nos moutons | a lost talker on a stool is turned round by the shoulders toward a patient flock of sheep
+Sauter du coq à l'âne | a man in mid-air leaps from the back of a giant rooster to the back of a donkey
+Être comme un coq en pâte | a happy rooster lies tucked up in a bed of golden pie crust while a servant fans it
+Quand les poules auront des dents | a hen opens her beak and shows a full set of big white teeth to an astonished farmer
+Avoir la chair de poule | a shivering man has the plucked bumpy skin and little wings of a hen, a real hen looks at him
+@ g17 | 0.610 0.260 0.137 | 12 | open ground between the scenes that are already there
+Tuer la poule aux œufs d'or | a greedy man with a kitchen knife chases a hen that sits on a pile of golden eggs
+Faire l'autruche | an ostrich and a gentleman side by side have their heads stuck in the ground
+Être le dindon de la farce | a turkey in a jester's cap sits on a small stage while actors laugh and empty its purse
+Avoir une araignée au plafond | the top of a dreamy man's head opens like a lid and a big spider hangs there in its web
+Avoir une peur bleue | a trembling man bright blue from head to foot stares at a tiny mouse
+Chercher midi à quatorze heures | a man with a lantern and spyglass looks behind a sundial in full sun while others already eat lunch
+@ g18 | 0.360 0.250 0.136 | 12 | open ground between the scenes that are already there
+Chercher la petite bête | a man with a huge magnifying glass searches the hair of an annoyed neighbour for one tiny bug
+Chercher une aiguille dans une botte de foin | a man digs head first in a haystack with his legs in the air, a needle shines on the ground behind him
+Raconter des salades | a smooth talker pulls lettuce after lettuce from his mouth and hands them to a trusting crowd
+Mettre son grain de sel | a busybody leans between two talkers and drops one huge grain of salt in their soup
+Mettre de l'eau dans son vin | a red-faced man pours water from a jug in his wine glass and offers his hand to his rival
+Avoir le beurre et l'argent du beurre | a sly dairywoman hugs a big block of butter and also grips the buyer's bag of coins
+@ g19 | 0.280 0.810 0.184 | 38 | open ground between the scenes that are already there
+Ne pas être sorti de l'auberge | a weary traveller with a trunk pulls at the inn door while the fat landlord holds him by the coat
+Avoir du pain sur la planche | a baker faces an endless wooden plank covered with hundreds of loaves of dough
+Rouler quelqu'un dans la farine | two sly millers roll a trusting man like dough in a trough of white flour
+@ g20 | 0.160 0.700 0.174 | 34 | open ground between the scenes that are already there
+Avoir les yeux plus gros que le ventre | a thin boy with eyes as large as plates sits before a pie bigger than himself
+Avoir un poil dans la main | a lazy man lies by a spade while one very long thick hair grows from his palm like a sapling
+Avoir le cœur sur la main | a smiling woman holds out a glowing red heart on her open palm to a beggar
+@ g21 | 0.435 0.650 0.170 | 32 | open ground between the scenes that are already there
+Avoir deux mains gauches | a carpenter with two left hands looks at a chair whose legs he has nailed on upside down
+Avoir la main verte | a gardener with bright green hands touches a dry stick, which bursts in flower
+Prendre ses jambes à son cou | a fleeing thief runs with his own long legs wrapped round his neck like a scarf
+Avoir l'estomac dans les talons | a hungry man looks down at his heels, where two round bellies growl in his socks
+@ g22 | 0.000 0.810 0.184 | 38 | open ground between the scenes that are already there
+Se mettre le doigt dans l'œil | a boastful man points at a map with one hand and pokes his own eye with the other
+Mener quelqu'un par le bout du nez | a small woman leads a huge meek man by a ribbon tied to his nose

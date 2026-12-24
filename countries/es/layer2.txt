@@ -1,0 +1,14 @@
+@ g0 | 0.685 0.840 0.158 | 33 | open ground between the scenes that are already there
+Vísteme despacio, que tengo prisa | a hurried gentleman with one arm in a trouser leg begs a servant who buttons his coat very slowly
+Zapatero, a tus zapatos | a cobbler with a boot in one hand tries to paint a portrait as the painter points him back to his bench
+En casa del herrero, cuchillo de palo | a blacksmith beside a glowing anvil saws at his meat with a wooden knife
+Quien tiene boca se equivoca | a man claps both hands over his mouth as a live toad jumps out of it before shocked listeners
+Tanto va el cántaro a la fuente que al final se rompe | a girl beside a stone fountain holds only the handle as her clay pitcher shatters and water splashes
+@ g1 | 0.385 0.840 0.158 | 33 | open ground between the scenes that are already there
+Reunión de pastores, oveja muerta | shepherds round a fire whisper with their heads together while a worried sheep covers its eyes
+Sacar las castañas del fuego | a man with burnt fingers picks hot chestnuts from a fire while a lazy friend waits with an open mouth
+Consejos vendo que para mí no tengo | a ragged man at a stall points customers down the right path while his own trousers burn unnoticed
+Dos no riñen si uno no quiere | a red-faced man with raised fists shouts at a man who sits and calmly peels an orange
+Mucho ruido y pocas nueces | a man shakes a huge sack with a mighty clatter, drums and trumpets round him, and only one walnut falls out
+@ g2 | 0.250 0.080 0.104 | 16 | open ground between the scenes that are already there
+Ir por lana y volver trasquilado | a man with big shears comes home shaved bald beside a smug woolly sheep

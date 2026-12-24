@@ -1,0 +1,142 @@
+# region | name | x y size (fractions; crops keep 4:3) | adult height as % of crop height
+@ fore_mid | 0.29 0.70 0.30 | 33 | the empty road and foreground
+A bull in a china shop | a brown bull stands wildly in an open market stall of blue and white crockery, plates and jugs smashing all round, the seller with hands in the air
+Putting the cart before the horse | a loaded two-wheeled cart rolls in front, and behind it a horse pushes the back of the cart with its forehead, while the driver scratches his head
+Flogging a dead horse | a man whips a horse that lies stiff on its side with its legs straight out
+Burying your head in the sand | a well-dressed man kneels with his whole head buried in a mound of sand, his backside up
+Putting all your eggs in one basket | a woman staggers under one enormous basket heaped high with eggs, some eggs falling
+Shooting yourself in the foot | a hopping soldier with a crossbow looks in shock at the bolt that is stuck through the tip of his own shoe
+@ mill | 0.07 0.02 0.26 | 18 | the hill with windmill, sky above it, farm and ploughed field
+Raining cats and dogs | from one dark cloud in the sky, cats and dogs of all colours fall like rain on a peasant who runs with a cloak over his head
+Tilting at windmills | a thin knight on a bony horse charges the windmill with his lance
+Making a mountain out of a molehill | a mole and an excited man with a spade stand beside a tiny molehill, and the man points in terror as a steep snow-topped little peak grows from it
+You reap what you sow | in the ploughed field a sower throws seed on one side, and just behind him a reaper cuts a crop of thistles with a sickle
+Every cloud has a silver lining | a man on a tall ladder that leans on a small cloud peels a shining silver edge from it
+A wolf in sheep's clothing | among a small flock of sheep one wolf wears a sheep's fleece, its grey snout, teeth and tail in view
+The black sheep of the family | white sheep turn their backs on one black sheep
+@ bridge | 0.58 0.40 0.23 | 23 | the ruined round tower, stone bridge and water under it
+Burning your bridges | on the bridge a man with a torch sets fire to the planks he has just crossed
+Water under the bridge | two former enemies shake hands on the bridge while two broken swords and a shield float on the water in front of the arch
+Living in an ivory tower | the top ring of the tower is built from huge curved gleaming white elephant tusks, and behind them a scholar in a fur gown reads a giant book
+Look before you leap | a man with his cap pulled over his eyes steps from the tower's edge into the air above the river
+Hanging by a thread | from the tower window a fat man hangs by one thin red thread, and a woman above holds scissors
+Three may keep a secret, if two of them are dead | in the tower's doorway a man with a finger on his lips sits between two skeletons
+@ tavern_top | 0.00 0.36 0.32 | 23 | the tavern's tiled roof, upper windows and balcony
+Don't throw the baby out with the bathwater | at an upper gable window a careless maid tips a wooden washtub, and a pink baby slides out together with the stream of water
+When the cat's away, the mice will play | on the roof ridge a cat walks off with a bundle on a stick, while behind its back a ring of big brown mice dance, drink from tiny mugs and play a fiddle on the tiles
+Hit the roof | an angry red-faced man bursts head and shoulders up through a hole in the roof tiles, fists raised, tiles flying
+A skeleton in the cupboard | in a large open window a nervous man leans hard against a tall cupboard whose door is forced open by a human skeleton stepping out
+Burning the candle at both ends | in another open window a tired clerk holds one long horizontal white candle with a bright flame at the left end and a bright flame at the right end
+The pot calling the kettle black | on a balcony rail a sooty black cooking pot with an angry face points a little arm at an equally black kettle with an offended face
+@ tavern_low | 0.00 0.66 0.33 | 30 | the tavern's ground floor, stairs, cellar arch and the yard before it
+Walls have ears | two gossips whisper beside a plaster wall from which several large fleshy human ears grow
+Too many cooks spoil the broth | six fat cooks in white caps crowd and quarrel round one cauldron on a fire, all pouring things into it at once
+The wolf at the door | a lean grey wolf standing on its hind legs knocks at the tavern door with its paw
+Letting the cat out of the bag | a pedlar opens a sack and a cat leaps out with claws spread, while buyers step back
+Scraping the bottom of the barrel | a man is head-down inside a big barrel by the cellar arch, only his legs and backside stick out, a scraper in one hand
+Crying over spilt milk | a milkmaid kneels and weeps with hands to her face over an overturned pail and a white puddle
+Sweeping it under the carpet | a sly woman lifts the edge of a red patterned carpet laid on the ground and sweeps a heap of dirt under it
+@ farmyard | 0.68 0.68 0.32 | 29 | the fenced farmyard, haystack, cart and pond
+Casting pearls before swine | a rich lady in red scatters white pearls from a bowl before three pigs that sniff them
+Looking for a needle in a haystack | a man is half buried in the haystack, hay flying, while his wife holds up a lantern
+The fox guarding the henhouse | a fox stands upright with a halberd and a helmet before a small henhouse full of worried hens
+Counting your chickens before they hatch | a farmer kneels before a hen on a nest and counts her eggs on his fingers, with a slate of tally marks
+Lipstick on a pig | a woman with a small brush paints the lips of a large sitting pig bright red
+Bolting the stable door after the horse has gone | a man bars the closed wooden stable door with a heavy beam, and right beside him a riderless brown horse runs away
+You can lead a horse to water, but you can't make it drink | at the pond edge a man pulls and another pushes a horse that shuts its mouth and turns its head from the water
+Like water off a duck's back | a boy pours a jug of water on a calm white duck, the drops roll off
+@ orchard | 0.00 0.22 0.22 | 23 | the orchard, hedge and pasture
+Barking up the wrong tree | two dogs bark up at an empty tree, while a large orange cat sits in plain view in the tree next to it
+Sawing off the branch you are sitting on | a man sits on the end of a thick branch and saws between himself and the trunk
+One bad apple spoils the barrel | a woman holds her nose over a barrel of red apples with one black rotten apple on top
+An apple a day keeps the doctor away | a boy throws apples at a fleeing doctor in a long black gown who carries a flask
+Picking the low-hanging fruit | a lazy man lies on his back under a tree and picks an apple that hangs just above his mouth
+A bird in the hand is worth two in the bush | a man grips one small bird in his fist and stares at two birds that sit in a bush
+@ sea | 0.68 0.01 0.30 | 12 | the open sea, sky and far harbour
+Rats leaving a sinking ship | a large sailing ship goes down by the bow, and a line of rats run along a rope and swim away
+The tip of the iceberg | a small white iceberg peak floats in the sea, its huge pale blue mass seen dim below the clear water, a rowing boat sits on it
+Pigs might fly | two pink pigs with feathered wings flap across the sky
+Building castles in the air | a small stone castle stands on a cloud, with a mason on a scaffold still laying bricks
+Between the devil and the deep blue sea | on a low cliff edge a man stands trapped between a horned red devil with a fork and the waves
+There are plenty more fish in the sea | a sad young man in a boat looks at a broken heart-shaped locket while dozens of big fish put their heads out of the water round him
+Pouring oil on troubled waters | a monk in a small boat pours oil from a jug on rough waves, and the sea round the boat is smooth
+@ barn | 0.32 0.35 0.24 | 25 | the open-fronted thatched barn and the ground round it
+The elephant in the room | a full-size grey elephant stands inside the open barn, while four peasants at a table beside it eat and look away as if it was not there
+The straw that broke the camel's back | a camel has collapsed under an enormous load of straw, and a man on tiptoe adds one last straw
+Never look a gift horse in the mouth | a horse with a big red ribbon round its body, a man pulls its lips open and inspects the teeth, the giver is offended
+The dog in the manger | a snarling dog lies in a hay manger and does not let a hungry ox eat
+Make hay while the sun shines | on the barn roof slope two men with forks pile hay under a small painted golden sun with a face
+Clutching at straws | a man slides down the thatch and holds on to a few loose straws
+@ church | 0.41 0.10 0.24 | 19 | the church, tower, porch and churchyard
+Bats in the belfry | a cloud of black bats flies out of the church belfry, and a wild-haired man grins from the opening
+Robbing Peter to pay Paul | a thief takes a purse from the belt of one bearded saint with keys and at the same time puts it in the hand of another bearded saint with a sword
+Preaching to the choir | in the churchyard a priest in a pulpit shouts at a row of choir boys in white who already sing and nod
+As poor as a church mouse | a big thin mouse, as large as a dog, in a ragged patched cloak sits on the churchyard path and holds out a begging bowl to a passing lady
+Digging your own grave | a man stands waist-deep in a grave and throws out earth, his own portrait-shaped blank headstone ready beside him
+Speak of the devil | two women gossip on a bench, and a horned devil politely lifts his hat behind them
+Hanging on by the skin of your teeth | a man bites the end of a thick rope that hangs from the church wall and dangles in the air by his teeth alone, arms and legs spread wide
+@ cottages | 0.16 0.24 0.22 | 23 | the red and thatched cottages, their roofs and garden
+People in glass houses shouldn't throw stones | a man inside a small house made wholly of leaded glass panes throws a stone out, and the pane cracks
+Putting the cat among the pigeons | a boy throws a cat into a flock of pigeons on a roof ridge, feathers everywhere
+The early bird catches the worm | a plump robin in a nightcap pulls a very long worm from the ground beside a sleeping owl
+Killing two birds with one stone | a boy with a sling stands on the ground, and above him two white birds fall from the air side by side, hit by one round stone between them
+Killing the goose that lays the golden eggs | a greedy man with an axe stands over a proud white goose that sits on shining golden eggs
+Two heads are better than one | a man with two heads on one body plays chess against himself in a doorway
+@ square | 0.33 0.52 0.24 | 29 | the village square with the stone well
+Throwing good money after bad | a rich man pours a sack of gold coins into the stone well, and a second sack waits
+Having your cake and eating it | a fat man hugs a large whole cake to his chest, his cheeks full of cake
+Biting off more than you can chew | a man with jaws stretched wide tries to push a loaf as large as his own body in his mouth
+Taking the bull by the horns | a strong small woman holds a big bull by both horns and stops it
+Cutting off your nose to spite your face | a furious man with a very long nose looks in a hand mirror and has a huge pair of open scissors round his own nose
+Jumping on the bandwagon | a painted wagon with drummers and pipers rolls by, and people run and leap to get on it
+The tail wagging the dog | a gigantic bushy dog tail, taller than a man, stands on the ground and swings a tiny helpless dog in the air at its thin end
+@ oven | 0.40 0.62 0.24 | 29 | the brick bake-oven, gate and broken garden wall
+Out of the frying pan into the fire | a man leaps from a giant iron pan straight in the flames of the bake-oven mouth
+Banging your head against a brick wall | a man runs his bandaged head against the broken red brick wall
+Sitting on the fence | a man in a two-coloured coat, half red and half blue, sits astride the wall with one leg on each side, and two groups call him
+Playing with fire | children juggle burning sticks beside the oven
+Half a loaf is better than none | a thin beggar kisses half a loaf of bread
+There's no smoke without fire | an old woman sniffs the smoke from the chimney and points
+@ houses_r | 0.62 0.20 0.21 | 22 | the pink and thatched houses by the river
+Washing your dirty linen in public | a couple quarrel as they hang stained shirts and drawers on a line across the lane, and neighbours watch
+Caught red-handed | a thief with bright red dripping paint on both hands is held by a watchman with a lantern
+Kicking the bucket | an old man in a white nightshirt kicks a wooden bucket with his bare foot, the bucket is in the air just before his toes
+Let sleeping dogs lie | people tiptoe with fingers on lips past three large sleeping dogs
+Curiosity killed the cat | a cat has its head stuck in a jar and all four legs up
+Many hands make light work | six people together carry one enormous log with ease and laugh
+@ river_r | 0.77 0.27 0.23 | 21 | the upper river, banks and the right-hand cottage
+Up the creek without a paddle | a man in a small boat with no oars at all shows his two empty open hands as the current turns the boat
+A fish out of water | a large fish in a hat walks upright on the bank, gasping
+A big fish in a small pond | a huge fish with a gold crown fills a tiny round pond, minnows bow to it
+Crying crocodile tears | a crocodile wipes big tears with a white handkerchief beside a pair of empty boots
+Swimming against the tide | one man swims hard upstream against a shoal of men and fish that go the other way
+An Englishman's home is his castle | the cottage has a small drawbridge and a man in a saucepan helmet on the roof behind toy battlements
+@ shed | 0.55 0.55 0.21 | 28 | the wooden shed, used as a workshop, and the lane
+Strike while the iron is hot | a smith at an anvil hammers a glowing red bar, sparks fly
+Too many irons in the fire | a panicked apprentice at a forge full of a dozen glowing irons
+A square peg in a round hole | a man with a mallet tries to drive a large square wooden post in a round hole in a plank
+Reinventing the wheel | an inventor proudly shows a square cart wheel while a good round wheel leans behind him
+The cobbler's children go barefoot | a cobbler at his bench is surrounded by fine shoes, and his three children stand with bare muddy feet
+A stitch in time saves nine | a woman sews a small tear in the breeches of a man who bends over, still wearing them
+@ jetty | 0.76 0.52 0.23 | 25 | the boat, jetty, reeds and water
+Don't rock the boat | one man stands and rocks a boat wildly from side to side, the other passengers cling and scream
+Shooting fish in a barrel | on the jetty a man aims a crossbow down in a barrel full of fish
+Packed like sardines | a flat open tub holds a row of people lying side by side, head to foot, like fish
+Sink or swim | a father pushes his boy off the jetty; one boy already swims, one shows only bubbles and a hand
+A drowning man will clutch at a straw | a man up to his chin in water holds one thin reed
+One man's meat is another man's poison | on the bank two men share a table; one happily eats a ham, the other is green in the face and holds his belly
+@ fore_right | 0.52 0.77 0.23 | 33 | the grass, broken beams and small pond
+The blind leading the blind | a row of four blind men, each with a hand on the shoulder of the next, the first one falls in a ditch
+Skating on thin ice | a man on bone skates glides on a small frozen pool, and black cracks run out under him
+A rolling stone gathers no moss | a round clean boulder rolls downhill and a mossy green one lies still, and a man chases the first
+Slow and steady wins the race | a tortoise passes a finishing ribbon while a hare sleeps against a stump
+Don't shoot the messenger | an angry lord aims a bow at a kneeling messenger who holds up a sealed letter
+@ fore_left | 0.00 0.80 0.20 | 37 | the lower left corner of the yard
+Biting the hand that feeds you | a dog bites the hand of a kind old man who holds a bowl of food
+Born with a silver spoon in his mouth | a midwife holds up a newborn in rich lace with a large silver spoon in its mouth
+@ street | 0.30 0.20 0.16 | 25 | the lane and gardens between orchard and church
+The grass is always greener on the other side | a cow on dull brown grass stretches its neck over a fence to bright green grass, and a cow there does the same back
+Hold your horses | a coachman hangs on to the reins of four rearing horses
+A storm in a teacup | two old women stare in a large bowl-shaped cup on a table where a tiny ship rides a storm with lightning
+You can't teach an old dog new tricks | a man holds a hoop, and a grey old dog lies down and yawns
+Money doesn't grow on trees | a man shakes a tree hung with golden coins that turn to leaves as they fall

@@ -1,0 +1,158 @@
+# kind | proverb | visual | meaning
+g | Met het hoofd tegen de muur lopen | a stubborn man in shirt sleeves runs head first into a free-standing brick wall, his hat flies off and bricks crack | Koppig iets onmogelijks proberen en vastlopen.
+g | De kat de bel aanbinden | a man in a breastplate and helmet nervously ties a big brass bell round the neck of a large grumpy cat | Als eerste iets gevaarlijks durven doen.
+g | Paarlen voor de zwijnen werpen | an elegant woman scatters shiny white pearls from a dish before fat pigs that sniff at them without interest | Iets moois geven aan wie het niet waardeert.
+g | Als het kalf verdronken is, dempt men de put | a farmer shovels earth into a round well while the soaked legs of a calf stick out of it | Pas maatregelen nemen als het te laat is.
+g | De een scheert schapen, de ander varkens | two men sit side by side, one shears a woolly sheep with a big heap of wool, the other shears a squealing pig and gets only a few bristles | De een heeft veel voordeel, de ander bijna niets.
+g | Veel geschreeuw en weinig wol | a pig screams with its mouth wide open while a man with shears holds up one single tiny hair and people cover their ears | Veel drukte om bijna niets.
+g | Tussen twee stoelen in de as zitten | a surprised man sits on the ground in a heap of grey ash exactly between two empty chairs | Door aarzelen beide kansen missen.
+g | De ene hand wast de andere | two men bend over one tub, and each scrubs the other man's hand with soap | Mensen helpen elkaar uit eigenbelang.
+g | Een gegeven paard moet je niet in de bek kijken | a horse with a big red bow round its neck, a man pulls its lips apart and inspects its teeth with a lens, the giver looks hurt | Op een cadeau hoor je geen kritiek te hebben.
+g | De appel valt niet ver van de boom | an apple with a round face lies beside a small tree, next to a father and son with the same huge nose and the same hat | Kinderen lijken op hun ouders.
+g | Wie een kuil graaft voor een ander, valt er zelf in | a man with a spade tumbles head first into the pit that he has just dug, and his neighbour strolls past unharmed | Wie anderen kwaad wil doen, treft vaak zichzelf.
+g | Blaffende honden bijten niet | a tiny dog barks furiously at a calm milkmaid, its open mouth shows no teeth at all | Wie hard dreigt, doet meestal niets.
+g | De kat uit de boom kijken | a man sits on a stool with folded arms and stares patiently up at a cat on the branch of a small tree | Rustig afwachten wat er gaat gebeuren.
+g | Een kat in de zak kopen | a buyer opens a sack at a market stall and a cat jumps out in his face, while the seller counts coins | Iets kopen zonder het goed te bekijken.
+g | Oude bomen moet men niet verplanten | two men with spades try to lift an old tree in a tub, the bark of the tree has an old bearded face that weeps | Oude mensen kun je beter niet laten verhuizen.
+g | Wie boter op zijn hoofd heeft, moet uit de zon blijven | a man with a big yellow lump of butter on his head melts in the sunshine, the grease runs down his face | Wie zelf schuldig is, moet anderen niet beschuldigen.
+g | Met de deur in huis vallen | a man falls flat on top of a loose wooden door on the floor of an open porch, and a family at the table drops its spoons | Meteen zeggen waarvoor je komt.
+g | De hond in de pot vinden | a late man lifts the lid of the family cooking pot and finds a dog inside that licks it clean | Te laat komen voor het eten.
+g | Van de wal in de sloot raken | a man climbs out of a muddy hollow and steps straight into a deeper ditch full of water | Van een slechte situatie in een slechtere komen.
+g | Schoenmaker, blijf bij je leest | a cobbler with a shoe last in his belt tries to shave a customer and has made a terrible mess of the soap | Doe alleen waar je verstand van hebt.
+g | Wie zijn billen brandt, moet op de blaren zitten | a man in smoking breeches jumps up from a hot stove and lowers himself with a painful face onto a hard stool | Wie iets doms doet, moet de gevolgen dragen.
+g | De pot verwijt de ketel dat hij zwart ziet | a sooty black pot with a face and little arms points an angry finger at an equally sooty black kettle | Iemand verwijten wat je zelf ook doet.
+g | Vele handen maken licht werk | a dozen people lift a complete small wooden shed with ease and smile, a barrel of ale stands ready | Samen is het werk snel klaar.
+g | De koe bij de horens vatten | a small brave milkmaid grips a huge cow by both horns and looks it straight in the eye | Een moeilijke zaak flink aanpakken.
+g | Oude koeien uit de sloot halen | two men pull a very old, bony, muddy cow with a grey beard out of a ditch with ropes | Oude kwesties opnieuw ter sprake brengen.
+g | De kip met de gouden eieren slachten | a greedy man raises an axe above a surprised hen that sits in a basket of shining golden eggs | Uit hebzucht je eigen inkomsten vernietigen.
+g | Er als de kippen bij zijn | hens and people in bonnets race side by side with stretched necks to a man who spills grain from a bag | Heel snel zijn als er iets te halen is.
+g | Met de kippen op stok gaan | a man in a nightcap sits asleep on a perch in a row of sleeping hens while the sun still shines | Heel vroeg naar bed gaan.
+g | Beter een half ei dan een lege dop | a content man spoons half a boiled egg, beside him a sad man looks into an empty eggshell | Weinig is beter dan niets.
+g | Op eieren lopen | a man walks barefoot on tiptoe with raised arms over a path completely covered with whole eggs | Heel voorzichtig te werk gaan.
+g | Een appeltje met iemand te schillen hebben | an angry woman with rolled sleeves peels an apple and points at a man who shrinks on the bench opposite | Nog iets onaangenaams met iemand moeten bespreken.
+g | Appels met peren vergelijken | a scholar measures an apple on one scale and a pear on the other with a deep frown | Dingen vergelijken die niet te vergelijken zijn.
+g | Eén rotte appel in de mand maakt al het gave fruit te schand | a woman holds her nose at one black apple with a wicked grin in a basket, and the red apples next to it turn brown | Eén slechte persoon bederft de hele groep.
+g | Met de gebakken peren zitten | a lonely man sits at a table behind a mountain of baked pears while his friends sneak away | Met de nare gevolgen achterblijven.
+g | Zachte heelmeesters maken stinkende wonden | a timid surgeon dabs a huge bandaged foot with a feather, and everyone around holds their nose | Te zacht optreden maakt problemen erger.
+g | De kruik gaat zo lang te water tot zij breekt | a girl at the pump holds only the ear of a jug, the rest lies in pieces in a puddle at her feet | Wie steeds risico neemt, krijgt eens pech.
+g | De spijker op de kop slaan | a carpenter hits a giant nail right on its flat head, and the watchers clap | Precies zeggen waar het om gaat.
+g | Spijkers op laag water zoeken | a fussy man with a lantern crawls through a nearly dry puddle and collects rusty nails in a sieve | Zeuren over kleine, onbelangrijke dingen.
+g | Het paard achter de wagen spannen | a farmer ties a horse to the back of a loaded hay wagon, so horse and man pull in opposite directions | Iets helemaal verkeerd aanpakken.
+g | Over het paard getild | a crowd lifts a vain young man so high that he sails over the saddle and off the other side of the horse | Verwaand geworden door te veel lof.
+g | Een olifant in een porseleinkast | an elephant stands among shelves of blue and white Delft plates that crash to the ground, the shopkeeper tears at his hair | Iemand die lomp en onhandig optreedt.
+g | De beer is los | a brown bear with a broken chain dances away, and market people climb on tables and barrels | Nu begint de drukte of de ruzie.
+g | Iemand een loer draaien | a jester turns a rag puppet on a string to distract a gentleman, and pulls the chair away from behind him | Iemand een gemene streek leveren.
+g | Iemand een rad voor ogen draaien | a trickster spins a small painted wheel right in front of a man's crossed eyes and takes the purse from his belt | Iemand met mooie praatjes bedriegen.
+g | Iemand een oor aannaaien | a tailor with needle and thread sews a third large donkey ear onto the hat of a trusting man | Iemand beetnemen of bedriegen.
+g | Iemand bij de neus nemen | a laughing woman leads a silly man in a circle by his long nose with two fingers | Iemand voor de gek houden.
+g | Het neusje van de zalm | a fishwife offers the tip of a giant salmon on a velvet cushion to a delighted fat gentleman | Het allerbeste van iets.
+g | Boter bij de vis | a fishwife holds a fish in one hand and holds out the other palm, the buyer must put a lump of butter in it | Meteen betalen bij levering.
+g | Een open deur intrappen | a man in heavy boots kicks with all his force at a door frame whose door stands wide open, and flies through it | Iets zeggen wat iedereen al weet.
+g | Wie niet sterk is, moet slim zijn | a small boy lifts a giant stone with a long lever while a strong man sweats next to it without success | Gebruik je verstand als je kracht tekortkomt.
+g | Zoals de waard is, vertrouwt hij zijn gasten | a shifty innkeeper with a stolen spoon in his sleeve chains every mug to the table before his guests | Je beoordeelt anderen naar jezelf.
+g | Buiten de waard rekenen | three guests cheerfully divide coins at an outdoor table, and behind them stands the innkeeper with a very long slate of chalk strokes | Geen rekening houden met een belangrijke tegenvaller.
+g | Wie het laatst lacht, lacht het best | an old man on a barrel roars with laughter while three young mockers with wet faces have stopped laughing | Pas aan het eind blijkt wie wint.
+g | De beste stuurlui staan aan wal | five fat men with pipes on a bench shout advice and point at a ship's wheel that a poor sailor turns | Toeschouwers weten het altijd beter.
+g | Als er één schaap over de dam is, volgen er meer | one sheep crosses a narrow earth dam over a ditch, and a long queue of sheep trots after it | Als één begint, durven de anderen ook.
+g | Een wolf in schaapskleren | a wolf wears a woolly sheepskin with buttons in the middle of a flock, its grey tail and teeth show | Een slecht mens die zich goed voordoet.
+g | Bij de duivel te biecht gaan | a man kneels and whispers into the ear of a horned devil who sits on a chair and secretly smiles | Je geheim aan je tegenstander vertellen.
+g | Een kaars voor de duivel branden | a careful man lights a tall candle before a wooden devil statue and bows with his hat in his hand | Ook slechte mensen te vriend houden.
+g | Wie wind zaait, zal storm oogsten | a sower throws little puffs of air from his seed basket, and behind him whirlwinds grow from the furrows and take his hat | Wie kwaad doet, krijgt erger terug.
+g | Een ezel stoot zich geen twee keer aan dezelfde steen | a donkey with a bandaged knee steps politely round a big stone, and its rider falls over the same stone | Van een fout hoor je te leren.
+g | Al draagt een aap een gouden ring, het is en blijft een lelijk ding | a monkey in a silk dress admires a gold ring on its finger in a hand mirror, and the maids giggle | Dure versiering maakt iemand niet mooier.
+g | Nu komt de aap uit de mouw | a card player lifts his arm and a small monkey tumbles out of his wide sleeve onto the table | Nu blijkt wat er echt achter zit.
+g | De kogel is door de kerk | an iron cannon ball has flown clean through a small model church, and the relieved builders shake hands | De beslissing is eindelijk genomen.
+g | Haastige spoed is zelden goed | a running baker with one shoe trips over his own apron, and his loaves fly through the air | Wie zich haast, maakt fouten.
+g | De morgenstond heeft goud in de mond | an early riser in a nightshirt yawns toward the light, and his open mouth shines full of gold coins | Vroeg opstaan levert veel op.
+g | Wie het kleine niet eert, is het grote niet weerd | a man kicks a small copper coin away, and a big sack of gold on legs turns its back on him | Wees ook tevreden met weinig.
+g | Water naar de zee dragen | a sweating man with a yoke and two full buckets pours water into a huge pond that already overflows | Iets doen wat totaal geen zin heeft.
+g | Dweilen met de kraan open | a woman mops a big puddle on her knees while a barrel tap behind her keeps running at full force | Bestrijden zonder de oorzaak weg te nemen.
+g | De druppel die de emmer doet overlopen | one last drop falls from a jug into a brim-full bucket and a flood bursts over the shoes of an angry woman | Het laatste kleine beetje dat te veel is.
+g | De bloemetjes buiten zetten | a whole family in party hats carries pots of flowers out of the door and dances round them with mugs | Uitbundig feestvieren.
+g | Een vinger in de pap hebben | a sly man sticks one finger in the big porridge pot of a family that eats, and stirs with it | Invloed hebben op een zaak.
+g | Zijn neus in andermans zaken steken | a man with an enormously long nose pokes it into the open chest of two surprised merchants | Je bemoeien met dingen van anderen.
+g | Kaas van iets gegeten hebben | a wise fat man with half a giant yellow cheese under his arm explains a clock to three hungry pupils | Verstand van iets hebben.
+g | Zich de kaas niet van het brood laten eten | a stout woman slaps the hand of a man who tries to pull the slice of cheese off her bread with his teeth | Opkomen voor jezelf.
+g | Met zijn neus in de boter vallen | a traveller trips on a step and lands with his face deep in a tub of golden butter, and smiles | Net op een gunstig moment komen.
+g | Iemand het gras voor de voeten wegmaaien | a mower cuts the grass right in front of another mower's toes, who stands with a raised scythe and nothing left | Net eerder doen wat een ander wilde doen.
+g | Als twee honden vechten om een been, loopt de derde ermee heen | two dogs wrestle in the dust while a third small dog trots away happily with their big bone | Terwijl twee ruziën, profiteert een derde.
+g | Een spaak in het wiel steken | a grinning man pushes a thick stick between the spokes of a rolling cart wheel and the driver tips forward | Iemands plannen met opzet hinderen.
+g | Als de vos de passie preekt, boer, pas op je ganzen | a fox in a long black gown speaks from a small pulpit to a row of listening geese, a farmer spreads his arms to guard them | Vertrouw geen bedrieger die vroom doet.
+g | Iets niet onder stoelen of banken steken | a proud man puts a giant ham and a trumpet high on top of a chair and a bench for all to see, a boy finds nothing beneath them | Openlijk laten merken wat je vindt.
+g | Met grote heren is het slecht kersen eten | a rich lord in a lace collar eats cherries from a bowl and spits the stones in the face of a poor man beside him | Machtige mensen behandelen je zoals zij willen.
+g | Van een mug een olifant maken | a frightened man points at a tiny mosquito on a post, whose shadow on a white sheet has the shape of a huge elephant | Iets kleins veel te groot voorstellen.
+g | Je moet de huid niet verkopen voordat de beer geschoten is | a hunter takes coins from a furrier for a bear skin, while the living bear looks over his shoulder | Reken niet op winst die je nog niet hebt.
+g | Als je van de duivel spreekt, trap je op zijn staart | two gossiping women lean together, and one stands on the long tail of a small red devil who yelps behind them | Iemand verschijnt net als je over hem praat.
+g | De wijste geeft toe | two rams with hats meet on a narrow plank over a ditch, and one steps back with a polite bow | Verstandige mensen beëindigen zelf de ruzie.
+g | Door de mand vallen | a surprised man drops through the broken bottom of a big wicker basket that hangs from a wooden post | Betrapt worden op een leugen.
+g | Iemand om de tuin leiden | a smiling woman leads a blindfolded man by the hand round and round the outside of a small fenced garden | Iemand misleiden.
+g | Met twee maten meten | a grain merchant fills a huge jug for a rich lady and a thimble-sized jug for a poor widow | Mensen ongelijk behandelen.
+g | Iedereen over één kam scheren | a barber draws one enormous comb at once through the hair of a farmer, a sheep and a shaggy dog in a row | Iedereen op dezelfde manier beoordelen.
+g | Het kind met het badwater weggooien | a woman empties a wooden tub with a great splash, and a baby in a shirt flies out with the water into a haystack | Met het slechte ook het goede wegdoen.
+g | Iemand op handen dragen | cheerful villagers carry a beaming old midwife above their heads on their open palms | Iemand heel erg waarderen.
+g | De handen uit de mouwen steken | a worker pushes two strong hands out of absurdly long sleeves and grabs a spade, idle men let their long empty sleeves hang | Flink aan het werk gaan.
+g | Op grote voet leven | a dandy walks in shoes as long as rowing boats while a servant drags his empty money chest | Veel geld uitgeven.
+g | Met de mond vol tanden staan | a suitor stands speechless before a girl, with a mouth so crammed with big teeth that it cannot close | Niet weten wat je moet zeggen.
+g | Lange tenen hebben | a cross man sits with bare toes as long as eels across the road, and people hop over them with care | Snel beledigd zijn.
+g | Een blok aan het been | a man tries to dance at a feast with a heavy tree block chained to his ankle | Een last die je vrijheid beperkt.
+g | Lont ruiken | a man with a long nose sniffs suspiciously at a smoking fuse that leads to a barrel behind the fence | Merken dat er gevaar of bedrog is.
+g | Nieuwe bezems vegen schoon | a young maid with a bright new broom sweeps dust, chickens and an old man off the porch | Nieuwe mensen pakken alles streng aan.
+g | Wie het onderste uit de kan wil hebben, krijgt het lid op de neus | a greedy drinker tilts a giant pewter jug above his face and its hinged lid slaps down on his nose | Wie te veel wil, komt bedrogen uit.
+g | Een appeltje voor de dorst | a thrifty old woman locks one red apple in a big iron money chest, and a thirsty boy watches | Spaargeld voor moeilijke tijden.
+g | Eigen haard is goud waard | a family sits happily round a small open-air fireplace whose bricks are all of shining gold | Nergens is het zo goed als thuis.
+g | Honger maakt rauwe bonen zoet | a starving traveller eats raw beans from the pod with a blissful face, and a child spits the same beans out | Wie honger heeft, vindt alles lekker.
+g | Een koekje van eigen deeg | an angry customer pushes a rock-hard giant biscuit into the mouth of the baker who made it | Iemand behandelen zoals hij anderen behandelt.
+g | Er met de pet naar gooien | a lazy carpenter leans back and throws his cap at a crooked half-built chair | Iets slordig en zonder moeite doen.
+g | De kool en de geit sparen | a worried man stretches his arms between a hungry goat and a giant cabbage, and pats both | Beide partijen te vriend willen houden.
+g | Iemand van het kastje naar de muur sturen | a tired man with a paper walks between a clerk at a little cupboard and a clerk at a bare wall, each points to the other | Iemand steeds naar een ander doorsturen.
+g | De klok horen luiden, maar niet weten waar de klepel hangt | a man listens to a big bronze bell in a low wooden frame and searches for its clapper in a bush, it hangs right behind him | Ergens maar half van op de hoogte zijn.
+g | Een storm in een glas water | a tiny ship fights tall waves and lightning inside one large drinking glass on a table, and people hold on to their hats | Veel opwinding om iets onbelangrijks.
+g | Het vuur uit zijn sloffen lopen | a servant runs so fast with a tray that flames and sparks shoot out of his slippers | Heel erg zijn best doen.
+g | Olie op het vuur gooien | a mischievous woman pours oil from a jug on a camp fire between two quarrelling men, and the flames leap up | Een ruzie nog erger maken.
+g | Twee vliegen in één klap slaan | a proud boy lifts a slipper and shows two flat giant flies on one table top | Met één handeling twee dingen bereiken.
+g | Iemand honing om de mond smeren | a flatterer with a big brush paints golden honey round the lips of a pleased mayor, bees circle them | Iemand vleien om iets te krijgen.
+g | De kleren maken de man | a tailor puts a gorgeous coat and plumed hat on a scarecrow, and passers-by bow deeply to it | Mensen beoordelen je naar je kleding.
+g | Wie het dichtst bij het vuur zit, warmt zich het best | a fat man sits right by a fire and glows red, the people in a row behind him turn bluer and bluer with icicles | Wie dicht bij de macht zit, profiteert.
+g | Goede wijn behoeft geen krans | a crowd queues for one plain wine barrel, while a barrel with a huge leafy wreath stands alone with its seller | Goede waar heeft geen reclame nodig.
+g | Jong geleerd, oud gedaan | a toddler and a very old man walk side by side on two low tightropes with the same proud pose | Wat je jong leert, blijf je kunnen.
+r | Als de kat van huis is, dansen de muizen op tafel | mice dance on a laid table on the flat porch roof with a fiddle and a cheese, a cat with a travel bag leaves | Zonder toezicht doet iedereen wat hij wil.
+r | De huik naar de wind hangen | a man on a roof ridge holds out his long hooded cloak on a pole and turns it with the wind | Je mening aanpassen aan wat voordelig is.
+r | Uit zijn dak gaan | a madly happy man shoots up through the red roof tiles with raised arms, and tiles fly around him | Heel enthousiast of heel boos worden.
+r | Iets van de daken schreeuwen | a man on the ridge of a roof shouts through his hands, and every window below has a listener with a hand at the ear | Iets aan iedereen bekendmaken.
+r | Geld over de balk gooien | a man in a loft door throws handfuls of coins over a thick hoisting beam, and people below catch them in hats | Geld verspillen.
+r | De vuile was buiten hangen | a woman hangs terribly dirty shirts and stained socks on a line between two upper windows, and neighbours point | Privéproblemen aan iedereen vertellen.
+r | Hoog van de toren blazen | a tiny puffed-up man blows an enormous trumpet from the top of a tower, and birds flee | Opscheppen of een grote mond hebben.
+r | De muren hebben oren | big pink ears grow from the brick wall of a house, and two whispering men below notice them with fright | Pas op, iemand kan je horen.
+r | Onder de pannen zijn | a snug man in a nightcap lies in bed under a lifted blanket of red roof tiles on the roof and smiles | Goed verzorgd zijn of onderdak hebben.
+r | Toen was het huis te klein | a furious giant father has outgrown a small house, his arms stick out of the windows and his head out of the roof | Er ontstond grote ruzie.
+r | Daar kan de schoorsteen niet van roken | a thin man on a roof holds one tiny coin over a cold chimney and looks down it, his family shivers at the window | Daarvan kun je niet leven.
+r | Wie in een glazen huis zit, moet niet met stenen gooien | a man in a little house of glass panes on a flat roof throws a stone, and his own wall cracks | Bekritiseer anderen niet om je eigen fouten.
+r | Beter één vogel in de hand dan tien in de lucht | a man on a ladder at the eaves holds one small bird safe in his fist, and ten birds fly off above the roof | Kies wat zeker is, ook al is het minder.
+w | Tegen de stroom in zwemmen | a red-faced man in a shirt swims hard one way in the water, while a whole shoal of fish and ducks pass him the other way | Anders doen dan de meeste mensen.
+w | Achter het net vissen | a sad fisherman lowers his small net right behind a huge full net that others have already pulled across the water | Te laat komen en niets krijgen.
+w | De grote vissen eten de kleine | a chain of fish on the water surface, each with a smaller fish in its open mouth, from giant pike to tiny minnow | Machtigen verdringen de zwakkeren.
+w | Zo glad als een aal | three men on the bank grab one long eel, it slips through all their hands and they slide over each other | Heel sluw en niet te vangen.
+w | Iemand met een kluitje in het riet sturen | a gentleman hands a poor man a clod of earth and points him into tall reeds, where he sinks to his knees | Iemand met mooie praatjes wegsturen.
+w | Stille wateren hebben diepe gronden | a man steps from a boat in smooth shallow-looking water and only his hat stays afloat, a quiet girl on the bank smiles | Stille mensen denken vaak meer dan je denkt.
+w | Het water staat hem aan de lippen | a man in a hat stands in the canal with the water exactly at his lower lip, and a duck looks him in the eye | Hij zit in grote moeilijkheden.
+w | In troebel water vissen | a sly angler stirs up brown mud with a stick and pulls purses and fish from the cloudy water | Voordeel halen uit een verwarde situatie.
+w | Schoon schip maken | a crew with brooms and brushes scrubs a barge until it sparkles, and old junk and a grumpy rat fly overboard | Orde op zaken stellen.
+w | Een spiering uitgooien om een kabeljauw te vangen | an angler dangles a tiny silver fish on his hook, and a cod as large as his boat opens its mouth for it | Iets kleins geven om veel terug te krijgen.
+w | Roeien met de riemen die je hebt | two cheerful men row a boat with a soup ladle and a broom | Het doen met de middelen die er zijn.
+w | Een oogje in het zeil houden | a sailing barge has one giant watchful human eye on its brown sail, and a boy who steals an apple freezes | Opletten of alles goed gaat.
+w | De ratten verlaten het zinkende schip | a line of rats with tiny bags walks down the rope of a barge that sinks with its stern under water | Bij gevaar gaan de onbetrouwbaren het eerst weg.
+f | Hoge bomen vangen veel wind | one very tall tree bends almost double in a gale and loses its leaves, the low bushes around it stand still | Belangrijke mensen krijgen veel kritiek.
+f | Men noemt geen koe bont, of er zit een vlekje aan | a farmer inspects a wildly spotted cow with a lens and points at one more tiny spot | Van elk praatje is wel iets waar.
+f | Het hazenpad kiezen | a man in a helmet throws away his spear and runs down a field path in the middle of a group of hares | Hard weglopen, vluchten.
+f | Het is niet alles goud wat er blinkt | a peasant bites a shining yellow stone in the field and holds his sore jaw, a heap of the same stones beside him | Mooie dingen zijn niet altijd waardevol.
+f | Het gras bij de buren is altijd groener | a cow in a good meadow stretches its neck over the fence to the neighbour's bright green grass, and his cow does the same | Wat een ander heeft, lijkt altijd beter.
+f | Een klap van de molen gekregen hebben | a dizzy man with stars round his head staggers away from a windmill whose sail has just knocked off his hat | Een beetje gek zijn.
+f | Wie het eerst komt, het eerst maalt | a sleepy winner with a sack of grain stands first at the mill door, a long row of late farmers with sacks grumbles | Wie als eerste komt, is eerst aan de beurt.
+f | Door de bomen het bos niet zien | a lost man with a map presses his nose against one tree trunk and looks for the wood that stands around him | Door te veel details het geheel missen.
+f | Bergen verzetten | a small tireless woman pushes a whole little mountain on a wheelbarrow across the flat meadow | Heel veel werk doen.
+f | Met de noorderzon vertrekken | a family tiptoes over the dike with beds and pans on a handcart under a small cold sun, the landlord snores by the road | Stiekem verhuizen zonder iets te zeggen.
+k | Eén zwaluw maakt nog geen zomer | a single swallow flies over a man who sits in thin summer clothes on the last patch of snow | Eén goed teken zegt nog niet alles.
+k | Het regent pijpenstelen | thousands of long white clay pipe stems pour down from a dark cloud on people with baskets on their heads | Het regent heel hard.
+k | Luchtkastelen bouwen | a dreamy mason on a ladder lays bricks for a castle that stands on a white cloud | Plannen maken die nooit uitkomen.
+k | Een gat in de lucht springen | a very happy man leaps so high that he leaves a man-shaped hole in the sky | Heel erg blij zijn.
+k | De gebraden duiven vliegen je niet in de mond | a lazy man lies on a cloud with his mouth wide open, and roasted pigeons with wings fly past him | Zonder moeite krijg je niets.

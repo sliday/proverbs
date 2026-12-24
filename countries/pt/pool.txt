@@ -1,0 +1,139 @@
+# kind | proverb | visual | meaning
+g | Quem não tem cão caça com gato | a hunter with a gun strides along with a proud tabby cat on a leash that sniffs the ground like a hound | Se falta o ideal, usa-se o que há.
+g | A cavalo dado não se olha o dente | a horse with a red ribbon, a man prises its mouth open to count the teeth while the giver looks hurt | Não se critica aquilo que nos oferecem.
+g | Cão que ladra não morde | a huge dog barks wildly at a calm old man, and its open mouth has no teeth at all | Quem muito ameaça raramente faz mal.
+g | Gato escaldado de água fria tem medo | a wet cat with a bandaged tail leaps in terror from a tiny puddle of water beside a tipped bucket | Quem já sofreu desconfia até do inofensivo.
+g | Mais vale um pássaro na mão do que dois a voar | a man clutches one small bird in his fist and looks up at two birds that flap just above his hat | Vale mais o pouco certo do que o muito incerto.
+g | Grão a grão enche a galinha o papo | a hen with an enormous round crop picks up single grains from a long neat line on the ground | Com pequenos passos consegue-se muito.
+g | De noite todos os gatos são pardos | a man with a lantern under a dark blanket tent peers at five identical grey cats | No escuro não se notam as diferenças.
+g | Quem vê caras não vê corações | a sweetly smiling man bows to a lady and hides a wolf's tail and a big stick behind his back | A aparência não mostra o que a pessoa é.
+g | O hábito não faz o monge | a fox in a brown hooded monk's robe walks with folded paws while hens stare at its bushy tail | A roupa não diz quem a pessoa é.
+g | Em casa de ferreiro, espeto de pau | a blacksmith at his anvil among iron tools roasts sardines on a crooked wooden stick | Falta em casa aquilo que se faz para outros.
+g | Quem conta um conto acrescenta um ponto | a chain of gossiping women pass on a fish, and in each pair of hands the same fish is bigger | Ao repetir uma história, todos a exageram.
+g | Quem semeia ventos colhe tempestades | a farmer sows puffs of wind from a basket and behind him small whirlwinds grow from the furrows and steal his hat | Quem provoca o mal sofre as consequências.
+g | Quem tudo quer tudo perde | a man with his arms piled too high with hams, cheeses and jugs drops everything at once, and dogs run off with it | A ganância faz perder até o que se tinha.
+g | Quem espera sempre alcança | an old man with a beard down to the ground sits under a fig tree as a ripe fig drops into his open hand | Com paciência consegue-se o que se deseja.
+g | Quem corre por gosto não cansa | a beaming barefoot runner skips in circles with a sack on his back while others lie exhausted on the ground | O que se faz com prazer não custa.
+g | Quem não arrisca não petisca | a bold boy reaches over a sleeping bulldog to take a snack from a plate while a timid boy watches with an empty hand | Sem correr riscos nada se ganha.
+g | Quem canta seus males espanta | a woman sings at the top of her voice and small gloomy grey imps run away from her with their ears covered | Cantar ajuda a esquecer as tristezas.
+g | Quem cala consente | a man with a cloth over his mouth sits still while neighbours cheerfully carry off his chairs and table | Quem não protesta mostra que aceita.
+g | Quem parte e reparte e não fica com a melhor parte, ou é tolo ou não tem arte | a grinning man cuts a big cake, keeps a huge slice and hands thin crumbs to a row of children | Quem divide costuma favorecer-se a si próprio.
+g | Quem dá aos pobres empresta a Deus | an old woman puts bread in a beggar's hat while a hand from a small bright cloud drops a coin in her apron pocket | A caridade será recompensada.
+g | Quem te avisa teu amigo é | a man pulls his friend back by the coat tail one step before an open well | Quem alerta para o perigo quer-nos bem.
+g | Quem brinca com o fogo queima-se | a grown man juggles burning sticks and the tail of his own coat smokes while he dances | Quem se mete em perigos acaba por sofrer.
+g | Quem feio ama bonito lhe parece | a girl gazes with love at a warty big-nosed man, and in her hand mirror he appears as a handsome prince | O amor faz ver beleza em quem se ama.
+g | Quem desdenha quer comprar | a man turns up his nose at a donkey on sale and secretly holds an open purse behind his back | Quem critica muito está muitas vezes interessado.
+g | Quem com ferros mata com ferros morre | two angry men have locked each other by the neck in the same pair of long iron fire tongs | Quem usa violência sofre a mesma violência.
+g | Quem sai aos seus não degenera | a grandfather, father, son and baby with the same giant nose and moustache stand in a row by size | Os filhos saem parecidos com a família.
+g | Tal pai, tal filho | a stout father and a tiny son walk with the same waistcoat, same pipe, same belly and same limp | O filho é parecido com o pai.
+g | Filho de peixe sabe nadar | a big fish in a waistcoat stands by a wash tub and applauds a small fish that swims fancy strokes in it | Os filhos herdam os talentos dos pais.
+g | Deus escreve direito por linhas tortas | a big hand from a cloud draws a perfectly straight furrow with a quill across a crooked ploughed patch | O bem pode chegar por caminhos estranhos.
+g | Deitar cedo e cedo erguer dá saúde e faz crescer | a boy in a nightshirt far too short for him stretches beside his bed at cockcrow, already taller than his amazed parents | Dormir e acordar cedo faz bem à saúde.
+g | Devagar se vai ao longe | a snail with a tiny traveller's bundle passes a runner who lies collapsed beside the road | Com calma e constância chega-se ao objetivo.
+g | A pressa é inimiga da perfeição | a rushing tailor holds up a coat with three sleeves, one on the back, to a horrified customer | O que se faz depressa sai mal feito.
+g | Água mole em pedra dura, tanto bate até que fura | a patient old woman drips water from a jug through a neat hole worn in a big granite boulder | A insistência acaba por vencer.
+g | Tantas vezes vai o cântaro à fonte que um dia lá fica | a girl at a tiled fountain holds only the handle of a clay pitcher whose pieces lie at her feet | Quem repete um risco acaba por ter azar.
+g | Vozes de burro não chegam ao céu | a donkey brays at the sky with its neck stretched on a tall stool, and an angel on a cloud calmly reads on | Não se liga a críticas sem valor.
+g | Burro velho não aprende línguas | an old donkey with spectacles sits asleep at a school desk while a desperate teacher waves a book | Com a idade é mais difícil aprender.
+g | Albarda-se o burro à vontade do dono | a donkey wears its pack saddle upside down under its belly as its proud owner nods and a servant shrugs | Faz-se como o dono ou o chefe quer.
+g | Presunção e água benta, cada um toma a que quer | a strutting man with a peacock tail splashes himself by the bucket from a stone holy water font | Cada um é vaidoso quanto quer.
+g | Santos da casa não fazem milagres | a family ignores its own small wooden saint on a shelf and kneels before a visitor's identical saint | Em casa ninguém dá valor aos seus.
+g | Cada macaco no seu galho | five monkeys sit each on its own branch of a cork oak, and one slaps the hand of a sixth that climbs on | Cada um deve ocupar-se do que é seu.
+g | Cada cabeça, sua sentença | five men at one table point in five different directions with five different hats | Cada pessoa tem a sua opinião.
+g | Cada um puxa a brasa à sua sardinha | men round a charcoal grill each drag the glowing coals with a hook toward their own single sardine | Cada um defende os seus interesses.
+g | Pela boca morre o peixe | a chattering fish in a hat stands on its tail and speaks to a crowd with a fishing hook in its lip | Falar demais traz problemas.
+g | Em boca fechada não entra mosca | a man with tightly shut lips smiles while flies stream into the open mouth of the talker beside him | É mais seguro ficar calado.
+g | Em terra de cegos quem tem um olho é rei | a man with one eye patch and a crown sits on a chair among kneeling men with blindfolds | Entre ignorantes, quem sabe pouco destaca-se.
+g | O pior cego é aquele que não quer ver | a man holds his own hands over his eyes while his friends show him a cow that eats his hat | Ninguém convence quem recusa a verdade.
+g | Longe da vista, longe do coração | a sailor waves from far down the road while his girl already dances with another man, a heart locket on the ground | A distância faz esquecer as pessoas.
+g | Olho por olho, dente por dente | two men across a table solemnly exchange one glass eye and one false tooth | Responder a um mal com outro igual.
+g | Diz-me com quem andas, dir-te-ei quem és | a man walks arm in arm with a band of foxes in coats and has begun to grow a fox tail himself | As companhias mostram quem somos.
+g | Mais vale só do que mal acompanhado | a content man eats alone at a small table with his back to a bench of brawling, spilling drunkards | A solidão é melhor do que más companhias.
+g | Mais vale tarde do que nunca | a white-haired bridegroom runs with flowers to a white-haired bride who waits at an altar covered in cobwebs | É melhor fazer com atraso do que não fazer.
+g | Mais vale prevenir do que remediar | a man in the sun wears three hats, a straw rain cape and pillows tied all round him, next to one with a bandaged head | É melhor evitar o mal do que tratá-lo.
+g | Mais depressa se apanha um mentiroso do que um coxo | a lame man with a crutch hops past calmly as villagers catch a running man with a very long nose | As mentiras descobrem-se depressa.
+g | A mentira tem perna curta | a liar with a grand hat and tiny short legs runs in vain from an old woman who grabs his collar | A mentira não vai longe.
+g | A ocasião faz o ladrão | a respectable gentleman tiptoes off with a ham from an unwatched market stall and looks round | Uma oportunidade fácil leva ao roubo.
+g | Ladrão que rouba a ladrão tem cem anos de perdão | a thief with a sack lifts a purse from the sack of a second thief who is busy with a lock | Roubar um ladrão é visto com menos culpa.
+g | Casa roubada, trancas à porta | a man nails ten bars and locks on the door of a small shed whose side wall is gone and whose inside is empty | Toma-se cuidado só depois do prejuízo.
+g | Casa onde não há pão, todos ralham e ninguém tem razão | a whole family shouts and points fingers round a table with one empty bread basket | A falta de dinheiro causa discussões.
+g | A galinha da vizinha é sempre melhor do que a minha | a woman with a fat hen under her arm stares with envy over a wall at her neighbour's scrawny hen | Parece sempre melhor o que é dos outros.
+g | A união faz a força | ten tiny children pull one rope together and drag a huge ox backward | Juntos consegue-se mais do que sozinhos.
+g | O barato sai caro | a man sits on the ground among the pieces of a cheap collapsed chair and pays a carpenter with a full purse | O que custa pouco pode trazer despesas.
+g | Nem tudo o que luz é ouro | a man bites a shiny yellow pebble and holds his jaw, with a barrow of the same pebbles beside him | As aparências podem enganar.
+g | Nem oito nem oitenta | a man between a table with one single olive and a table that breaks under a mountain of olives holds up a modest bowl | Deve evitar-se o exagero nos dois sentidos.
+g | Roupa suja lava-se em casa | a housewife pulls a giant wash tub of dirty shirts through her door and shoos away curious neighbours | Os problemas de família resolvem-se em privado.
+g | Guardado está o bocado para quem o há de comer | a crowd leaps for a cake on a high pole and the cake falls in the lap of a small child who sits quietly | Cada um recebe o que lhe está destinado.
+g | Não há fome que não dê em fartura | a very thin man stares at an avalanche of sausages, loaves and cheeses that rolls toward him | Depois da falta vem a abundância.
+g | Não há bela sem senão | a beautiful lady in fine lace lifts her hem and shows one enormous hairy foot | Mesmo o que é bom tem um defeito.
+g | Não há duas sem três | a man with two bumps on his head looks up in fear at a third flowerpot that falls | O que aconteceu duas vezes acontece outra vez.
+g | Não há fumo sem fogo | a boy sits on a barrel lid to hide a fire, and thick smoke pours out between his legs | Um boato tem quase sempre alguma verdade.
+g | Não deixes para amanhã o que podes fazer hoje | a man sleeps in a hammock under a mountain of unwashed plates that leans over him | Não se devem adiar as tarefas.
+g | Não se fazem omeletas sem ovos | a cook proudly tosses an empty frying pan while his hungry guests look at a hen with an empty nest | Sem os meios necessários nada se faz.
+g | Não ponhas o carro à frente dos bois | two puzzled oxen push a wooden cart with their foreheads while the driver scratches his head | Deve respeitar-se a ordem das coisas.
+g | Ovelha que berra, bocado que perde | a sheep bleats with a wide open mouth and a tuft of grass drops out, which its neighbour eats | Quem se distrai a falar perde oportunidades.
+g | De boas intenções está o inferno cheio | small red devils stack gift boxes and flowers down a smoking trapdoor that is already full to the brim | Não basta ter boas intenções, é preciso agir.
+g | De pequenino se torce o pepino | a gardener gently bends a tiny cucumber into a curl beside a small boy who learns to bow | A educação deve começar cedo.
+g | De médico e de louco todos temos um pouco | a man wears half a doctor's black coat and half a jester's suit and takes his own pulse | Todos damos conselhos e todos temos manias.
+g | Depois da tempestade vem a bonança | half a man stands under a small black raincloud with an umbrella, his other side is in sun with butterflies | Depois dos maus momentos vêm os bons.
+g | Dá Deus nozes a quem não tem dentes | a toothless old man sits before a heap of walnuts and shows his bare gums | Há quem tenha sorte e não a possa aproveitar.
+g | Engolir sapos | a polite man at a dinner table swallows a big green frog, its legs still out of his lips, as his master talks | Aguentar coisas desagradáveis sem protestar.
+g | Fazer uma tempestade num copo de água | a man clings to the table in terror as a tiny storm with waves and lightning rages in one drinking glass | Dar demasiada importância a uma coisa pequena.
+g | Meter o nariz onde não se é chamado | a man with a metre-long nose pokes it into the soup pot of a couple who sit at dinner | Intrometer-se na vida dos outros.
+g | Partir a loiça toda | a triumphant dancer kicks a whole market stall of painted plates into the air and the crowd applauds | Fazer algo com muito sucesso ou espalhafato.
+g | Pôr a carne toda no assador | a man heaps a whole cow's worth of joints and hams on one tiny grill that sags in the middle | Arriscar ou usar todos os recursos de uma vez.
+g | Vender gato por lebre | a market seller offers a cat with long false hare ears tied on its head to a suspicious buyer | Enganar alguém com uma coisa pior.
+g | Matar dois coelhos de uma cajadada | a shepherd swings one long crook and two rabbits topple over dizzily with stars round their heads | Resolver dois problemas de uma só vez.
+g | Ter macaquinhos no sótão | a man lifts the top of his head like a lid and tiny monkeys dance and swing inside | Ter ideias estranhas ou manias.
+g | Estar com os azeites | a furious man sits with crossed arms and olive oil drips from his hair and ears, with oil jars round him | Estar de mau humor.
+g | Ficar a ver navios | a man in his wedding suit sits on a hill of luggage with a spyglass, and all the ships sail away | Não conseguir aquilo que se esperava.
+g | Dar com os burros na água | a driver stands on the road and tears his hair as his two loaded donkeys sit in a deep puddle | Falhar completamente um plano.
+g | Pão, pão, queijo, queijo | a stern man sets loaves on the left table and round cheeses on the right table with a rope between them | Falar com toda a clareza e franqueza.
+g | Pagar o pato | a poor bystander empties his purse to a cook while the real eater sneaks off with a roast duck leg | Sofrer as culpas de outra pessoa.
+g | Tirar o cavalinho da chuva | a man leads a tiny soaked horse from under one small raincloud to a dry shed | Desistir de uma ideia ou pretensão.
+g | Fazer das tripas coração | a man at a butcher's table shapes a long string of sausages into a big heart with a brave face | Fazer um grande esforço para conseguir algo.
+g | Meter a pata na poça | a goose in a bonnet steps with one big foot into a mud puddle and splashes a well-dressed family | Cometer um erro ou uma indiscrição.
+g | Muita parra e pouca uva | a grower drowns in giant vine leaves and holds up one single tiny grape | Muita aparência e pouco resultado.
+g | Procurar agulha em palheiro | a man is waist-deep in a scattered haystack with a candle and huge spectacles | Procurar algo quase impossível de encontrar.
+g | Chover no molhado | a man with a watering can waters a drenched friend who already stands in a puddle under a raincloud | Insistir inutilmente numa coisa já sabida.
+g | Ter o rei na barriga | a haughty man struts with a huge belly, and a small crowned king looks out through his unbuttoned waistcoat | Ser muito vaidoso e arrogante.
+g | Quem tem boca vai a Roma | a pilgrim with a giant open mouth asks the way, and ten villagers all point down the same road | Quem pergunta consegue chegar onde quer.
+r | Quem tem telhados de vidro não atira pedras ao do vizinho | a man on a cracked glass roof throws a stone at the tiled roof next door while his own panes shatter | Quem tem defeitos não deve criticar os outros.
+r | As paredes têm ouvidos | big human ears grow from a whitewashed wall beside two whispering women | Cuidado, pode haver alguém a escutar.
+r | Patrão fora, dia santo na loja | shop boys dance, drink and nap on the counter in an open shopfront while the master leaves with a suitcase | Sem o chefe, ninguém trabalha.
+r | Atirar o dinheiro pela janela | a man leans from an upper window and empties a chest of gold coins on delighted people below | Gastar dinheiro sem juízo.
+r | Fazer castelos no ar | a dreamer on a roof ridge lays stones on a small castle that floats in the air in front of him | Imaginar planos impossíveis.
+r | Roma e Pavia não se fizeram num dia | on a flat roof a patient mason lays the first brick of a tiny domed city while a snail watches | As grandes obras precisam de tempo.
+r | Quando uma porta se fecha, abre-se uma janela | a door slams on a man's nose while a woman opens the window beside it and offers him soup | Depois de um fracasso surge outra oportunidade.
+r | Zangam-se as comadres, descobrem-se as verdades | two women shout from facing windows and shake out sheets, from which hidden hams and love letters fall | Nas discussões revelam-se os segredos.
+r | Quem casa quer casa | a bride and groom carry a little whitewashed house on their shoulders past the crowded window of their parents | Um casal deve ter a sua própria casa.
+r | Subir pelas paredes | an enraged man climbs straight up a white wall on his hands and feet like a lizard | Estar furioso ou muito impaciente.
+r | Entre marido e mulher não metas a colher | a neighbour pushes a giant wooden spoon through a window between a quarrelling couple, who both turn on him | Não te metas nas discussões de um casal.
+r | Dar com o nariz na porta | a visitor with flowers flattens his long nose against a locked door as a cat watches from the sill | Encontrar fechado ou sem ninguém.
+w | Águas passadas não movem moinhos | a miller begs a puddle behind his still waterwheel to come back while the river bed is dry | O que já passou não tem importância.
+w | Quem vai ao mar perde o lugar | a fisherman steps back ashore and finds a fat man on his stool with his plate and his wife's soup | Quem sai arrisca-se a perder o lugar.
+w | Quem vai ao mar avia-se em terra | a fisherman loads a tiny boat with a stove, bed, hens and barrels until it nearly sinks at the quay | É preciso preparar-se antes de começar.
+w | Tudo o que vem à rede é peixe | a fisherman happily hauls in a net with a boot, a chair, a hat and a confused goat | Aproveita-se tudo o que aparece.
+w | Remar contra a maré | a red-faced man rows with all his might against big waves and his boat slides backward past a duck | Lutar contra a opinião ou situação geral.
+w | Quem anda à chuva molha-se | a soaked man wades in the shallows under one dark cloud and looks amazed at his dripping sleeves | Quem se expõe sofre as consequências.
+w | Estar como peixe na água | a happy man in shirt and hat floats among fish in the river and smokes a pipe | Sentir-se muito à vontade.
+w | Afogar-se em pouca água | a man yells for help and flails in water that reaches only his ankles while a child stands beside him | Desesperar por um problema pequeno.
+w | Meter água | a captain in a big hat boasts on deck while water spouts through ten holes in his painted boat | Cometer erros ou falhar.
+w | Estar no mesmo barco | a cat, a mouse, a rich man and a beggar row one small painted boat together | Partilhar a mesma situação difícil.
+w | Levar a água ao seu moinho | a sly man digs a channel that turns the whole river toward his own little watermill, and neighbours protest | Orientar tudo em seu próprio benefício.
+w | Nem tanto ao mar, nem tanto à terra | a man stands exactly on the waterline, one leg in a fishing boat and one on shore, as a fisherman and a farmer pull his arms | Deve procurar-se o meio-termo.
+f | Abril, águas mil | a farmer in a straw cape stands to his waist in rain in a field and empties water from his boot | Em abril costuma chover muito.
+f | Março, marçagão, manhã de inverno, tarde de verão | a man wears a fur coat and snow on his left side, bare arm and a sunflower on his right side | Em março o tempo muda no mesmo dia.
+f | No São Martinho, vai à adega e prova o vinho | villagers roast chestnuts by a barrel among the vines and a man lies with his mouth under the tap | Em novembro prova-se o vinho novo.
+f | Quem não trabuca não manduca | a tired reaper eats a big bowl of soup in the field while a lazy man under a tree turns his empty bowl upside down | Quem não trabalha não come.
+f | Quem semeia colhe | a smiling man pulls a giant pumpkin from his field, his idle neighbour sits on bare soil with an empty basket | Quem trabalha recebe os frutos.
+f | A montanha pariu um rato | a crowd with telescopes stares at a big cracked hill as one tiny mouse walks out and bows | Grandes promessas deram um resultado ridículo.
+f | Uma mão lava a outra | two muddy farm workers at a trough each scrub only the other's hand with great care | As pessoas ajudam-se umas às outras.
+f | Andar com a cabeça na lua | a ploughman walks a crooked furrow, his head is hidden inside a small pale moon that floats above his collar | Andar muito distraído.
+f | O fruto proibido é o mais apetecido | boys climb over each other to reach one apple on a fenced tree and ignore a full basket at their feet | Deseja-se mais o que é proibido.
+f | Pelo fruto se conhece a árvore | an old man in spectacles studies a square orange in his hand under a tree full of square oranges | As ações mostram o valor de cada um.
+k | Uma andorinha não faz a primavera | a single swallow flies over a shivering man in summer clothes on a patch of snow | Um só sinal não chega para tirar conclusões.
+k | Andar nas nuvens | a dreamy man with a flower strolls on top of a white cloud and is about to step off its edge | Estar distraído ou muito feliz.
+k | Cair do céu | a roast chicken on a plate floats down on a tiny cloth canopy toward a hungry family with raised hands | Aparecer de surpresa no momento certo.
+k | Prometer mundos e fundos | a suitor on a cloud holds out a big round earth globe and a sack that spills endless gold coins to a doubtful girl | Fazer promessas exageradas que não se cumprem.
+k | Quem cospe para o ar, na testa lhe cai | a proud man leans from a cloud, spits upward and looks cross-eyed at the drop that falls back on him | As críticas feitas aos outros voltam contra nós.

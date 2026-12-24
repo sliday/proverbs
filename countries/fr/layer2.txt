@@ -1,0 +1,41 @@
+@ k0 | 0.225 0.010 0.128 | 31 | the sky
+Une hirondelle ne fait pas le printemps | one swallow flies over a shivering man in summer clothes on a small cloud of snow
+Bâtir des châteaux en Espagne | a dreamer with a trowel builds a shining castle on a floating cloud
+Décrocher la lune | a man on an endless ladder unhooks a pale crescent moon from a nail in the sky
+Avoir la tête dans les nuages | a giraffe-necked dreamer rises with his head inside a small white cloud, his hat floats beside it
+Il pleut des cordes | thick brown ropes fall from a dark cloud on a man with an umbrella
+@ g1 | 0.525 0.390 0.126 | 22 | open ground between the scenes that are already there
+Prendre ses jambes à son cou | a fleeing thief runs with his own long legs wrapped round his neck like a scarf
+Se serrer la ceinture | a thin family pull their belts tighter and tighter in front of one small potato
+Retourner sa veste | a man between a red band and a blue band turns his coat inside out from red to blue
+Porter le chapeau | an innocent man bends under a gigantic hat that three guilty men lower on his head
+Travailler du chapeau | a wild-eyed man wears a tall hat with cogs, cranks and steam that work on its top
+Tirer les marrons du feu | a cat pulls hot chestnuts from a fire with a singed paw while a monkey behind it eats them
+@ g2 | 0.700 0.720 0.150 | 40 | open ground between the scenes that are already there
+Jeter de l'huile sur le feu | a man pours oil from a jug on a bonfire between two quarrelling women
+Brûler la chandelle par les deux bouts | a tired dancer holds a long candle sideways that burns at both ends
+Le jeu n'en vaut pas la chandelle | two men play cards for one walnut beside an enormous costly candle that has nearly melted away
+@ g3 | 0.365 0.500 0.134 | 29 | open ground between the scenes that are already there
+Faire d'une pierre deux coups | a boy throws one stone that bounces off one apple on a wall and knocks down a second
+Battre le fer pendant qu'il est chaud | a smith hammers a glowing red iron bar at full speed while his helper points at the clock
+Enfoncer une porte ouverte | a man in a helmet charges with a battering ram at a door frame whose door stands wide open
+Entre l'arbre et l'écorce il ne faut pas mettre le doigt | a man yells with his finger trapped between the bark and the trunk of a tree, a married couple quarrels on both sides
+C'est l'arbre qui cache la forêt | a man with a spyglass stares at one tree right in front of his nose and does not see the thick wood behind
+Au royaume des aveugles, les borgnes sont rois | a man with an eyepatch and a crown sits on a throne while blindfolded courtiers bow in the wrong directions
+@ g4 | 0.380 0.250 0.116 | 15 | open ground between the scenes that are already there
+Les absents ont toujours tort | a circle of people point accusing fingers at an empty chair with a hat on it
+Les bons comptes font les bons amis | two friends divide a pile of coins with a pair of scales and shake hands over it
+L'union fait la force | ten tiny villagers pull together on one rope and drag a giant boulder, a strong man alone fails beside them
+Ventre affamé n'a point d'oreilles | a hungry man with no ears and a giant open belly-mouth ignores a preacher who reads to him
+Déshabiller Pierre pour habiller Paul | a tailor pulls the coat off a shivering man and puts it on another who stood in his shirt
+Il ne faut pas mettre tous ses œufs dans le même panier | a woman trips with one giant basket and every egg flies out, her neighbour walks by with five small baskets
+@ g5 | 0.000 0.750 0.152 | 41 | open ground between the scenes that are already there
+Qui sème le vent récolte la tempête | a farmer sows puffs of wind from a seed bag and a whirlwind behind him lifts his hat and cart
+Un tiens vaut mieux que deux tu l'auras | a man hugs one real fat goose while a trader points at two geese drawn in chalk on a board
+@ g6 | 0.610 0.250 0.116 | 15 | open ground between the scenes that are already there
+À la Saint-Glinglin | a creditor covered in cobwebs waits with his hand out beside a giant calendar wheel with no marks
+Faire la grasse matinée | a very fat man sleeps in a bed under the midday sun while workers eat lunch round him and a rooster gives up
+Être tiré à quatre épingles | a very neat dandy stands stiff while four giant pins stretch the corners of his coat
+Tirer le diable par la queue | a poor man with empty pockets pulls hard on the tail of a red devil that walks away with a purse
+Petit à petit, l'oiseau fait son nid | a tiny bird sets one more twig on a huge nest on a low post while a man with a single brick watches
+Il faut rendre à César ce qui est à César | a sheepish villager gives a laurel wreath back to a stern man in a Roman toga

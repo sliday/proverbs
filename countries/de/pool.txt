@@ -1,0 +1,148 @@
+# kind | proverb | visual | meaning
+g | Viele Köche verderben den Brei | seven cooks in white caps fight over one big pot of porridge with salt, ladles and an old boot, thick porridge spills over the rim | Wenn zu viele mitreden, gelingt die Sache nicht.
+g | Man soll den Tag nicht vor dem Abend loben | a man raises his mug and cheers at the morning sun while a black little storm cloud creeps up right behind his back | Freu dich erst, wenn alles gut zu Ende ist.
+g | Wer andern eine Grube gräbt, fällt selbst hinein | a man with a spade tumbles head first in the pit he has dug, his intended victim strolls past with a flower | Wer anderen schaden will, schadet am Ende sich selbst.
+g | Einem geschenkten Gaul schaut man nicht ins Maul | a horse with a huge red gift bow, a man holds its lips apart and studies the teeth with a magnifying glass, the giver looks hurt | Geschenke soll man nicht kritisieren.
+g | Man soll das Fell des Bären nicht verteilen, bevor er erlegt ist | two hunters with tape and chalk mark out portions on the back of a living brown bear that turns round and stares at them | Verplane keinen Gewinn, den du noch nicht hast.
+g | Morgenstund hat Gold im Mund | a man in a nightshirt and nightcap yawns at the rising sun and gold coins pour out of his wide open mouth | Wer früh anfängt, schafft am meisten.
+g | Der frühe Vogel fängt den Wurm | a cheerful blackbird in a nightcap pulls a long worm from the grass while other birds still snore in a row on a fence | Wer früh kommt, hat die besten Chancen.
+g | Die Katze im Sack kaufen | a buyer pays a grinning market trader for a tied sack, a cat's tail and one angry paw stick out of it | Etwas kaufen, ohne es vorher zu prüfen.
+g | Wie man sich bettet, so liegt man | a man lies in pain on a bed that he has filled himself with logs, stones and thistles, his neighbour sleeps on thick feathers | Jeder trägt die Folgen seines eigenen Handelns.
+g | Der Krug geht so lange zum Brunnen, bis er bricht | a girl at the stone fountain holds only the handle of a big clay jug, the jug lies in pieces in a puddle | Was man übertreibt, geht irgendwann schief.
+g | Kleider machen Leute | a poor tailor in a splendid velvet coat is bowed to by a whole row of citizens, his bare patched trousers show behind | Gute Kleidung verschafft einem Ansehen.
+g | Perlen vor die Säue werfen | an elegant lady scatters long strings of white pearls in a trough in front of three muddy pigs | Gutes an Leute geben, die es nicht schätzen.
+g | Den Bock zum Gärtner machen | a billy goat in a green gardener's apron and straw hat holds a watering can and eats all the cabbages of the garden | Den Ungeeignetsten mit einer Aufgabe betrauen.
+g | Da liegt der Hund begraben | a man with a spade points at a small grave mound with a bone on it, from which a dog's tail sticks out | Genau das ist der Kern des Problems.
+g | Schlafende Hunde soll man nicht wecken | a boy tiptoes with a trumpet to the ear of an enormous sleeping dog, his mother waves in fright | Rühre nicht an, was sonst Ärger macht.
+g | Hunde, die bellen, beißen nicht | a big dog without a single tooth barks wildly, a small child strokes its nose without fear | Wer laut droht, tut meistens nichts.
+g | Jemandem einen Bären aufbinden | a grinning joker ties a live brown bear with ropes on the back of a trusting man who bends under the weight | Jemandem eine erfundene Geschichte erzählen.
+g | Einen Kater haben | a pale man with a wet cloth round his head sits at a beer table with a huge heavy tomcat lying on top of his head | Sich nach zu viel Alkohol schlecht fühlen.
+g | Um den heißen Brei herumreden | four men walk in a circle round a big steaming bowl of porridge, they talk and wave their arms and nobody looks at it | Das eigentliche Thema nicht ansprechen.
+g | Seinen Senf dazugeben | a stranger leans between two talking men and slaps a big spoon of yellow mustard on the table from a huge pot | Ungefragt seine Meinung sagen.
+g | Die beleidigte Leberwurst spielen | a fat liver sausage with arms, legs and a sulky face sits with crossed arms and its back to the others on a bench | Wegen einer Kleinigkeit schmollen.
+g | Alles hat ein Ende, nur die Wurst hat zwei | two men pull at the two ends of one endlessly long sausage and compare the ends with wonder | Alles geht einmal vorbei.
+g | Jetzt geht es um die Wurst | two runners race in a crowd toward a fat golden sausage that hangs on a pole at the finish | Jetzt kommt es auf alles an.
+g | Den Nagel auf den Kopf treffen | a carpenter hits a man-sized iron nail with a face right on top of its flat head, people clap | Genau das Richtige sagen.
+g | Mit dem Kopf durch die Wand wollen | a stubborn man runs head first at a brick wall, a round crack shows and his hat is flat, the open gate is right beside him | Stur etwas Unmögliches erzwingen wollen.
+g | Das Kind mit dem Bade ausschütten | a woman empties a wooden bathtub in a big splash and a surprised laughing baby in a long white shirt slides out with the water in the hay | Mit dem Schlechten auch das Gute wegwerfen.
+g | Das Pferd von hinten aufzäumen | a groom puts bridle and reins on the tail end of a horse, the horse looks back in surprise | Eine Sache falsch herum beginnen.
+g | Aus einer Mücke einen Elefanten machen | an excited man blows with a bellows on a gnat that swells to an elephant with gnat wings | Eine Kleinigkeit stark übertreiben.
+g | Wie ein Elefant im Porzellanladen | an elephant stands in the middle of an open market stall of white china, plates and cups crash down, the seller tears her hair | Sich sehr ungeschickt und grob verhalten.
+g | Lügen haben kurze Beine | a liar with a very long body and tiny legs runs in vain from a woman who already holds him by the coat | Eine Lüge kommt schnell heraus.
+g | Eine Hand wäscht die andere | two merchants wash each other's hands in one basin and slip each other a small purse | Wer hilft, dem wird auch geholfen.
+g | Wer zuerst kommt, mahlt zuerst | a long queue of farmers with grain sacks waits at a hand mill, the first one grinds happily and the last one looks at the sky | Der Erste kommt auch als Erster dran.
+g | Der Apfel fällt nicht weit vom Stamm | an apple tree with a bearded man's face in its trunk, the apples in the grass below have the same nose and beard | Kinder ähneln ihren Eltern.
+g | In den sauren Apfel beißen | a man bites in a bright green apple with a horribly twisted face, others watch and suck in their cheeks | Etwas Unangenehmes tun, weil es sein muss.
+g | Auch ein blindes Huhn findet mal ein Korn | a hen with a cloth tied over its eyes proudly holds one golden grain in its beak, the other hens stare | Jeder hat irgendwann einmal Glück.
+g | Mit jemandem ein Hühnchen rupfen | two angry neighbours sit face to face on stools and pull feathers from the same chicken, feathers fly like snow | Mit jemandem einen Streit zu klären haben.
+g | Hahn im Korb sein | a proud rooster in a waistcoat sits in a big basket, admired by a ring of hens with bonnets | Der einzige Mann unter vielen Frauen sein.
+g | Wie Hund und Katze sein | a dog in a jacket and a cat in a dress shout at each other across a small breakfast table | Sich ständig streiten.
+g | Schwein haben | a lucky man hugs and kisses a pink pig with a clover leaf in its mouth while a flower pot falls just beside him | Großes Glück haben.
+g | Den inneren Schweinehund überwinden | a sweating man pins down in a wrestling match a lazy creature that is half pig and half dog | Sich trotz Faulheit zu etwas aufraffen.
+g | Ich glaub, mein Schwein pfeift | a pig on its hind legs whistles with two trotters in its mouth, its farmer drops his bucket in amazement | Das kann doch nicht wahr sein!
+g | Ein Wolf im Schafspelz | a wolf with a woolly sheepskin buttoned over its back stands among the sheep, its grey tail and teeth show | Ein böser Mensch, der sich harmlos gibt.
+g | Wenn man vom Teufel spricht, kommt er | gossiping women at a table freeze as a polite red devil with a hat in his hand steps up behind them | Der Genannte taucht plötzlich auf.
+g | Der Teufel steckt im Detail | a clockmaker looks through a big lens in an open clock, where a tiny red devil sits between the cogwheels | Kleinigkeiten machen die größten Schwierigkeiten.
+g | In der Not frisst der Teufel Fliegen | a thin hungry devil with a napkin round his neck sits at a table and eats a plate of flies with knife and fork | Wer nichts hat, nimmt auch Schlechtes.
+g | Eine Nadel im Heuhaufen suchen | a man with a lantern digs waist-deep in a huge torn haystack, hay flies in all directions and a cow helps him look | Etwas suchen, das kaum zu finden ist.
+g | Jemandem den Kopf waschen | an angry wife scrubs the soapy head of her grown husband in a bucket with a big brush | Jemanden kräftig ausschimpfen.
+g | Jemandem den Kopf verdrehen | a pretty girl in a dirndl walks by and a young man's head is turned right round to his back like a screw | Jemanden sehr verliebt machen.
+g | Jemandem auf der Nase herumtanzen | two tiny children in clogs dance on the enormously long nose of a helpless schoolmaster | Jemandes Gutmütigkeit frech ausnutzen.
+g | Jemanden an der Nase herumführen | a cheeky boy leads a well-dressed gentleman round the square by a ribbon tied to his nose | Jemanden täuschen und zum Narren halten.
+g | Sich an die eigene Nase fassen | a scolding man points at another person with one hand and holds his own giant red nose with the other | Erst die eigenen Fehler sehen.
+g | Haare auf den Zähnen haben | a fierce landlady opens her mouth wide and combs the long hair that grows on her teeth, men step back | Sich energisch und scharf wehren können.
+g | Auf großem Fuß leben | a rich dandy with two boat-sized shoes sits at a feast in the open while a servant polishes one toe with a broom | Sehr aufwendig und teuer leben.
+g | Mit dem falschen Fuß aufstehen | a furious man in a nightshirt climbs out of a bed, one of his feet is a big duck's foot and steps in the chamber pot | Schon am Morgen schlechte Laune haben.
+g | Zwei linke Hände haben | a clumsy man with two left hands holds a bent hammer beside a chair that has fallen to pieces | Bei Handarbeit sehr ungeschickt sein.
+g | Tomaten auf den Augen haben | a man with two big red tomatoes over his eyes walks straight past a waving giant pretzel cart | Etwas Offensichtliches nicht sehen.
+g | Jemandem reinen Wein einschenken | a serious innkeeper pours clear wine in a guest's glass, the guest looks in it and grows pale | Jemandem die volle Wahrheit sagen.
+g | Alte Liebe rostet nicht | two very old lovers kiss beside a rusty plough and hold a shining polished iron heart between them | Eine alte Zuneigung vergeht nie.
+g | Liebe geht durch den Magen | a woman feeds dumplings to a happy man, and a red heart glows through the front of his waistcoat over the belly | Mit gutem Essen gewinnt man Zuneigung.
+g | Was sich liebt, das neckt sich | a boy pulls a girl's plait and she tips a jug over his hat, both blush and small hearts float up | Verliebte ärgern sich gern ein wenig.
+g | Scherben bringen Glück | a bridal pair sweeps up a heap of broken plates, and four-leaf clovers sprout between the pieces | Zerbrochenes Geschirr gilt als gutes Zeichen.
+g | Ohne Fleiß kein Preis | a sweating man chops a mountain of wood and gets a laurel wreath, a lazy one in a hammock reaches out in vain | Nur wer sich anstrengt, hat Erfolg.
+g | Handwerk hat goldenen Boden | a joiner planes a board in an open workshop whose floor planks are of shining gold | Ein Handwerk sichert ein gutes Einkommen.
+g | Schuster, bleib bei deinem Leisten | a cobbler with a shoe on one hand tries to paint a grand portrait, an old man pulls him back to his bench by the apron | Tu nur das, was du kannst.
+g | Übung macht den Meister | a juggler keeps ten plates in the air beside an enormous heap of plates broken in earlier tries | Wer oft übt, wird immer besser.
+g | Was Hänschen nicht lernt, lernt Hans nimmermehr | a huge bearded man sits squeezed in a tiny school bench among children and counts on his fingers in despair | Was man jung versäumt, lernt man später kaum.
+g | Reden ist Silber, Schweigen ist Gold | a chatterer spits silver coins from his mouth, beside him a silent man with a finger on his lips sits on a heap of gold | Manchmal ist es besser, nichts zu sagen.
+g | Den Faden verlieren | a speaker on a barrel searches his pockets while a red thread runs from his mouth to a kitten far away with the ball | Beim Reden nicht mehr weiterwissen.
+g | Alles in Butter | a smiling family, their dog and their chairs sit up to the waist in one giant tub of yellow butter | Alles ist in bester Ordnung.
+g | Jemandem Honig um den Bart schmieren | a flatterer brushes golden honey on the long beard of a pleased mayor, bees circle round | Jemandem schmeicheln, um etwas zu bekommen.
+g | Wer im Glashaus sitzt, soll nicht mit Steinen werfen | a man inside a small glass greenhouse throws a stone outward, the panes round him crack and shatter | Wer selbst Fehler hat, soll andere nicht tadeln.
+g | Jedes Wort auf die Goldwaage legen | a pedant with tweezers catches little soap bubbles from a talking man's mouth and weighs them on fine golden scales | Alles Gesagte übertrieben genau nehmen.
+g | Da ist Hopfen und Malz verloren | a brewer weeps over an overturned vat, green hop cones and brown grain wash away in the gutter | Hier ist jede Mühe vergeblich.
+g | Das Fass zum Überlaufen bringen | a girl adds one single drop with a spoon to a full barrel and a great flood pours over the rim on everybody | Eine letzte Kleinigkeit macht es unerträglich.
+g | Mit Kanonen auf Spatzen schießen | three soldiers fire an enormous cannon at one small sparrow that sits calmly on a fence post | Mit übertriebenen Mitteln auf Kleines reagieren.
+g | Da liegt der Hase im Pfeffer | a live hare lies in a huge mound of black pepper and sneezes, a cook points at it | Genau dort liegt das Problem.
+g | Keine Rose ohne Dornen | a suitor picks a wonderful big red rose and jumps with pain, his coat sleeve hangs on huge thorns | Alles Schöne hat auch Nachteile.
+g | Mit ihm ist nicht gut Kirschen essen | a grim man with a bowl of cherries spits the stones at the faces of his table guests, who hide behind their hats | Mit diesem Menschen bekommt man leicht Streit.
+g | Wenn zwei sich streiten, freut sich der Dritte | two men pull each other's beards in the dust while a third one sneaks off with their roast goose | Vom Streit zweier hat ein anderer den Vorteil.
+g | Krokodilstränen vergießen | a crocodile in a black mourning veil weeps huge tears in a handkerchief, a duck's hat lies before it | Trauer nur vortäuschen.
+g | Einen Frosch im Hals haben | a singer holds his swollen throat and a green frog looks out of his open mouth, the choir stares | Heiser sein und kaum sprechen können.
+g | Jemandem einen Floh ins Ohr setzen | a sly old woman places a big flea with tongs in the ear of a listening farmer, who already dances about | Jemanden auf eine unsinnige Idee bringen.
+g | Hummeln im Hintern haben | a schoolboy hops from his stool because fat bumblebees fly in and out of the seat of his trousers | Nicht still sitzen können.
+g | Jemandem die Würmer aus der Nase ziehen | a constable patiently pulls a long worm out of the nose of a silent man on a chair | Jemanden mühsam zum Reden bringen.
+g | Unter dem Pantoffel stehen | a small husband stands bent under a slipper as big as a roof while his wife leans on top of it | Zu Hause nichts zu sagen haben.
+g | Den Gürtel enger schnallen | a thin family stands in a row and each one pulls a belt tight round a tiny waist, the table is bare | Sparen und sich einschränken müssen.
+g | Wie auf glühenden Kohlen sitzen | a nervous man with a pocket watch sits on a heap of red glowing coals and smoke rises from his trousers | Sehr ungeduldig warten.
+g | Öl ins Feuer gießen | two people quarrel across a bonfire and a third one smiles and pours a jug of oil on the high flames | Einen Streit noch schlimmer machen.
+g | Gebranntes Kind scheut das Feuer | a child with a bandaged thumb hides behind a chair from one tiny candle flame | Aus schlechter Erfahrung wird man vorsichtig.
+g | Für jemanden die Kastanien aus dem Feuer holen | a singed cat picks hot chestnuts out of a fire for a comfortable monkey with a napkin | Für andere etwas Gefährliches erledigen.
+g | Sein Licht unter den Scheffel stellen | a shy scholar covers a bright shining lamp with a wooden grain measure, rays escape from the cracks | Die eigenen Fähigkeiten bescheiden verbergen.
+g | Ein Brett vor dem Kopf haben | a puzzled man with a thick wooden plank tied over his forehead and eyes walks straight into a tree | Etwas Einfaches nicht begreifen.
+g | Den Löffel abgeben | an old man politely hands his wooden spoon to a skeleton in a black cloak who collects spoons in a basket | Sterben.
+g | Ihm ist das Herz in die Hose gerutscht | a frightened hunter faces a tiny mouse and a big red heart glows through the knee of his leather trousers | Er hat plötzlich große Angst bekommen.
+g | Zwischen zwei Stühlen sitzen | a man falls with his seat on the ground right between two empty chairs, both chairs tip away | Zu keiner der beiden Seiten gehören.
+g | Die Suppe auslöffeln, die man sich eingebrockt hat | a guilty man sits before a tub-sized bowl of grey soup with boots and bread lumps in it, his wife hands him a spoon | Die Folgen des eigenen Tuns selbst tragen.
+g | Alter schützt vor Torheit nicht | a white-bearded grandfather in a jester's cap rides a hobby horse in front of serious children | Auch alte Menschen machen Dummheiten.
+g | Man muss das Eisen schmieden, solange es heiß ist | a smith strikes a white-hot horseshoe with flying sparks, a late helper beside him bends over a cold bar in vain | Eine gute Gelegenheit sofort nutzen.
+g | Eulen nach Athen tragen | a sweating porter in a toga carries a back basket full of owls to a crowd that already has an owl on each shoulder | Etwas völlig Überflüssiges tun.
+g | Abwarten und Tee trinken | a man in a dressing gown sips tea calmly in an armchair while people run in panic round him with buckets | Ruhig bleiben und die Entwicklung abwarten.
+g | Das fünfte Rad am Wagen sein | a sad man is tied as a fifth wheel on the side of a coach with four wheels, two couples laugh inside | In einer Gruppe überflüssig sein.
+g | Den Ast absägen, auf dem man sitzt | a man sits at the end of a branch of the linden tree and saws it off between himself and the trunk | Sich selbst die Grundlage zerstören.
+g | Ins Fettnäpfchen treten | a polite gentleman bows to a noble lady and steps with one boot in a little pot of white lard that splashes on her dress | Aus Versehen etwas Peinliches sagen.
+g | Wasser predigen und Wein trinken | a stout mayor on a barrel praises a glass of water to the crowd while he sucks wine through a long straw behind his back | Von anderen fordern, was man selbst nicht tut.
+g | Den Kopf in den Sand stecken | a gentleman in a tailcoat kneels with his whole head buried in a sand heap while a bull runs toward him | Eine Gefahr nicht sehen wollen.
+g | Kleinvieh macht auch Mist | tiny chicks, rabbits and mice stand proudly in front of a dung heap as high as a man, a huge ox looks impressed | Auch viele kleine Beträge ergeben eine Menge.
+r | Vom Regen in die Traufe kommen | a man flees from the rain under the eaves of a timbered house and a gutter pours its whole stream on his head | Von einer schlechten Lage in eine schlechtere geraten.
+r | Die Spatzen pfeifen es von den Dächern | a long row of sparrows on the roof ridge whistle with puffed cheeks, below at the window a man puts a finger to his lips in vain | Das Geheimnis kennt längst jeder.
+r | Besser ein Spatz in der Hand als eine Taube auf dem Dach | a man on a ladder at the eaves holds a sparrow in his fist and looks up at a fat pigeon on the chimney | Lieber etwas Kleines sicher als Großes unsicher.
+r | Wenn die Katze aus dem Haus ist, tanzen die Mäuse auf dem Tisch | mice in little skirts dance on a table on the balcony to a mouse fiddler, a cat with a travel bag walks away below | Ohne Aufsicht macht jeder, was er will.
+r | Nicht alle Tassen im Schrank haben | a wild-haired man at an open window shows a cupboard with one cup, the other cups sit on his head and ears | Ein wenig verrückt sein.
+r | Einen Dachschaden haben | a man with a small tiled roof on his head, with a hole and loose tiles in it, leans out of a dormer and grins | Nicht ganz bei Verstand sein.
+r | Jemandem aufs Dach steigen | an angry neighbour with a rolling pin climbs over the roof tiles and scolds down the chimney at a man who peeps out of it | Jemanden deutlich zurechtweisen.
+r | Mit der Tür ins Haus fallen | a hasty visitor with flowers falls flat in the inn on top of the door he has knocked off its hinges | Ohne Einleitung gleich sein Anliegen vorbringen.
+r | Die Wände haben Ohren | large pink human ears grow out of the plaster between the timber beams, next to two whispering women | Vorsicht, jemand könnte heimlich mithören.
+r | Den Teufel an die Wand malen | a frightened man on a ladder paints a big red devil on a white house wall, and the painted devil winks at him | Ein Unglück ständig vorhersagen.
+r | Das Geld zum Fenster hinauswerfen | a laughing gentleman empties a chest of gold coins out of an upper window, people below catch them in hats | Sein Geld sinnlos ausgeben.
+r | Jemandem einen Korb geben | a proud girl at a window lowers a basket without a bottom on a suitor with a lute, he falls through it | Einen Verehrer oder ein Angebot ablehnen.
+r | Sich zu weit aus dem Fenster lehnen | a boastful speaker hangs with his whole body out of an attic window, his wife holds him by one boot | Zu gewagte Behauptungen aufstellen.
+w | Stille Wasser sind tief | a quiet shy man stands beside a smooth pool and drops a very long measuring rope in it, a big sea monster smiles deep below | Ruhige Menschen haben oft verborgene Seiten.
+w | Steter Tropfen höhlt den Stein | single drops fall from a wooden pipe on a boulder with a deep round hole, an old man with a long beard sits by and counts | Mit Ausdauer erreicht man sein Ziel.
+w | Jemandem das Wasser abgraben | a sly man with a spade digs a side ditch that leads the stream away from his neighbour's mill, whose wheel stands dry | Jemandem die Lebensgrundlage nehmen.
+w | Ins kalte Wasser springen | a man in a striped nightshirt jumps with a pinched nose from the jetty among floating blocks of ice | Etwas Neues ohne Vorbereitung wagen.
+w | Gegen den Strom schwimmen | one stubborn man in a hat swims up the river while a whole crowd of swimmers and fish comes toward him | Anders handeln als die Mehrheit.
+w | Im selben Boot sitzen | a baron, a beggar, a cook, a pig and a night watchman sit squeezed in one small leaking boat and bail water together | Gemeinsam in der gleichen schwierigen Lage sein.
+w | Der Fisch stinkt vom Kopf her | a giant fish with a mayor's hat on its green head lies on the bank, and people with clothespins on their noses point at the head | Die Schuld liegt meist bei der Führung.
+w | Im Trüben fischen | a crafty angler stirs up thick brown mud with a pole and pulls a purse from the dirty water with his net | Aus unklaren Verhältnissen einen Vorteil ziehen.
+w | Das Wasser steht ihm bis zum Hals | a worried merchant stands in the river with only his head and top hat above water and holds unpaid bills high | Er steckt in großen Schwierigkeiten, meist mit Geld.
+w | Einen dicken Fisch an der Angel haben | a thin angler leans back with all his strength, on his bent rod hangs an enormously fat fish in a gold chain | Ein sehr gutes Geschäft in Aussicht haben.
+w | Nah am Wasser gebaut haben | a weeping man sits at the window of a tiny house at the river's edge and his streams of tears flow in the river | Sehr leicht weinen.
+w | Der Klügere gibt nach | two goats meet head to head on a narrow plank over the stream, the one with glasses lies down and lets the other climb over | Der Vernünftige beendet den Streit.
+w | Die Kuh vom Eis holen | men on the bank pull with ropes at a frightened cow that slides with spread legs on a drifting ice floe | Ein schwieriges Problem glücklich lösen.
+f | Die Flinte ins Korn werfen | a tired hunter hurls his long gun in a high arc over a golden wheat field and walks away | Zu früh aufgeben.
+f | Den Wald vor lauter Bäumen nicht sehen | a man with a spyglass stands with his nose against a fir trunk at the forest edge and searches with a map | Vor vielen Einzelheiten das Ganze nicht erkennen.
+f | Wie man in den Wald hineinruft, so schallt es heraus | a man shouts at the dark firs with cupped hands and a giant mouth among the trees shouts back and blows off his hat | Man wird behandelt, wie man andere behandelt.
+f | Wo sich Fuchs und Hase gute Nacht sagen | a fox and a hare in nightshirts with candles shake paws at a lonely forest edge before two tiny beds | An einem sehr abgelegenen Ort.
+f | Auf dem Holzweg sein | a confident hiker marches along a road of logs that ends in the middle of nowhere at a wood pile | Sich gründlich irren.
+f | Viele Hunde sind des Hasen Tod | one hare with a white flag stands on a hillock, surrounded by a wide ring of a dozen hunting dogs | Gegen eine Übermacht hat der Einzelne keine Chance.
+f | Der Glaube versetzt Berge | a small calm old woman pushes a whole rocky hill across the field with one finger, a farmer drops his hoe | Wer fest überzeugt ist, schafft Unmögliches.
+f | Wie der Ochs vorm Berg stehen | an ox with a travelling hat stands with its nose against a steep hill and scratches its head with a hoof | Ratlos sein und nicht weiterwissen.
+f | Die Spreu vom Weizen trennen | a farmer tosses grain in the air from a flat basket, gold grains fall on a cloth and the chaff blows on a sneezing man | Das Gute vom Schlechten unterscheiden.
+f | Wer Wind sät, wird Sturm ernten | a sower throws small puffs of wind from his seed bag in the furrows, behind him tall whirlwinds grow and tear off his hat | Wer Böses tut, bekommt es schlimmer zurück.
+k | Es ist noch kein Meister vom Himmel gefallen | a craftsman in a master's robe with a compass and hammer drops out of the clouds, apprentices below hold out a blanket | Jeder muss sein Können erst lernen.
+k | Der Himmel hängt voller Geigen | dozens of violins hang on strings from the clouds, a couple in love floats between them | Überglücklich und verliebt sein.
+k | Aus allen Wolken fallen | a man with a shocked face tumbles down through three clouds one after the other, each with a hole in his shape | Völlig überrascht sein.
+k | Eine Schwalbe macht noch keinen Sommer | one lone swallow with a tiny sunshade flies alone through thick falling snowflakes from one dark cloud | Ein gutes Zeichen allein beweist noch nichts.
+k | Luftschlösser bauen | a dreamy mason on a cloud lays bricks on a shining castle with many towers that floats in the air | Unerreichbare Pläne und Träume haben.

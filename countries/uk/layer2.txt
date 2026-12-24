@@ -1,0 +1,13 @@
+@ r0 | 0.125 0.150 0.128 | 13 | roofs and upper walls
+Яка хата, такий тин, який батько, такий син | a crooked house leans to the left, its fence leans the same way, and a father and son with patched hats lean with them
+@ w1 | 0.885 0.300 0.119 | 15 | water and its banks
+Вивести на чисту воду | a woman pulls a muddy thief by the ear from a dark puddle into clear water, stolen spoons shine in his shirt
+Під лежачий камінь вода не тече | a lazy man sleeps on a big boulder in the stream, the water flows round it and the ground at the stone stays dry
+Хоч греблю гати | villagers build a dam across a stream out of thousands of pumpkins and cucumbers
+@ g2 | 0.350 0.410 0.127 | 22 | open ground between the scenes that are already there
+Як з цапа молока | a milkmaid sits with an empty pail beside a bearded billy goat that looks at her with great offence
+Як баран на нові ворота | a ram stands with bulging eyes and open mouth in front of a brand new carved wooden gate
+Пізнати пана по халявах | two villagers kneel and study the huge shiny boots of a lord with a magnifying glass, his hat hides his face
+Кидати камінці в чужий город | a sly woman tosses pebbles over a wattle fence, they bounce off the pumpkins and the hat of her neighbour
+Ні в тин ні в ворота | a rider on a cow is stuck halfway in a wattle fence right beside a wide open gate
+Два чоботи — пара | two identical grumpy men stand arm in arm, each has one leg in one of a pair of giant boots

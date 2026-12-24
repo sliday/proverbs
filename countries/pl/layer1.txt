@@ -1,0 +1,114 @@
+@ r0 | 0.130 0.450 0.225 | 32 | roofs and upper walls
+Wyrzucić drzwiami, wróci oknem | a man is pushed out of the inn's door while the same man climbs back in through the window next to it
+Gdy kota nie ma, myszy harcują | mice in Kraków costume dance and play a double bass on the roof while a cat leaves with a travel bag
+Kto sieje wiatr, ten zbiera burzę | an old man on a roof throws a puff of wind from a bag and a whirlwind lifts the shingles and his hat
+Lepszy wróbel w garści niż gołąb na dachu | a man on a ladder at the eaves holds a sparrow in his fist and looks at a fat pigeon on the roof ridge
+Ściany mają uszy | big human ears grow from the log wall next to two whispering women
+Nie od razu Kraków zbudowano | on a flat roof a patient mason lays the first brick of a tiny model of Kraków's church towers
+@ r1 | 0.705 0.470 0.225 | 33 | roofs and upper walls
+Wleźć na głowę | a small child stands on the head of a patient grandfather on the porch and pulls his ears
+Gdzie drwa rąbią, tam wióry lecą | a woodcutter chops logs beside the wall and flying chips stick in the hats and soup of the people round him
+Dać komuś kosza | a proud girl in the window drops an empty basket on the head of a suitor with flowers
+Pijany jak bela | two men carry a stiff drunken man, rolled like a bale of cloth, out of the inn
+Z deszczu pod rynnę | a man flees from the rain right under a broken gutter that pours all its water on his head
+@ w2 | 0.795 0.280 0.208 | 29 | water and its banks
+Tonący brzytwy się chwyta | a man up to his neck in the water grabs at an open razor that lies on a floating plank
+Cicha woda brzegi rwie | a quiet modest girl sits by a calm river while the bank behind her falls away with a surprised man
+Nie wchodzi się dwa razy do tej samej rzeki | a philosopher in a toga lifts one wet foot from the river and looks at it in doubt
+Ryba psuje się od głowy | a giant fish on the bank has a rotten green head with a crown, and people hold their noses
+Gdy się człowiek spieszy, to się diabeł cieszy | a running man falls from the footbridge with his baskets while a little devil on the rail claps
+Czuć się jak ryba w wodzie | a happy man in shirt and hat lies in the stream among fish and smokes a pipe
+@ w3 | 0.690 0.280 0.208 | 29 | water and its banks
+Na bezrybiu i rak ryba | a hungry angler puts one small crayfish with pride on a huge plate
+Dzieci i ryby głosu nie mają | a row of children and big fish sit side by side on a bench with cloths tied over their mouths, an old man raises a finger
+Woda na młyn | a sly man pours one more bucket on the mill wheel and rubs his hands
+Pływać jak siekiera | a man sinks straight down with an axe tied to his belt, only bubbles and his hat remain
+@ w4 | 0.815 0.130 0.189 | 26 | water and its banks
+Kto nie ryzykuje, ten nie pije szampana | a man walks on a thin rope over the river to a bottle and a glass on the far post
+Nabić kogoś w butelkę | a trickster pushes a small gentleman with a stick into a giant green glass bottle on the bank
+@ k5 | 0.000 0.010 0.225 | 18 | the sky
+Jedna jaskółka wiosny nie czyni | a single swallow flies over a shivering man in summer clothes on a patch of snow
+Bujać w obłokach | a dreamer lies in a cradle that swings from a white cloud
+Obiecywać złote góry | a trickster in the air on a cloud paints shining golden mountains above the real ones
+Spadł jak z nieba | a smiling man with a loaf of bread falls gently out of the sky into the arms of a family
+@ f6 | 0.000 0.210 0.195 | 28 | fields and hills in the distance
+Dać kurze grzędę, ona: wyżej siędę | a hen stands on top of a very tall ladder on a perch and still flaps higher, a farmer scratches his head
+Nie wszystko złoto, co się świeci | a peasant bites a shining yellow stone in the field, a heap of the same stones beside him
+Gdyby babcia miała wąsy, toby była dziadkiem | a grandmother with a huge grey moustache sits like a grandfather with a pipe
+W marcu jak w garncu | a man stirs a big pot from which snow, sun rays, rain and wind rise together
+Kwiecień plecień, bo przeplata trochę zimy, trochę lata | a girl braids a long plait, one strand of snow and one of flowers
+Hulaj dusza, piekła nie ma | a wild dancer in a white soul's shirt leaps over a fire while a devil hides behind a closed trapdoor
+@ f7 | 0.130 0.130 0.195 | 26 | fields and hills in the distance
+Wyjść jak Zabłocki na mydle | a sad nobleman pulls from the river an empty net crate that foams with dissolved soap
+Każdy kij ma dwa końce | a man hits with a long stick and its other end strikes his own head
+Co ma wisieć, nie utonie | a hat hangs on a tall pole over water, and a sad man with a rope looks up at it
+Szewc bez butów chodzi | a cobbler with a fine pair of boots in his hands stands barefoot in the mud
+@ g8 | 0.465 0.320 0.213 | 30 | open ground between the scenes that are already there
+Gdzie kucharek sześć, tam nie ma co jeść | six stout women cooks in headscarves quarrel round one empty overturned cauldron, a hungry man holds an empty bowl
+Nie chwal dnia przed zachodem słońca | a man dances and toasts with a mug while a thunder cloud drops hail just behind him
+Kto pod kim dołki kopie, ten sam w nie wpada | a man with a spade falls head first in the pit he has just dug, his intended victim walks by calmly
+Darowanemu koniowi w zęby się nie zagląda | a horse with a red ribbon, a man prises its mouth open and looks at the teeth, the giver is hurt
+Nie dziel skóry na niedźwiedziu | two hunters draw chalk lines on the back of a living brown bear that looks round at them
+Kto rano wstaje, temu Pan Bóg daje | an early riser in a nightshirt stretches as a shower of bread loaves and apples falls from a ray of light in his arms
+@ g9 | 0.425 0.520 0.239 | 32 | open ground between the scenes that are already there
+Baba z wozu, koniom lżej | an angry stout woman jumps from a wagon with her bundle, and the horses smile and prance
+Trafiła kosa na kamień | a mower's scythe strikes a big stone, sparks fly and the blade breaks
+Jak sobie pościelesz, tak się wyśpisz | a man lies in a bed of thorns and stones that he makes up himself in the open
+Co za dużo, to niezdrowo | a hugely swollen man lies on his back among empty dishes with one last dumpling at his lips
+Nosił wilk razy kilka, ponieśli i wilka | four sheep carry a wolf that is tied by its feet to a pole
+Dopóty dzban wodę nosi, dopóki mu się ucho nie urwie | a girl stares at the broken ear of a clay jug in her hand as the jug smashes and water splashes
+@ g10 | 0.000 0.720 0.264 | 35 | open ground between the scenes that are already there
+Mądry Polak po szkodzie | a nobleman in a red kontusz robe slaps his forehead beside his cart with a broken wheel in a ditch
+Gość w dom, Bóg w dom | a family bows with bread and salt to a dusty wanderer whose hat shines like a halo
+Bez pracy nie ma kołaczy | a sweating baker's wife kneads dough beside big round cakes, a lazy man holds out an empty plate
+Jak Kuba Bogu, tak Bóg Kubie | two peasants hit each other at the same moment with the same kind of sack
+Zamienił stryjek siekierkę na kijek | a proud old uncle walks off with a thin stick while a grinning man keeps his good axe
+Nie taki diabeł straszny, jak go malują | a painter paints a terrible monster on canvas while his model, a small shy devil, sits on a stool
+@ g11 | 0.240 0.730 0.266 | 35 | open ground between the scenes that are already there
+Gdzie diabeł nie może, tam babę pośle | a tired devil leans on a wall and points the way to an old woman with rolled sleeves
+Pasuje jak wół do karety | a big ox is harnessed to an elegant golden carriage with a puzzled coachman
+Pasuje jak kwiatek do kożucha | a bearded man in a heavy sheepskin coat has one enormous pink flower pinned on it
+Wyskoczył jak filip z konopi | a hare with wide eyes jumps out of a patch of tall hemp in front of startled people
+Raz kozie śmierć | a brave goat with a helmet on its head marches with closed eyes over a plank toward a wolf
+Przyszła koza do woza | a stubborn goat kneels before a wagon full of hay and begs its owner
+@ g12 | 0.555 0.730 0.266 | 35 | open ground between the scenes that are already there
+Kruk krukowi oka nie wykole | two black ravens in judge's collars shake wings and cover each other's eyes gently
+Jajko mądrzejsze od kury | an egg with little legs and glasses lectures a hen from a stump
+Gdyby kózka nie skakała, toby nóżki nie złamała | a goat with one leg in a big bandage leans on a crutch beside a fence
+Zapomniał wół, jak cielęciem był | an old ox with a cane scolds a playful calf
+Krowa, która dużo ryczy, mało mleka daje | a cow bellows with a wide open mouth, and a milkmaid shows one single drop in her pail
+Nie kupuj kota w worku | a buyer opens a sack at the market and an angry cat looks out
+@ g13 | 0.505 0.140 0.190 | 27 | open ground between the scenes that are already there
+Pierwsze koty za płoty | several cats fly in an arc over a wicker fence, a man wipes his hands with a smile
+Odwracać kota ogonem | a sly man turns a cat round by its tail so that its back faces a confused woman
+Biegać jak kot z pęcherzem | a cat with a blown-up bladder tied to its tail races in panic
+Ciągnie wilka do lasu | a wolf in a peasant's shirt on a chain leans with longing toward a birch wood
+Nie wywołuj wilka z lasu | a foolish boy blows a horn at the trees and a wolf's head looks out behind him
+O wilku mowa | gossips at a table point and shout as a wolf politely enters with a hat in its paw
+@ g14 | 0.745 0.680 0.259 | 34 | open ground between the scenes that are already there
+Patrzeć jak sroka w gnat | a magpie stares with one eye at a big bone on the ground
+Złapać dwie sroki za ogon | a man holds two magpies by their tails as they pull him in opposite directions
+Każda sroka swój ogon chwali | three magpies in a row show off their own long tails with a hand mirror
+Nie mój cyrk, nie moje małpy | a calm peasant walks past with his back turned while monkeys in little jackets wreck a small travelling circus tent
+@ g15 | 0.320 0.160 0.193 | 27 | open ground between the scenes that are already there
+Robić z igły widły | a smith proudly shows a tiny needle in one hand and a giant pitchfork in the other to a frightened crowd
+Szukać igły w stogu siana | a man is waist-deep in a scattered haystack with a candle
+Rzucać grochem o ścianę | an angry woman throws handfuls of dry peas at a log wall and they bounce back
+Lać wodę | a stout orator on a barrel speaks as he pours water from two jugs, listeners stand in the puddle
+Kłamstwo ma krótkie nogi | a liar with very short legs runs in vain from a pursuer who catches his collar
+Prawda w oczy kole | a woman holds up a mirror to a man who covers his eyes, sharp rays strike his face
+@ g16 | 0.000 0.370 0.220 | 30 | open ground between the scenes that are already there
+Mieć muchy w nosie | a sulky lady sits with crossed arms while three big flies walk out of her nose
+Bułka z masłem | a tiny child carries a huge buttered roll above its head with one finger
+Wpaść jak śliwka w kompot | a man with a round purple plum body falls in an enormous pot of compote
+Flaki z olejem | a dull speaker on a stool makes a whole bench of peasants fall asleep on each other over bowls of tripe
+@ g17 | 0.640 0.110 0.187 | 26 | open ground between the scenes that are already there
+Musztarda po obiedzie | a servant runs with a huge mustard pot to a table where the guests already sleep over empty plates
+Obiecanki cacanki, a głupiemu radość | a rich man shows an empty hand with a big gesture and a simple man dances with joy
+Bogatemu diabeł dzieci kołysze | a devil gently rocks a gilded cradle beside a sleeping rich man on a pile of money
+Biednemu zawsze wiatr w oczy | a ragged man leans in a strong wind that blows leaves in his face, beside him a rich man stands in calm air
+Syty głodnego nie rozumie | a fat man with a goose leg shrugs before a very thin man with an empty bowl
+@ g18 | 0.310 0.730 0.266 | 35 | open ground between the scenes that are already there
+Pańskie oko konia tuczy | a landowner with one enormous eye stares at a very fat shiny horse
+Wolnoć, Tomku, w swoim domku | a man rides a horse and fires a horn inside his own tiny open-fronted hut, plaster falls on the neighbour
+Wart Pac pałaca, a pałac Paca | a pompous nobleman hugs a small model palace, both equally crooked

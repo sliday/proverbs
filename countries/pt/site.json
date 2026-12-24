@@ -1,0 +1,26 @@
+{
+ "lang": "pt",
+ "name": "Portugal",
+ "order": 9,
+ "title": "Provérbios portugueses",
+ "lede": "{{count}} provérbios e expressões representados à letra numa só aldeia portuguesa.",
+ "desc": "Um enorme quadro de uma aldeia portuguesa onde as pessoas representam provérbios à letra. Amplie e descubra-os.",
+ "ui": {
+  "scene": "Cena {i} de {n}",
+  "prev": "Anterior",
+  "next": "Seguinte",
+  "share": "Copiar ligação",
+  "copied": "Ligação copiada",
+  "close": "Fechar",
+  "find": "Procurar um provérbio",
+  "hint": "gato, burro, peixe…",
+  "none": "Esse provérbio não existe nesta aldeia. Experimente uma palavra mais curta.",
+  "zin": "Ampliar",
+  "zout": "Reduzir",
+  "home": "Quadro completo",
+  "marks": "Mostrar ou ocultar marcas",
+  "full": "Ecrã inteiro",
+  "list": "Todos os provérbios",
+  "how": "Desloque ou belisque para ampliar. Prima uma marca para ler."
+ }
+}

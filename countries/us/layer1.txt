@@ -1,0 +1,171 @@
+@ r0 | 0.120 0.530 0.150 | 20 | roofs and upper walls
+Raising the roof | dancers and fiddlers under a shingle roof push it up into the air with their hands
+Waiting for the other shoe to drop | a man in bed at an open upper window stares up in fear, and a hand on the roof above him holds one shoe over the edge
+Asleep at the switch | a railroad man snores in a chair on a depot roof with his arm on a big iron track lever
+Like a cat on a hot tin roof | a cat hops on its toes over a steaming tin roof with four smoking paws
+Painting the town red | two laughing men with buckets and wide brushes paint a whole house front, its roof and a sleeping dog bright red
+Not in my backyard | an angry woman leans from a back window with a broom and drives off men who carry a big outhouse
+@ r1 | 0.780 0.640 0.150 | 26 | roofs and upper walls
+The lights are on, but nobody's home | a big smiling head-shaped house front glows with lamps in every window, and a visitor peers in at bare rooms
+Keeping up with the Joneses | two neighbors on two roofs each add an ever taller chimney and weathervane and glare at each other
+Don't let the screen door hit you on the way out | a porch door swings and smacks a sulking man on the backside, and he flies down the steps
+Hanging out your shingle | a proud young doctor on a ladder nails one huge wooden shingle over his front door
+Built like a brick outhouse | a muscular man flexes his arms beside a tiny, massively thick brick outhouse on a porch roof
+Swinging for the fences | a boy on a flat porch roof swings a baseball bat with all his might, and a ball smashes through a far picket fence
+@ r2 | 0.115 0.670 0.150 | 27 | roofs and upper walls
+Raining on someone's parade | a woman tips a watering can from a balcony on a brass band that marches below
+Passing the hat | men on a long porch hand a top hat along a row, and each drops a coin or a button in it
+Home is where you hang your hat | a drifter hangs his hat on a nail on a porch post and settles in a rocking chair with bliss
+Climbing the walls | a bored woman in a long dress crawls like a spider up the clapboard wall of her house
+Hold down the fort | a small boy lies flat with spread arms on top of a log fort so that the wind does not lift it
+@ w3 | 0.780 0.250 0.136 | 12 | water and its banks
+God willing and the creek don't rise | a family in a wagon prays with folded hands as a creek laps up to their chins
+Cry me a river | a sobbing man on the bank pours two streams of tears that feed a small river with a boat on it
+Big frog in a small pond | a huge bullfrog with a top hat and cigar fills a puddle of a pond, and tiny frogs bow
+If a frog had wings, he wouldn't bump his behind | a frog with paper wings tied on jumps off a log and rubs its sore bottom
+Finer than frog hair | a barber with a comb trims long silky hair on a proud frog that sits on a lily pad
+Having your ducks in a row | a strict woman on the bank with a ruler lines up swimming ducks in one perfect straight row
+@ w4 | 0.685 0.380 0.147 | 13 | water and its banks
+You never miss the water till the well runs dry | a thirsty family turns a bucket upside down over a dry well, and only a lizard falls out
+Fish and visitors stink in three days | a hostess holds her nose at a big fish and a smiling guest who sit side by side on a boat bench
+A fine kettle of fish | a cook on a flatboat lifts the lid of a huge kettle, and angry live fish glare out and spit water
+Full steam ahead | a paddle steamer captain points forward as his crew shovels wood, and the boat charges at a sandbar
+Letting off steam | a furious man on a steamboat deck blows white steam from both ears like the ship's whistle
+Going with the flow | a man in a bathtub drifts down the river with his feet up and reads a book
+@ w5 | 0.820 0.380 0.147 | 13 | water and its banks
+Come hell or high water | a mail carrier wades with a letter held up high through a flood, and small flames lick at his hat
+If you believe that, I've got a bridge to sell you | a swindler with a wide grin sells a small wooden bridge to a farmer, who already lifts one end to take it home
+We'll cross that bridge when we come to it | travelers sit on their trunks and argue over an unrolled plan, and a small bridge stands far behind them
+Gone fishing | a storekeeper sleeps in a rowboat under his hat with the rod between his toes, and a fish eats his lunch
+The one that got away | a fisherman spreads his arms absurdly wide before friends, and a small fish laughs behind him in the water
+@ k6 | 0.000 0.010 0.150 | 27 | the sky
+Shoot for the moon | a man in a cloud basket aims a bow with an arrow at a big pale moon
+Stealing someone's thunder | a small thief runs over the clouds with a sack full of lightning bolts, and a big cloud face weeps
+Lightning never strikes twice in the same place | a man with smoking hair on a cloud smiles calmly in a scorched ring, and a second bolt already comes down
+On cloud nine | a woman bounces with joy on the ninth and highest of nine small stacked clouds
+Walking on air | a dancing man in suspenders strolls through the open sky with his shoes in his hand
+Pie in the sky | a giant steaming pie with a golden crust floats among the clouds, and tiny people below hold up forks
+@ f7 | 0.000 0.160 0.130 | 13 | fields and hills in the distance
+Heading for the hills | a crowd of men in nightshirts runs up the distant slopes with pillows and clocks under their arms
+There's gold in them thar hills | an old bearded prospector with a mule dances before a far hill that glitters all over
+Go west, young man | an old man in a top hat points to the sunset, and a young man marches off with a bundle on a stick
+Getting out of Dodge | a man gallops off on a horse with his bathtub and bed tied behind, and a dust cloud covers the town gate
+Knee-high by the Fourth of July | a farmer kneels in a green field and measures young corn against his own knee, and he smiles
+Riding off into the sunset | a lone cowboy waves his hat and rides straight into a huge low orange sun
+@ f8 | 0.120 0.160 0.130 | 13 | fields and hills in the distance
+The wrong side of the tracks | a fine lady and a ragged man stare at each other over a railroad track, with lawns on her side and junk on his
+Off the beaten path | two travelers with a map stand lost in tall grass up to their necks as a crowd walks on a wide road nearby
+Couldn't hit the broad side of a barn | a man aims a rifle at a gigantic red barn a few steps off, and every hole is in the fence and the pumpkins
+Were you born in a barn? | a baby in a cradle lies in a wide open barn doorway, and a shivering cow points a hoof at the open door
+Blazing a trail | a pioneer strides through the brush with an axe, and his boots leave a line of small flames behind him
+Tall in the saddle | a cowboy with legs as long as stilts sits on a small horse, and his hat touches the branches
+@ f9 | 0.240 0.160 0.130 | 13 | fields and hills in the distance
+Beat the bushes | a line of people whacks shrubs with sticks and carpet beaters, and one lost hat flies out
+Living off the fat of the land | a round family sits in a meadow and cuts slices of ham and butter straight out of the soil
+As the crow flies | a man with a straight string walks right over a haystack, a cow and a shed behind a crow
+Betting the farm | a farmer pushes a tiny model of his whole farm across a card table on a hilltop
+@ g10 | 0.360 0.440 0.152 | 16 | open ground between the scenes that are already there
+All hat and no cattle | a proud man in an absurdly huge cowboy hat stands with thumbs in his belt inside a big fenced pen that holds no animal at all
+Passing the buck | six men in a ring each hurriedly shove one live buck deer with antlers on to the next man, and all look away
+You can't fight city hall | a small man in boxing gloves throws a punch at the columns of a little white town hall and hurts his hand
+The squeaky wheel gets the grease | a wagon with four wheels, one wheel has an open yelling mouth and a man pours grease from a can only on that one
+Close, but no cigar | at a fair booth a man's thrown ring lands just beside the peg, and the stallkeeper pulls a big cigar back out of his reach
+Knee-high to a grasshopper | a tiny boy stands beside a giant green grasshopper and reaches only up to its knee
+@ g11 | 0.500 0.440 0.152 | 16 | open ground between the scenes that are already there
+It ain't over till the fat lady sings | a stout opera lady in a horned helmet stands on a crate with her mouth still shut, and an audience on benches leans forward and waits
+Don't take any wooden nickels | a sly peddler offers a handful of big wooden coins with visible wood grain, and a farm wife bites one and frowns
+If it looks like a duck, swims like a duck and quacks like a duck, it's a duck | three bearded professors with magnifying glasses solemnly study one plain white duck in a washtub
+That dog won't hunt | a hunter points at a rabbit, but his fat hound lies on its back asleep on a cushion
+Not my first rodeo | a very old calm cowboy sips coffee while he sits on a wildly bucking bronco
+Get back on the horse that bucked you | a dusty cowboy with a bandaged head climbs again on a grinning horse, and a man-shaped dent shows in the dirt
+@ g12 | 0.385 0.580 0.164 | 21 | open ground between the scenes that are already there
+Lock, stock and barrel | a couple walks off carrying the whole of a small house on poles, with a padlock, a cow and a barrel on top
+Don't squat with your spurs on | a cowboy leaps up from a squat and holds his backside, with big star spurs on his boot heels
+Never kick a cow chip on a hot day | a man in clean white trousers kicks a round cow pat under a blazing sun, and it splatters over his boots
+Eating crow | a shamefaced man at a small table with a napkin round his neck lifts a fork over a whole black crow on his plate
+Talking turkey | two farmers in hats sit nose to nose with a big turkey at a barrel table, and all three talk at once with raised fingers
+Cold turkey | a shivering turkey with a scarf and icicles on its beak sits on a block of ice
+@ g13 | 0.375 0.740 0.178 | 27 | open ground between the scenes that are already there
+Madder than a wet hen | a soaked hen in a washtub shakes her wings in rage and chases a man with a bucket
+Running around like a chicken with its head cut off | a frantic man with a chicken costume of feathers runs in circles with his collar pulled right up over his head
+High on the hog | a fat man in a silk vest dines from a small table strapped on the back of an enormous hog
+Root, hog, or die | a hog digs with its snout for turnips next to an idle hog that lies thin as a plank
+Selling snake oil | a slick peddler in a top hat on a painted wagon step holds up a bottle with a live snake coiled in it, and a crowd reaches out coins
+Bringing a knife to a gunfight | a man holds up a tiny butter knife and gulps, opposite a frowning man who rolls out a big cannon
+@ g14 | 0.650 0.810 0.184 | 29 | open ground between the scenes that are already there
+Circling the wagons | covered wagons stand in a tight ring around one frightened family that peeks out at a small skunk
+Hitch your wagon to a star | a farmer ties a rope from his buckboard wagon to a large glowing star that hovers low, and the wagon lifts off
+Good fences make good neighbors | two smiling farmers shake hands over a fine tall fence that runs exactly between their two gardens
+Straddling the fence | a man sits with one leg on each side of a high split-rail fence while two groups pull his feet
+Mending fences | two shy old men with black eyes nail the broken rails of one fence back together from both sides
+A tough row to hoe | a sweating farmer with a hoe faces a garden row made of boulders, stumps and cactus
+@ g15 | 0.205 0.810 0.184 | 29 | open ground between the scenes that are already there
+Slower than molasses in January | a man in winter furs tips a jug, and a thick brown strand of syrup hangs stiff above his pancakes as snow lies round him only
+Easy as pie | a small girl balances five pies on her arms and head and yawns
+As American as apple pie | a proud grandmother in a blue and red dress holds up a giant steaming apple pie, and a bald eagle leans in to sniff it
+That's the way the cookie crumbles | a boy stares at a cookie as big as a cartwheel as it breaks to crumbs in his arms
+One smart cookie | a big round cookie with little legs and spectacles writes sums on a school slate, and a teacher claps
+Bring home the bacon | a proud man strides to his wife with a giant slab of bacon on his shoulder, and dogs follow
+@ g16 | 0.000 0.810 0.184 | 29 | open ground between the scenes that are already there
+Big cheese | an enormous wheel of cheese in a top hat rides in a carriage, and men take off their hats to it
+Spill the beans | a woman trips and a huge sack of beans pours out over the ground in front of gossiping neighbors
+Full of beans | a boy with a belly as round as a barrel leaps high in the air as beans fly from his pockets
+Not worth a hill of beans | a banker with a pair of scales shrugs at a farmer who proudly presents a little heap of beans
+If you can't stand the heat, get out of the kitchen | a cook jumps out of a kitchen window with a smoking hat, and a stout woman stirs calmly by a red-hot stove
+There's no such thing as a free lunch | a man grabs a huge sandwich from a table, and a hidden rope from the sandwich ties his ankle to an anvil
+@ g17 | 0.535 0.580 0.164 | 21 | open ground between the scenes that are already there
+Whole kit and caboodle | a bent man carries on his back one gigantic bundle with pots, chairs, a clock, a goat and a bathtub
+The buck stops here | a running buck deer halts with sliding hooves before a stern man at a desk who holds up his palm
+Speak softly and carry a big stick | a small gentle man whispers with a finger at his lips and carries on his shoulder a club as large as a tree trunk
+Go fly a kite | an annoyed woman presses a kite in the arms of a talkative man and points far away
+Stirring up a hornets' nest | a man pokes a big gray paper nest with a stick, and an angry cloud of hornets chases his friends
+Mind your own beeswax | a woman with an armful of yellow wax blocks pushes away the long nose of a peeping neighbor
+@ g18 | 0.480 0.810 0.184 | 29 | open ground between the scenes that are already there
+The bee's knees | a ring of admirers bows to a giant bee that shows off its knees in polished knee buckles
+Snug as a bug in a rug | a big happy beetle with a nightcap lies rolled tight in a braided rug with only its face out
+Loaded for bear | a small hunter walks bent under six guns, a cannon and a net, and a bear peeps from behind a tree
+Grinning like a possum eating a sweet potato | a possum sits on a stump with a baked sweet potato in its paws and the widest smile
+Playing possum | a man and a possum lie side by side on their backs with tongues out, each with one eye open at a puzzled bear
+Skunk at a garden party | a skunk with a bow tie walks up to a white tea table, and ladies with parasols flee and pinch their noses
+@ g19 | 0.470 0.290 0.140 | 12 | open ground between the scenes that are already there
+In hog heaven | a blissful hog with small wings and a halo lounges in a mud bath and eats corn on the cob
+Horse of a different color | a bright purple horse stands in a row of brown horses, and a farmer lifts his hat to scratch his head
+Straight from the horse's mouth | a man holds an ear trumpet right against the lips of a talking horse and takes notes
+Betting on the wrong horse | men with banknotes cheer a horse that sits down on the track and eats a daisy as three others race off
+Shooting the bull | two old men in chairs aim a big wooden box camera on a tripod at a bull that poses with a flower
+Till the cows come home | a couple waltzes with drooping eyes by a lantern, and a line of cows with bells walks in through the gate
+@ g20 | 0.825 0.730 0.177 | 26 | open ground between the scenes that are already there
+All sizzle and no steak | a cook proudly shows a hissing, steaming iron pan with nothing in it to a man with knife and fork
+Fish or cut bait | a stern old fisherman points at a rod and at a bucket with a knife, and a lazy young man sits between them
+Three strikes and you're out | a boy in an old-time striped baseball cap swings at the third ball and misses, and an umpire jerks his thumb away
+Stepping up to the plate | a determined woman with a baseball bat steps on a giant china dinner plate that lies on the grass
+Out of left field | a baseball player gapes as a flying cow lands on him from the left side of the field
+Touch all the bases | a runner hugs each of three stuffed white bags on a grass diamond, one after the other
+@ g21 | 0.000 0.470 0.155 | 17 | open ground between the scenes that are already there
+Throwing a curveball | a pitcher throws a ball that leaves a looping pretzel-shaped trail round a dizzy batter
+Ace up your sleeve | a card player on a barrel stool smirks, and a long chain of aces slips out of his cuff behind his back
+Poker face | five men play cards at a barrel, and one has a face as stiff as a carved wooden plank with a woodpecker on it
+When the chips are down | a man in shirtsleeves sweats over a table as all his round gambling chips lie scattered on the ground
+An ace in the hole | a man lifts a big playing card with one spade out of a deep hole in the ground, and winks
+Putting your money where your mouth is | a boaster stuffs a thick roll of banknotes between his own teeth as the crowd nods
+@ g22 | 0.650 0.660 0.171 | 24 | open ground between the scenes that are already there
+A day late and a dollar short | a panting man with one shoe holds out coins at a closed store shutter with a cobweb, and the storekeeper shakes his head
+Another day, another dollar | a tired workman drops one coin in a jar in a long row of jars that hold one coin each
+Feeling like a million bucks | a beaming man in rags struts with chest out, and a vast herd of buck deer marches behind him
+Bet your bottom dollar | a gambler digs head down in a deep barrel and pulls out the last coin from the bottom
+You bet your boots | a barefoot cowboy pushes his fine tall boots to the middle of a card table
+Shaking in his boots | a trembling man whose tall boots rattle up to his chest faces a tiny barking puppy
+@ g23 | 0.000 0.650 0.170 | 24 | open ground between the scenes that are already there
+Knock your socks off | a fiddler plays so hard that the striped socks of the listeners fly off their feet
+Keep your shirt on | an angry man tears at his shirt buttons, and his wife sews the shirt shut on him
+Hold on to your hat | a couple in a speeding buggy clutch their hats with both hands as other hats fly past
+Losing your marbles | an old man on his knees chases glass marbles that roll out of his own ear
+It's a dog-eat-dog world | dogs in business vests sit in a circle at a table, and each one nibbles the tail of the next dog
+Sick as a dog | a hound lies in bed with an ice bag on its head and a thermometer, and a doctor holds its paw
+@ g24 | 0.260 0.470 0.155 | 17 | open ground between the scenes that are already there
+If you lie down with dogs, you get up with fleas | a man wakes among sleeping hounds and scratches himself madly as fleas hop over his nightshirt
+It's not the size of the dog in the fight, it's the size of the fight in the dog | a tiny terrier makes an enormous mastiff back away behind its owner
+You can't unscramble eggs | a woman with tweezers and a broken shell tries to put a yellow scrambled heap back together
+Egg on your face | a solemn politician on a stump speaks with a fried egg stuck on his nose
+Bite the bullet | a man in a dentist's chair on the grass clenches a big brass bullet between his teeth
+Jumping the gun | a runner leaps over a long rifle on the ground, and the other runners still kneel at the line

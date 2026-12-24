@@ -1,0 +1,147 @@
+# kind | proverb | visual | meaning
+g | Más vale pájaro en mano que ciento volando | a man clutches one small bird in his fist while a huge flock flies away over the head of his envious neighbour | Mejor lo poco seguro que lo mucho dudoso.
+g | A caballo regalado no le mires el diente | a man prises open the mouth of a horse with a big ribbon round its neck and inspects its teeth, the giver looks hurt | Los regalos no se critican.
+g | En boca cerrada no entran moscas | a chatterbox with a wide open mouth swallows a stream of flies beside a calm man with tightly shut lips | Callar evita muchos problemas.
+g | Perro ladrador, poco mordedor | a tiny dog barks furiously at a man and shows a mouth without a single tooth | Quien mucho amenaza, poco hace.
+g | Cría cuervos y te sacarán los ojos | a man spoon-feeds a nest of big black ravens that tug at his spectacles with their beaks | Los ingratos dañan a quien los ayudó.
+g | Dame pan y dime tonto | a smiling man hugs a pile of loaves while two others point at him and put a dunce's cap on his head | Importa el beneficio, no lo que digan.
+g | Al pan, pan, y al vino, vino | a stern man points with one hand at a big loaf and with the other at a wineskin before a confused crowd | Hay que hablar claro.
+g | Contigo, pan y cebolla | two lovers sit cheek to cheek at a bare table and share one onion and one crust of bread | El amor basta aunque falte dinero.
+g | Las penas con pan son menos | a weeping man in black cheers up as he bites into an enormous loaf, tears still on his cheeks | Los disgustos se llevan mejor sin necesidades.
+g | A falta de pan, buenas son tortas | a family with an empty bread basket happily eats a tall pile of flat cakes | Si falta lo mejor, vale otra cosa.
+g | Dios da pan a quien no tiene dientes | an old man with a toothless grin sits helpless before a mountain of crusty loaves from a ray of light | La suerte llega a quien no puede aprovecharla.
+g | Pan para hoy y hambre para mañana | a man stuffs himself with a loaf at one end of a table while the same man sits thin and sad at the empty other end | Solución inmediata que no dura.
+g | Quien parte y reparte se lleva la mejor parte | a man with a knife hands out thin slices of cheese and keeps the giant rest of the wheel under his arm | El que distribuye suele favorecerse.
+g | Que no te la den con queso | a sly wine seller holds a big smelly cheese under the nose of a buyer who tastes sour wine from a cup | No te dejes engañar.
+g | A buen hambre no hay pan duro | a starving man bites with joy into a loaf as hard as a rock, a chisel and hammer lie beside it | Con necesidad, todo parece bueno.
+g | Estar más bueno que el pan | a baker's boy with a golden loaf for a hat walks by while three women sniff the air and sigh | Ser una persona muy atractiva.
+g | Dar gato por liebre | an innkeeper serves a plate with a live cat that wears false hare's ears to a suspicious guest | Engañar dando algo de menor calidad.
+g | Buscarle tres pies al gato | a man on his knees counts the paws of an annoyed cat with a magnifying glass | Buscar complicaciones donde no las hay.
+g | Llevarse el gato al agua | a proud man drags a stubborn cat on a rope into a wash tub while his rivals watch beaten | Salir ganador en una disputa.
+g | Haber gato encerrado | a man bends with one ear to a locked chest from which a cat's tail sticks out | Hay algo oculto y sospechoso.
+g | De noche todos los gatos son pardos | a man with a lantern under a dark awning stares at a row of cats that are all the same grey | En la oscuridad no se notan los defectos.
+g | Ponerle el cascabel al gato | trembling mice push one small mouse forward with a big bell toward a huge sleeping cat | Atreverse a hacer lo más difícil.
+g | Gato escaldado, del agua fría huye | a wet cat with a bandaged tail leaps away in terror from a small bowl of water | Una mala experiencia vuelve desconfiado.
+g | A otro perro con ese hueso | a dog turns its nose up and pushes away with its paw a bone that a trickster offers | No intentes engañarme con eso.
+g | Muerto el perro, se acabó la rabia | a peaceful dog lies on its back with a flower on its chest while neighbours put away their sticks and shake hands | Sin la causa, desaparece el problema.
+g | Atar los perros con longaniza | two dogs are tied to a post with long strings of sausages and lick their lips | Presumir de vivir en la abundancia.
+g | El perro del hortelano, que ni come ni deja comer | a dog lies on a heap of cabbages in a garden and growls at a hungry cow | No aprovecha algo ni permite que otros lo aprovechen.
+g | Quien con niños se acuesta, mojado se levanta | a man in a nightshirt sits up in a dripping wet bed among sleeping babies | Confiar en inexpertos trae malos resultados.
+g | Aunque la mona se vista de seda, mona se queda | a monkey in a silk gown, lace mantilla and fan admires itself in a mirror | La ropa no cambia lo que uno es.
+g | Dormir la mona | a man snores on the ground beside an empty wineskin with a small snoring monkey in his arms | Dormir después de beber demasiado.
+g | Cuando el diablo no tiene qué hacer, con el rabo mata moscas | a bored red devil sits on a stool and swats flies with his own tail | El ocioso se dedica a tonterías.
+g | Más sabe el diablo por viejo que por diablo | a very old devil with a long white beard and a cane teaches a group of young devils | La experiencia enseña más que el talento.
+g | Tener el diablo en el cuerpo | a wild boy somersaults over jars while a little devil's horns and tail poke out of his shirt | Ser muy travieso o inquieto.
+g | A Dios rogando y con el mazo dando | a carpenter prays on his knees with one hand raised and swings a big wooden mallet at a peg with the other | Pide ayuda, pero trabaja también.
+g | A quien madruga, Dios le ayuda | a man in a nightcap stretches beside a crowing rooster while a hand from a small cloud passes him a full basket | Quien empieza pronto consigue más.
+g | No por mucho madrugar amanece más temprano | a man with a lantern shakes a sleeping rooster and points impatiently at the dark side of the sky | Adelantarse no acelera las cosas.
+g | Dios los cría y ellos se juntan | two men with the same enormous nose, the same hat and the same squint embrace each other with joy | Las personas parecidas acaban juntas.
+g | Dios aprieta, pero no ahoga | a giant hand from a little cloud gently squeezes a man round the waist as he still breathes and smiles weakly | Las dificultades siempre dejan una salida.
+g | El hombre propone y Dios dispone | a man draws a straight path in the dust with a stick while a big hand from a cloud bends it sideways | Los planes no siempre se cumplen.
+g | Desnudar a un santo para vestir a otro | a sacristan pulls the cloak off one wooden saint statue in a long shirt and drapes it over a second statue | Quitar a uno para dar a otro.
+g | Quedarse para vestir santos | an unmarried lady with pins in her mouth sews robes on a long row of small wooden saint statues | Quedarse soltera.
+g | Llegar y besar el santo | a traveller who still holds his bag kisses the foot of a wooden saint statue ahead of a long tired queue | Conseguir algo enseguida, al primer intento.
+g | El hábito no hace al monje | a fox in a brown hooded robe folds its paws piously while its bushy tail sticks out behind | Las apariencias engañan.
+g | No se puede estar en misa y repicando | a man stretches himself in two directions, kneeling on a prayer bench and pulling a bell rope far away | No se puede estar en dos sitios.
+g | De tal palo, tal astilla | a big wooden log with a man's moustached face stands beside a small wood chip with the same face | Los hijos se parecen a sus padres.
+g | Del árbol caído todos hacen leña | a crowd with axes and baskets rushes to chop pieces off one fallen olive tree | Muchos se aprovechan de quien fracasa.
+g | Quien a buen árbol se arrima, buena sombra le cobija | a man leans on a giant oak in a cool shadow while others sweat in the sun beside a dry twig | Un protector poderoso da ventajas.
+g | Pedir peras al olmo | a man with an empty basket kneels before an elm tree without fruit and begs it with folded hands | Pedir algo imposible.
+g | Estar en el ajo | a man sits comfortably inside a giant bulb of garlic with other plotters who whisper together | Participar en un asunto secreto.
+g | Quien se pica, ajos come | a red-faced angry man stamps his foot with a necklace of garlic and a garlic clove between his teeth | Quien se ofende se siente aludido.
+g | Importar un pimiento | a man shrugs with a yawn and holds up one small red pepper while his neighbour shouts at him | No importar nada.
+g | Tener mala uva | a man with a sour face squeezes a bunch of grapes that have tiny scowling faces | Tener mal carácter.
+g | Ser del año de la pera | an ancient man with cobwebs on his hat leans on a pear as big as himself | Ser muy antiguo.
+g | Dar la vuelta a la tortilla | a woman flips a huge round potato omelette in the air with a pan as two men change places under it | Cambiar por completo una situación.
+g | Blanco y en botella, leche | a wise judge points at a glass bottle full of white milk beside a cow while two men scratch their heads | Es evidente.
+g | Estar de mala leche | a furious milkmaid kicks her bucket while the cow and the milk jug also scowl | Estar de mal humor.
+g | Descubrir el pastel | a boy lifts a cloth off a huge cake on a table and two guilty men freeze with cream on their moustaches | Sacar a la luz un secreto.
+g | Tener la sartén por el mango | a stout woman grips the handle of an enormous frying pan while tiny men in it look at her in fear | Tener el control de la situación.
+g | Dijo la sartén al cazo: quítate, que me tiznas | a sooty black frying pan with a face and legs scolds an equally sooty pot | Criticar en otro el defecto propio.
+g | Ser la gota que colma el vaso | one large drop falls into a brim-full giant glass and floods the feet of a shouting man | Ser lo que agota la paciencia.
+g | El que se fue a Sevilla perdió su silla | a man with a travel bag comes back to find a smug neighbour sitting on his chair | Quien deja su sitio puede perderlo.
+g | Hablar por los codos | a gossip has a talking mouth on each elbow while her listener covers both ears | Hablar demasiado.
+g | Tomar el pelo | a joker pulls and winds round his fingers the long hair of a trusting man on a stool | Burlarse de alguien.
+g | No tener pelos en la lengua | a bold woman sticks out a long smooth tongue, a barber checks it with an idle razor and finds nothing to shave | Decir sin reparo lo que se piensa.
+g | Salvarse por los pelos | a man hangs over a deep hole by his long hair, which a friend holds at the edge | Librarse por muy poco.
+g | Costar un ojo de la cara | a buyer hands a glass eye to a seller for a fancy vase and wears a patch | Ser muy caro.
+g | Ojos que no ven, corazón que no siente | a blindfolded man with a calm red heart on his chest smiles while a thief behind him carries off his ham | Lo que se ignora no duele.
+g | El ojo del amo engorda al caballo | a landowner with one enormous eye stares closely at a very fat glossy horse | Las cosas prosperan si su dueño las vigila.
+g | En tierra de ciegos, el tuerto es rey | a man with an eye patch and a crown sits on a throne while blindfolded courtiers bow in the wrong directions | Entre ignorantes destaca quien sabe un poco.
+g | No hay peor sordo que el que no quiere oír | a man plugs his ears with big corks while a woman shouts at him through a horn | No sirve hablar a quien no escucha.
+g | A palabras necias, oídos sordos | a calm man has a small closed shutter on each ear while a fool blows bubbles from his mouth at him | No hagas caso de las tonterías.
+g | Meter la pata | a man has one leg stuck up to the knee in a bowl of soup on a set table, the guests stare | Cometer un error o una indiscreción.
+g | Estirar la pata | an old donkey lies on its back with one leg stretched stiffly to the sky and mourners lift their hats | Morirse.
+g | Buscar la aguja en el pajar | a man waist-deep in scattered straw searches with a lantern and throws straw over his shoulder | Buscar algo casi imposible de encontrar.
+g | Matar dos pájaros de un tiro | a boy with a sling stares in surprise as one pebble knocks the hats off two big birds at once | Lograr dos cosas con una acción.
+g | Matar moscas a cañonazos | soldiers aim a giant smoking cannon at one tiny fly on a table | Usar medios excesivos para algo pequeño.
+g | Por si las moscas | a nervous man sits under a net with two fly swatters, an umbrella and a helmet while one fly passes far off | Por precaución.
+g | Tener la mosca detrás de la oreja | a suspicious man looks sideways as a fat fly sits just behind his large ear | Sospechar algo.
+g | Pagar el pato | an innocent boy empties his purse to a cook for a roast duck while three men with greasy chins sneak away | Sufrir un castigo por culpa ajena.
+g | Cada oveja con su pareja | sheep walk arm in arm two by two in wedding hats and veils | Cada uno va con su semejante.
+g | Encomendar las ovejas al lobo | a shepherd leaves with a bundle and hands his crook to a wolf that ties a napkin round its neck beside the sheep | Confiar algo a quien lo destruirá.
+g | El lobo con piel de cordero | a wolf creeps among lambs under a woolly fleece tied with string while its grey tail hangs out | Persona mala que parece inocente.
+g | Verle las orejas al lobo | a frightened man points at two pointed grey ears that rise just behind a haystack | Darse cuenta de un peligro cercano.
+g | Hablando del rey de Roma, por la puerta asoma | gossips at a table freeze as a crowned man looks round the open door beside them | Aparece la persona de quien se hablaba.
+g | A cada cerdo le llega su San Martín | a fat pig in a fine hat sees a cook with an apron and an autumn leaf and drops its cards | A todos les llega la hora de pagar.
+g | Echar margaritas a los cerdos | a lady throws bouquets of daisies to a row of pigs that yawn at them | Dar algo valioso a quien no lo aprecia.
+g | Coger el toro por los cuernos | a small brave woman grips a giant black bull by both horns, face to face | Enfrentarse a un problema con decisión.
+g | Ver los toros desde la barrera | a man leans at ease on a wooden fence and eats nuts while another man runs from a bull behind it | Opinar sin correr ningún riesgo.
+g | Pillar el toro | a man still scribbles on a scroll at a desk as a bull's horns lift his chair from behind | Quedarse sin tiempo para algo.
+g | Tropezar dos veces con la misma piedra | a man with one bandaged toe trips again over the same big round stone | Repetir el mismo error.
+g | Tirar la piedra y esconder la mano | a boy hides one hand behind his back and whistles while a man rubs his bumped hat beside a rolling stone | Hacer daño y disimular la culpa.
+g | Cree el ladrón que todos son de su condición | a thief with a sack chains up his own purse and glares at a row of innocent children | Cada uno juzga a otros por sí mismo.
+g | La ocasión hace al ladrón | a respectable man looks round as his hand creeps toward a ham that hangs alone on an unguarded stall | La oportunidad tienta a cualquiera.
+g | Quien roba a un ladrón tiene cien años de perdón | a thief sneaks off with a sack while another thief cuts it open from behind and fills his own hat | Robar a un ladrón parece disculpable.
+g | Se pilla antes a un mentiroso que a un cojo | a man on a crutch overtakes a liar with a very long nose and grabs him by the collar | Las mentiras se descubren pronto.
+g | La avaricia rompe el saco | a greedy man pushes one more coin in a huge sack that bursts and spills gold everywhere | Por querer demasiado se pierde todo.
+g | Vísteme despacio, que tengo prisa | a hurried gentleman with one arm in a trouser leg begs a servant who buttons his coat very slowly | Las prisas estropean las cosas.
+g | Zapatero, a tus zapatos | a cobbler with a boot in one hand tries to paint a portrait as the painter points him back to his bench | Ocúpate solo de lo que sabes.
+g | En casa del herrero, cuchillo de palo | a blacksmith beside a glowing anvil saws at his meat with a wooden knife | Falta algo donde menos debería faltar.
+g | Quien tiene boca se equivoca | a man claps both hands over his mouth as a live toad jumps out of it before shocked listeners | Cualquiera puede cometer errores al hablar.
+g | Tanto va el cántaro a la fuente que al final se rompe | a girl beside a stone fountain holds only the handle as her clay pitcher shatters and water splashes | Arriesgarse muchas veces acaba mal.
+g | Reunión de pastores, oveja muerta | shepherds round a fire whisper with their heads together while a worried sheep covers its eyes | Si los poderosos se reúnen, alguien sufrirá.
+g | Sacar las castañas del fuego | a man with burnt fingers picks hot chestnuts from a fire while a lazy friend waits with an open mouth | Resolver los problemas de otro.
+g | Consejos vendo que para mí no tengo | a ragged man at a stall points customers down the right path while his own trousers burn unnoticed | No seguir los consejos que uno da.
+g | Dos no riñen si uno no quiere | a red-faced man with raised fists shouts at a man who sits and calmly peels an orange | Para pelear hacen falta dos.
+g | Mucho ruido y pocas nueces | a man shakes a huge sack with a mighty clatter, drums and trumpets round him, and only one walnut falls out | Mucha apariencia y poco resultado.
+g | Ir por lana y volver trasquilado | a man with big shears comes home shaved bald beside a smug woolly sheep | Salir perdiendo cuando se esperaba ganar.
+r | Tirar la casa por la ventana | a merry family throws chairs, a bed, pots and a table out of an upper window | Gastar sin límite en una celebración.
+r | Las paredes oyen | big human ears grow out of a whitewashed wall next to two whispering women | Ten cuidado, alguien puede escucharte.
+r | Empezar la casa por el tejado | proud masons lay clay tiles on a roof that rests on thin poles with no walls under it | Hacer las cosas en orden equivocado.
+r | Quien tiene tejado de vidrio no tire piedras al de su vecino | a man on a cracked glass roof throws stones at the tiled roof next door | No critiques si tienes defectos.
+r | Donde una puerta se cierra, otra se abre | a door slams on a man's nose while a smiling woman opens the next door for him | Tras un fracaso llega otra oportunidad.
+r | Cuando el gato no está, los ratones bailan | mice with castanets and a guitar dance on a tiled roof while a cat leaves with a bundle on a stick | Sin vigilancia, todos hacen lo que quieren.
+r | No se ganó Zamora en una hora | a tired knight sits on a roof with a long beard and a snail beside a small castle that he still besieges | Las cosas importantes requieren tiempo.
+r | Por el humo se sabe dónde está el fuego | villagers on a roof point at thick smoke from a chimney and one looks down it at the glow | Los indicios revelan lo que pasa.
+r | Estar entre la espada y la pared | a man stands flat against a white wall with the tip of a long sword at his chest | No tener buena salida.
+r | Dar calabazas | a proud girl on a balcony drops a big orange pumpkin in the arms of a suitor with a guitar | Rechazar a un pretendiente.
+r | Echar un jarro de agua fría | a woman at an upper window empties a big jug of water on a man who dances with joy below | Quitar de golpe la ilusión.
+r | Casa con dos puertas, mala es de guardar | a guard runs in confusion between two open doors of one house as thieves leave by each in turn | Es difícil vigilar varias salidas.
+w | A río revuelto, ganancia de pescadores | a man stirs the river with a giant spoon while happy fishermen pull out full nets | Algunos se aprovechan del desorden.
+w | Camarón que se duerme, se lo lleva la corriente | a big shrimp in a nightcap snores on a pillow as the current sweeps it away | Quien se descuida pierde oportunidades.
+w | Agua que no has de beber, déjala correr | a man with folded arms looks away politely as clear water runs past his empty cup | No te metas en lo ajeno.
+w | Nunca digas de esta agua no beberé | a man wags his finger at the river while he also kneels and gulps its water from his other hand | No descartes nada para el futuro.
+w | Ahogarse en un vaso de agua | a tiny panicked man splashes and calls for help in a giant drinking glass on the river bank | Agobiarse por algo sin importancia.
+w | Estar con el agua al cuello | a worried man in a hat stands in the river with water up to his chin and holds his purse high | Estar en un gran apuro.
+w | Nadar y guardar la ropa | a swimmer in a long shirt paddles with one arm and holds his bundle of clothes dry above his head | Actuar con cautela sin arriesgar nada.
+w | Cuando las ranas críen pelo | a barber on the bank combs the long curly hair of a large green frog | Nunca.
+w | No se pescan truchas a bragas enjutas | a fisherman with perfectly dry breeches sits far from the river with an empty basket while a soaked man lifts trout | Sin esfuerzo no se consigue nada.
+w | Cuando el río suena, agua lleva | a man lies with one ear to the bank and hears a drum and trumpet that stick out of the river | Los rumores suelen tener algo de verdad.
+w | Por la boca muere el pez | a chatty fish with a wide open mouth and a hook in its lip talks to an angler | Hablar demasiado trae problemas.
+w | El pez grande se come al chico | a huge fish swallows a middle fish that swallows a small fish, all heads out of the water | El poderoso abusa del débil.
+f | Irse por los cerros de Úbeda | a lecturer walks away over the hills with waving arms while his audience sits far behind on benches | Apartarse del tema de que se habla.
+f | Cada mochuelo a su olivo | sleepy little owls with lanterns walk home, each to its own olive tree with a tiny door | Cada uno a su casa.
+f | Poner puertas al campo | a man locks a big wooden door that stands alone in the middle of an open wheat field | Intentar limitar lo que no tiene límites.
+f | Quien siembra vientos recoge tempestades | a farmer sows puffs of wind from a sack while a whirlwind with lightning rises from the furrow behind him | Las malas acciones traen peores consecuencias.
+f | En abril, aguas mil | a farmer knee-deep in a flooded field among spring flowers opens his arms under pouring rain | En abril suele llover mucho.
+f | Hasta el cuarenta de mayo no te quites el sayo | a man in a thick cloak sweats among poppies while a man in only a shirt shivers and sneezes | No te quites el abrigo demasiado pronto.
+f | No todo el monte es orégano | a herb gatherer with a small green sprig finds a hill full of thistles and pulls thorns from his hand | No todo es fácil ni agradable.
+f | Los árboles no dejan ver el bosque | a man with his nose pressed to one tree trunk searches for the forest that stands all round him | Los detalles impiden ver el conjunto.
+f | La cabra siempre tira al monte | a goat in a dress and bonnet drags its owner by the leash up a rocky hill | Cada uno vuelve a su naturaleza.
+f | Luchar contra molinos de viento | a thin old man with a pot on his head charges with a lance on a bony horse at a white windmill | Pelear contra enemigos imaginarios.
+k | Estar en las nubes | a dreamy man lies on a white cloud with his chin in his hands while his empty shoes hang below | Estar distraído.
+k | Hacer castillos en el aire | a man on a ladder of mist lays the last stone of a castle that floats among clouds | Tener ilusiones sin fundamento.
+k | Una golondrina no hace verano | a single swallow flies over a man on a small cloud who shivers in light summer clothes and a straw hat | Un solo ejemplo no demuestra nada.
+k | Pedir la luna | a spoiled child on his father's shoulders stretches both arms to a pale day moon with a face | Pedir algo imposible.
+k | Caer chuzos de punta | long pointed pikes rain down from a dark cloud on a man under a full shield | Llover con mucha fuerza.

@@ -1,0 +1,33 @@
+@ g0 | 0.705 0.250 0.116 | 15 | open ground between the scenes that are already there
+Il gioco non vale la candela | two card players argue over one tiny coin while a big expensive candle burns down beside them
+Sfortunato al gioco, fortunato in amore | a man throws down losing cards at a table and a pretty girl puts a flower wreath on his head
+Non è tutto oro quello che luccica | a man bites a shiny golden goblet and yellow paint peels off to show grey tin, the seller slips away
+Chi va piano va sano e va lontano | an old man on a big tortoise passes calmly by a fast rider whose horse has thrown him in a bush
+Avere grilli per la testa | a dreamy youth has large green crickets that hop and fiddle in his hair, his mother sighs
+Sputare il rospo | a man with bulging cheeks lets a big green toad jump out of his mouth before relieved listeners
+@ g1 | 0.000 0.720 0.150 | 37 | open ground between the scenes that are already there
+Avere la lingua lunga | a gossip's enormous tongue rolls down to the ground like a red carpet and a chicken walks on it
+Non avere peli sulla lingua | a bold woman sticks out a clean tongue at a judge while a barber beside her puts his razor away
+La lingua batte dove il dente duole | a man with a cloth tied round his swollen jaw pokes his tongue at one huge sore tooth
+Avere la puzza sotto il naso | a haughty lady walks with her nose in the air and a smelly cheese balanced on her upper lip
+@ g2 | 0.520 0.470 0.132 | 26 | open ground between the scenes that are already there
+Restare con un pugno di mosche | a disappointed man opens his fist and only flies buzz out of it, a rival leaves with the money bag
+Prendere lucciole per lanterne | a man in a dark archway tries to hang a glowing firefly on a lantern hook
+Essere nato con la camicia | a midwife holds up a laughing swaddled baby that already wears a fine lace shirt and a tiny crown of clover
+Sudare sette camicie | a man who pushes a boulder wears a wet shirt, and six more soaked shirts hang on a line behind him
+Tutti i nodi vengono al pettine | a woman pulls a giant comb through a man's long beard and it sticks at a row of big knots
+Predicare bene e razzolare male | an orator on a barrel lifts a finger in noble advice while his chicken feet scratch in the dirt for stolen corn
+@ g3 | 0.855 0.700 0.148 | 36 | open ground between the scenes that are already there
+Chi rompe paga e i cocci sono suoi | a man with a goose under his arm pays a potter and leaves with an armful of broken pot pieces
+Prendere per il naso | a sly boy leads a grown man by a string tied to his long nose
+Mettere la pulce nell'orecchio | a whispering gossip places a giant flea with tweezers in the ear of a worried husband
+@ g4 | 0.880 0.330 0.122 | 18 | open ground between the scenes that are already there
+Essere come pane e cacio | a round loaf and a wheel of cheese with happy faces walk arm in arm on little legs
+Al contadino non far sapere quanto è buono il formaggio con le pere | a landowner hides a plate of cheese and pears behind his back as a curious peasant sniffs the air
+Chi fa da sé fa per tre | one busy man with six arms saws, hammers and paints while three idle helpers sleep on a bench
+L'occasione fa l'uomo ladro | a respectable man reaches for a ham on an unguarded stall while the butcher sleeps on his stool
+Tra moglie e marito non mettere il dito | a meddler yells with his finger pinched between the foreheads of a quarrelling husband and wife
+Pestare l'acqua nel mortaio | a sweating man pounds water in a big stone mortar and it splashes in his face
+@ g5 | 0.575 0.780 0.154 | 39 | open ground between the scenes that are already there
+Perdersi in un bicchier d'acqua | a tiny frightened man swims and calls for help inside a giant drinking glass on a table
+L'appetito vien mangiando | a man who was already full loosens his belt and reaches for a fifth plate, empty dishes tower beside him

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nederlandse spreekwoorden: Hoeveel herken je er?</title>
+<meta name="description" content="Eén reusachtig geschilderd dorp in de traditie van Pieter Bruegel de Oude en de Gouden Eeuw, waar mensen Nederlandse spreekwoorden letterlijk uitbeelden. Zoom in en zoek ze.">
+<meta property="og:title" content="Nederlandse spreekwoorden: Hoeveel herken je er?">
+<meta property="og:description" content="Eén reusachtig geschilderd dorp in de traditie van Pieter Bruegel de Oude en de Gouden Eeuw, waar mensen Nederlandse spreekwoorden letterlijk uitbeelden. Zoom in en zoek ze.">
+<meta property="og:image" content="https://sliday-proverbs.vercel.app/nl/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#231a12">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23a53a22'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23f3e6c8' stroke-width='3'/></svg>">
+<link rel="preload" href="/fonts/im-fell-dw-pica-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main id="map" aria-label="Zoomable painting"></main>
+
+<header class="title">
+  <div class="intro">
+    <p class="land">Nederlandse spreekwoorden</p>
+    <h1>Hoeveel herken je er?</h1>
+    <p id="how">In dit ene schilderij zitten 156 spreekwoorden en gezegden. Tik op een scène en typ het spreekwoord. Je hebt 3 pogingen per scène.</p>
+    <p id="by" class="by" hidden></p>
+    <nav class="lands"><a href="/en/" lang="en">England</a><a href="/pl/" lang="pl">Polska</a><a href="/uk/" lang="uk">Україна</a><a href="/us/" lang="en-US">United States</a><a href="/fr/" lang="fr">France</a><a href="/de/" lang="de">Deutschland</a><a href="/it/" lang="it">Italia</a><a href="/es/" lang="es">España</a><a href="/pt/" lang="pt">Portugal</a><a href="/nl/" lang="nl" aria-current=page>Nederland</a></nav>
+  </div>
+  <div class="hud">
+    <p id="score" aria-live="polite"></p>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="acts"><button id="give">Ik geef op, toon alles</button><button id="results" hidden>Mijn score</button></div>
+  </div>
+</header>
+
+<nav class="tools" aria-label="Map controls">
+  <button id="zin" aria-label="Inzoomen" title="Inzoomen (+)"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button id="zout" aria-label="Uitzoomen" title="Uitzoomen (-)"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button id="home" aria-label="Hele schilderij" title="Hele schilderij (0)"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM8 10h8v4H8z"/></svg></button>
+  <button id="marks" aria-label="Cirkels aan of uit" aria-pressed="true" title="Cirkels aan of uit (H)"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+  <button id="full" aria-label="Volledig scherm" title="Volledig scherm (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button id="list" aria-label="Alle spreekwoorden" aria-expanded="false" aria-controls="index" title="Alle spreekwoorden (/)"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+</nav>
+
+<article id="card" class="card" hidden>
+  <button id="close" class="x" aria-label="Bijna."><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <form id="play" autocomplete="off">
+    <h2><label for="g">Welk spreekwoord is dit?</label></h2>
+    <div class="try"><input id="g" maxlength="140" placeholder="Typ het spreekwoord" enterkeyhint="go" autocapitalize="sentences" spellcheck="false"><button id="go">Raad</button></div>
+    <p class="left"><span id="pips" aria-hidden="true"></span><span id="left"></span></p>
+    <p id="say" aria-live="polite"></p>
+    <div class="walk"><button type="button" id="skip">Verder</button><button type="button" id="friend" class="quiet">Vraag een vriend</button></div>
+  </form>
+  <div id="read">
+    <p id="stamp"></p>
+    <h2 id="p"></h2>
+    <p id="m"></p>
+    <div class="walk"><button id="prev">Vorige</button><button id="next">Volgende</button><button id="share" class="quiet">Link kopiëren</button></div>
+  </div>
+</article>
+
+<aside id="index" class="index" hidden aria-label="Alle spreekwoorden">
+  <label for="q">Zoek een spreekwoord</label>
+  <input id="q" type="search" placeholder="kat, paard, geld…" autocomplete="off">
+  <ol id="rows"></ol>
+</aside>
+
+<dialog id="end">
+  <button id="shut" class="x" aria-label="Bijna."><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <img id="pic" alt="" width="1080" height="1350">
+  <div>
+    <h2 id="done"></h2>
+    <p id="rank"></p>
+    <button id="dare" class="main">Daag vrienden uit</button>
+    <p class="links"><a id="x" target="_blank" rel="noopener">X</a><a id="wa" target="_blank" rel="noopener">WhatsApp</a><a id="tg" target="_blank" rel="noopener">Telegram</a><button id="copy">Link kopiëren</button><a id="save" download="proverbs.png">Bewaar plaatje</a></p>
+    <button id="again" class="quiet">Speel opnieuw</button>
+  </div>
+</dialog>
+<dialog id="sure"><p>Alle antwoorden tonen en het spel stoppen?</p><div class="walk"><button id="yes">Toon alles</button><button id="no" class="quiet">Verder spelen</button></div></dialog>
+
+<noscript><img src="/nl/painting.jpg" alt="Nederlandse spreekwoorden" style="width:100%"></noscript>
+<script src="/vendor/openseadragon.min.js"></script>
+<script src="/nl/scenes.js"></script>
+<script>window.UI={"scene": "Tafereel {i} van {n}", "prev": "Vorige", "next": "Volgende", "share": "Link kopiëren", "copied": "Link gekopieerd", "close": "Bijna.", "find": "Zoek een spreekwoord", "hint": "kat, paard, geld…", "none": "Dit spreekwoord staat niet in dit dorp. Probeer een korter woord.", "zin": "Inzoomen", "zout": "Uitzoomen", "home": "Hele schilderij", "marks": "Cirkels aan of uit", "full": "Volledig scherm", "list": "Alle spreekwoorden", "how": "Scrol of knijp om te zoomen. Druk op een cirkel om te lezen.", "goal": "Hoeveel herken je er?", "howto": "In dit ene schilderij zitten 156 spreekwoorden en gezegden. Tik op een scène en typ het spreekwoord. Je hebt 3 pogingen per scène.", "ask": "Welk spreekwoord is dit?", "ph": "Typ het spreekwoord", "guess": "Raad", "left": "Pogingen over: {n}", "think": "Ik bekijk het schilderij…", "right": "Ja, dat is het!", "wrong": "Nee.", "out": "Geen pogingen meer. Het was:", "skip": "Verder", "friend": "Vraag een vriend", "give": "Ik geef op, toon alles", "sure": "Alle antwoorden tonen en het spel stoppen?", "yes": "Toon alles", "no": "Verder spelen", "score": "{n} van {t} geraden", "mine": "Ik raadde er {n} van {t}", "done": "Je raadde er {n} van {t}", "all": "Je hebt ze allemaal!", "beat": "Kun jij het beter?", "cardq": "Weet jij deze?", "stuck": "Ik kom er niet uit. Help!", "again": "Speel opnieuw", "challenge": "Daag vrienden uit", "save": "Bewaar plaatje", "by": "Te verslaan: {n}. Lukt het jou?", "by0": "Iemand komt hier niet uit. Kun jij helpen?", "err": "De jury gaf geen antwoord. Deze poging telt niet.", "empty": "Geraden spreekwoorden komen hier.", "text": "Ik raadde {n} van {t} spreekwoorden in één schilderij. Kun jij het beter?", "textq": "Welk spreekwoord is dit? Ik kom er niet uit.", "results": "Mijn score", "ranks": ["Op doorreis", "Hulp in de stal", "Marktpraat", "Kroegwijsheid", "Dorpsoudste", "Rechterhand van Bruegel"]};window.LAND="nl"</script>
+<script src="/app.js"></script>
+</body>
+</html>

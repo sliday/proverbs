@@ -1,0 +1,49 @@
+{
+ "cleanUrls": true,
+ "regions": [
+  "fra1"
+ ],
+ "redirects": [
+  {
+   "source": "/",
+   "destination": "/en/",
+   "permanent": false
+  }
+ ],
+ "rewrites": [
+  {
+   "source": "/c/:c/:n/:q",
+   "destination": "/api/share?c=:c&n=:n&q=:q"
+  },
+  {
+   "source": "/c/:c/:n",
+   "destination": "/api/share?c=:c&n=:n"
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)/tiles/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=86400, stale-while-revalidate=604800"
+    }
+   ]
+  },
+  {
+   "source": "/fonts/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  }
+ ],
+ "functions": {
+  "api/*.js": {
+   "includeFiles": "api/{_data,_fonts}/**",
+   "maxDuration": 40
+  }
+ }
+}

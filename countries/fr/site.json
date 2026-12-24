@@ -1,0 +1,4 @@
+{"lang":"fr","name":"France","order":5,"title":"Proverbes de France",
+"lede":"{{count}} proverbes et expressions joués dans un village bourguignon, à la manière des peintres de la vie paysanne.",
+"desc":"Un immense village peint à la manière de Millet et de Jules Breton, où les habitants jouent les proverbes français au pied de la lettre. Zoomez et trouvez-les.",
+"ui":{"scene":"Scène {i} sur {n}","prev":"Précédente","next":"Suivante","share":"Copier le lien","copied":"Lien copié","close":"Fermer","find":"Chercher un proverbe","hint":"chat, cheval, argent…","none":"Aucun proverbe de ce genre dans le village. Essayez un mot plus court.","zin":"Zoom avant","zout":"Zoom arrière","home":"Tableau entier","marks":"Afficher ou masquer les cercles","full":"Plein écran","list":"Tous les proverbes","how":"Faites défiler ou pincez pour zoomer. Touchez un cercle pour lire."}}

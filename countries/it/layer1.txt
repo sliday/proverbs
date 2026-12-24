@@ -1,0 +1,145 @@
+@ r0 | 0.380 0.220 0.150 | 11 | roofs and upper walls
+Prendere due piccioni con una fava | a boy on a tiled roof holds out one broad bean on a string and two pigeons bite both ends of it
+Anche i muri hanno orecchie | two whispering men lean on a house wall from which big stone ears grow between the windows
+Buttare i soldi dalla finestra | a laughing man shovels gold coins out of an upper window and people below catch them in hats
+O mangi questa minestra o salti dalla finestra | a stern wife in an upper window holds out a bowl of soup and her husband sits with one leg over the sill
+Troppi galli a cantar non fa mai giorno | six roosters on a roof ridge crow at one another while a man in a nightcap yawns at a dark window
+Chi ha tetti di vetro non tiri sassi al vicino | a man on a cracked glass roof throws a stone at the next house, his neighbour lifts a bigger stone
+@ r1 | 0.520 0.240 0.150 | 11 | roofs and upper walls
+Far ridere i polli | a row of hens on a roof roll on their backs with laughter at a pompous man who poses on a balcony
+Stare alla finestra | a man leans on a cushion at his window with a bowl of cherries and watches neighbours fight a chimney fire
+Arrampicarsi sugli specchi | a sweating man tries to climb a giant mirror fixed to a house wall and slides down it
+Di notte tutti i gatti sono bigi | in the dark shade of a roof loggia a man with a lamp stares at a row of identical grey cats
+Chiodo scaccia chiodo | a man on a ladder hammers a new nail into a wall and an old bent nail shoots out of the other side
+Chiusa una porta, si apre un portone | a man is pushed from a tiny shut door on a terrace as an enormous gate beside it opens with golden light
+@ w2 | 0.775 0.480 0.156 | 23 | water and its banks
+Chi dorme non piglia pesci | a fisherman snores in his boat with a slack line while fish leap and dance around him
+Tirare l'acqua al proprio mulino | a miller drags the whole stream like a blue blanket on a rope toward his own small mill wheel
+Fare un buco nell'acqua | a man with a carpenter's drill bores a round hole in the surface of the water and looks disappointed
+Tirare i remi in barca | an old rower lays both oars inside his boat and leans back with folded hands as the boat drifts
+L'acqua cheta rovina i ponti | a stone bridge crumbles over perfectly smooth water with a sly smiling face, a man on the bridge clings to a stone
+Sentirsi un pesce fuor d'acqua | a large fish in a hat and boots stands on the quay among elegant guests and looks lost
+@ w3 | 0.840 0.550 0.162 | 26 | water and its banks
+Il pesce grosso mangia il pesce piccolo | a row of ever larger fish at the surface, each with its mouth open round the tail of the next smaller one
+Tra il dire e il fare c'è di mezzo il mare | a boaster on one shore points across a wide strip of water to unused tools and a half-built house
+Essere sulla stessa barca | a rich man, a peasant, a goat and a cook sit squeezed in one leaking boat and all bail water together
+Avere l'acqua alla gola | a man stands in water up to his chin and holds a bundle of unpaid bills above his head
+Portare l'acqua al mare | a sweating man empties two buckets on a yoke into the wide bay and goes back for more
+Non sapere che pesci pigliare | a confused fisherman on the bank scratches his head between three nets full of quite different fish
+@ k4 | 0.265 0.010 0.150 | 27 | the sky
+Una rondine non fa primavera | one lonely swallow in a scarf flies through falling snowflakes over a man in summer clothes
+Cielo a pecorelle, acqua a catinelle | small clouds shaped like woolly sheep fill the sky and pour water down from wash basins
+Il mattino ha l'oro in bocca | a rising sun with a round face holds gold coins between its teeth and drops them to a man up early
+Fare castelli in aria | a man on a cloud lays the last brick on a small castle that floats with no ground under it
+Avere la testa fra le nuvole | a very tall thin man has his head inside a small white cloud and birds sit on his shoulders
+@ f5 | 0.060 0.060 0.130 | 13 | fields and hills in the distance
+Chi semina vento raccoglie tempesta | a farmer sows little puffs of wind from a sack in a field and behind him a whirlwind lifts his hat
+L'erba del vicino è sempre più verde | a man on dry yellow grass leans over a hedge and stares with envy at his neighbour's bright green meadow
+Fare di tutta l'erba un fascio | a farmer ties grass, thistles, flowers and a surprised rabbit into one giant sheaf
+Campa cavallo che l'erba cresce | a bony horse with a bib and a fork stares at one tiny blade of grass on a bare field
+Se son rose fioriranno | a gardener sits on a stool with a watering can and a patient smile before a bush of closed buds
+Non c'è rosa senza spine | a man in love pulls back his pricked finger from a giant red rose with thorns as long as knives
+@ f6 | 0.725 0.110 0.130 | 13 | fields and hills in the distance
+La montagna ha partorito un topolino | a crowd with drums waits before a rumbling hill, and one tiny mouse walks out of a crack in it
+Darsi alla macchia | a man with a sack hides in a thick bush with only his eyes and shoes in view as two guards walk past
+Tutte le strade portano a Roma | travellers on five winding roads over the hills all meet at the same small gate with a domed city behind it
+Gridare al lupo | a shepherd boy shouts through his hands and laughs while bored farmers turn away, a real wolf sits behind him
+@ g7 | 0.465 0.480 0.156 | 23 | open ground between the scenes that are already there
+Tra i due litiganti il terzo gode | two men fight over an empty tablecloth while a third man behind them walks off smiling with their roast chicken
+A caval donato non si guarda in bocca | a horse with a red ribbon round its neck, a man pulls its lips apart to inspect the teeth, the giver looks hurt
+Non dire gatto se non l'hai nel sacco | a man proudly shows a tied sack to his friends while the cat sneaks away through a hole in the bottom
+Can che abbaia non morde | a huge barking dog has no teeth at all, and a small child calmly pats its nose
+Non svegliare il can che dorme | a grinning man tickles the nose of an enormous sleeping mastiff with a feather while his friends run away
+Il lupo perde il pelo ma non il vizio | a bald pink wolf with heaps of fallen fur around it creeps toward a sheep with a fork in its paw
+@ g8 | 0.430 0.760 0.180 | 33 | open ground between the scenes that are already there
+In bocca al lupo | a cheerful traveller with a bundle sits inside the wide open mouth of a giant wolf and waves goodbye
+Avere una fame da lupo | a man with a wolf's head sits at a table and gulps a whole string of sausages, a knife and fork in his fists
+Chi pecora si fa, il lupo se la mangia | a timid man in a sheep's fleece kneels on all fours while a wolf ties a napkin round its own neck
+Troppi cuochi guastano la cucina | seven cooks throw salt at once into one pot that boils over, a hungry guest holds his nose
+L'abito non fa il monaco | a fox in a brown hooded habit folds its paws, its bushy tail and a stolen hen stick out from under the cloth
+Chi la fa l'aspetti | a boy empties a bucket of water over a friend while another bucket tips over his own head from behind
+@ g9 | 0.000 0.780 0.181 | 34 | open ground between the scenes that are already there
+Chi troppo vuole nulla stringe | a greedy man hugs far too many melons and they all roll out of his arms and smash
+Una mano lava l'altra | two merchants at one basin each soap the other man's hand and wink
+Avere le mani bucate | a rich young man holds up his palms with round holes in them, and gold coins fall through onto the ground
+Avere il braccino corto | a rich man with one tiny short arm cannot reach the purse on his belt while an innkeeper waits with open hand
+Costare un occhio della testa | a buyer hands a big glass eye to a cloth merchant for a hat, one of his own eyes is covered by a patch
+Avere gli occhi più grandi della pancia | a thin man with eyes as big as plates sits before a mountain of food and cannot take one more bite
+@ g10 | 0.595 0.810 0.184 | 35 | open ground between the scenes that are already there
+Avere le mani in pasta | a well dressed man stands with both arms sunk to the elbows in a giant lump of dough and whispers with officials
+Cercare il pelo nell'uovo | a man studies a peeled egg with a huge magnifying lens and tweezers, a pile of rejected eggs beside him
+Meglio un uovo oggi che una gallina domani | a man happily hugs one egg while another man sits by an empty nest with a plate and waits for a hen
+Rompere le uova nel paniere | a clumsy man sits down on a woman's basket full of eggs, yolk runs out and she throws up her hands
+Camminare sulle uova | a nervous man in stockings walks on tiptoe over a long carpet of eggs with his arms spread
+Gallina vecchia fa buon brodo | an old hen with spectacles and a shawl stirs a steaming pot of broth and proud diners hold out their bowls
+@ g11 | 0.715 0.250 0.136 | 12 | open ground between the scenes that are already there
+Andare a letto con le galline | a man in a nightcap lies under one blanket in a row with six sleepy hens while the sun is still up
+Essere come un pulcino nella stoppa | a small chick is hopelessly tangled in a big heap of flax fibre beside a spinner's distaff
+Quando il gatto non c'è i topi ballano | mice in tiny jackets dance in a ring on a kitchen table, behind them the cat leaves with a travel bundle
+Avere altre gatte da pelare | a tired man holds a comb and shears before a long queue of furious hairy cats and waves a visitor away
+La gatta frettolosa fece i gattini ciechi | a cat in running shoes rushes past while her kittens with blindfolds bump into one another behind her
+Tanto va la gatta al lardo che ci lascia lo zampino | a cat has one paw caught in a wooden trap beside a big slab of lard and howls
+@ g12 | 0.260 0.810 0.184 | 35 | open ground between the scenes that are already there
+Essere quattro gatti | exactly four bored cats sit on long rows of empty benches before a puzzled musician
+Fare la gatta morta | a cat lies stiff on its back with its tongue out and one eye open while trusting mice bring flowers
+Chiudere la stalla quando i buoi sono scappati | a farmer bolts the door of an empty barn with a big key while two white oxen trot off behind his back
+Mettere il carro davanti ai buoi | a hay cart stands in front of two puzzled white oxen that push it with their foreheads, the driver scratches his head
+Tagliare la testa al toro | two quarrelling men watch a carpenter saw the head off a big wooden statue of a bull
+Prendere il toro per le corna | a small determined woman grips a huge snorting bull by both horns and stops it
+@ g13 | 0.765 0.810 0.184 | 35 | open ground between the scenes that are already there
+Chi lava la testa all'asino perde il ranno e il sapone | a man scrubs the soapy head of a bored donkey in a tub, the lye bucket and the soap are used up
+Raglio d'asino non sale al cielo | a donkey brays upward with all its strength, but the sounds fall back as pebbles on its own head
+Lega l'asino dove vuole il padrone | a servant ties a donkey to the top of a tall ladder as his stern master points up there
+Qui casca l'asino | a donkey in a scholar's gown trips over a single small stone and falls flat before a board of judges
+Gettare le perle ai porci | a lady throws strings of pearls from a jewel box into a trough where pigs sniff and turn away
+Fare il passo più lungo della gamba | a man with short legs does an impossible wide split across a ditch and his breeches rip at the knee
+@ g14 | 0.465 0.610 0.167 | 28 | open ground between the scenes that are already there
+Darsi la zappa sui piedi | a peasant hops on one leg and holds his swollen toe, his own hoe stands on his other wooden clog
+Avere il coltello dalla parte del manico | at a big cheese one smug man holds a knife by its handle, his rival grips only the padded blade end
+Nella botte piccola c'è il vino buono | drinkers ignore a row of giant barrels and queue at one tiny barrel with a golden tap
+Dare un colpo al cerchio e uno alla botte | a cooper with two hammers strikes the iron hoop and the barrel at once, two customers both nod
+Essere in una botte di ferro | a calm man sits with a cup inside an iron barrel while stones and arrows bounce off it
+Reggere il moccolo | an embarrassed man holds a dripping candle stub between a couple who gaze at each other on a bench
+@ g15 | 0.610 0.480 0.156 | 23 | open ground between the scenes that are already there
+Avere sale in zucca | a wise old man has a pumpkin for a hat and a cook spoons white salt into it, onlookers nod with respect
+Essere una buona forchetta | a big wooden fork as tall as a man, with a happy round face, eats a mountain of tagliatelle at a table
+Rendere pan per focaccia | one woman hits a man with a flat focaccia and he swings a long loaf of bread back at her
+Dire pane al pane e vino al vino | a plain peasant points with one hand at a loaf and with the other at a wine flask, courtiers cover their ears
+Non tutte le ciambelle riescono col buco | a baker shows a tray of ring cakes and looks sadly at the one that is a solid lump without a hole
+Finire a tarallucci e vino | two enemies with dropped cudgels hug at a table with a basket of small ring biscuits and a flask of wine
+@ g16 | 0.810 0.660 0.171 | 30 | open ground between the scenes that are already there
+Se non è zuppa è pan bagnato | a cook offers a bowl of soup in one hand and a dripping piece of bread in the other to an unimpressed guest
+Cavolo riscaldato non fu mai buono | a man serves a woman a steaming old cabbage on a plate with a bow, she pushes it away and holds her nose
+Salvare capra e cavoli | a man carries a goat on his shoulders and holds a basket of cabbages high out of reach of its mouth
+Avere il prosciutto sugli occhi | a man walks with a slice of ham over each eye and does not see a thief who takes his purse
+Cercare un ago in un pagliaio | a man on his knees combs a giant haystack straw by straw with a candle in his hand
+Mangiare la foglia | a sharp-eyed man chews a big fig leaf and looks sideways at a swindler with a tray of fake jewels
+@ g17 | 0.090 0.810 0.184 | 35 | open ground between the scenes that are already there
+Cadere dalla padella nella brace | a fish with a frightened face jumps out of a giant frying pan and lands on glowing coals
+Battere il ferro finché è caldo | a blacksmith hammers a glowing horseshoe in a frenzy while his apprentice holds an hourglass
+Gettare olio sul fuoco | a man empties an oil jug on a bonfire that burns between two men who shout at each other
+Mettere la mano sul fuoco | a confident man holds his flat hand over a brazier and with the other hand points at his honest friend
+@ g18 | 0.690 0.350 0.145 | 17 | open ground between the scenes that are already there
+Mettere troppa carne al fuoco | a desperate cook tries to turn ten spits of meat at once over one small fire and all begins to smoke
+Le bugie hanno le gambe corte | a boaster with tiny short legs runs away and an old woman catches him by the collar in two steps
+Ride bene chi ride ultimo | three laughing men have fallen into a mud puddle, and an old man on a dry stone now laughs at them
+Ambasciator non porta pena | a trembling messenger points at a sealed scroll and then at himself with a shrug before an angry lord
+L'ospite è come il pesce, dopo tre giorni puzza | a guest with a big fish's head lounges in an armchair, and his hosts pinch their noses
+Chi trova un amico trova un tesoro | a man with a spade opens a treasure chest and his best friend sits up in it with open arms among gold coins
+@ g19 | 0.380 0.460 0.154 | 22 | open ground between the scenes that are already there
+Meglio soli che male accompagnati | a contented man eats alone at a tiny table with his back to a noisy table where rascals throw food
+Una mela al giorno leva il medico di torno | a rosy old woman throws an apple at a doctor with a black bag and he runs away
+Una mela marcia ne guasta cento | one brown apple with a wicked face coughs in a basket and the red apples around it turn spotted
+Attaccare bottone | a chatterbox sews a huge button onto the coat of a trapped passer-by who tries to pull away
+Avere un diavolo per capello | a furious woman's hair stands on end and a tiny red devil swings from each lock
+Il diavolo fa le pentole ma non i coperchi | a red devil at a potter's stall searches in panic for lids while steam and secrets in the shape of mice escape from his pots
+@ g20 | 0.610 0.570 0.163 | 26 | open ground between the scenes that are already there
+Piangere sul latte versato | a man kneels and sobs over a white puddle beside an overturned milk pail as a cat licks it up
+Fare orecchie da mercante | a cloth merchant with huge ears stuffs wool into them while a poor customer begs
+Avere la coda di paglia | a nervous man has a long straw tail under his cloak and pulls it away from a candle
+Tirare la cinghia | a thin man pulls his belt so tight that his waist is as narrow as a wrist, an empty plate before him
+Non vendere la pelle dell'orso prima di averlo ucciso | two hunters take coins from a furrier while the live bear stands behind them with crossed arms
+@ g21 | 0.425 0.810 0.184 | 35 | open ground between the scenes that are already there
+Menare il can per l'aia | a man leads a dizzy dog on a rope round and round a threshing floor, and a waiting creditor yawns
+Perdere le staffe | a red-faced rider kicks in the air above his horse as both stirrups fly off
+Non si può cavare sangue da una rapa | a tax collector squeezes a white turnip with both hands over an empty cup, and nothing comes out

@@ -1,0 +1,26 @@
+{
+ "lang": "nl",
+ "name": "Nederland",
+ "order": 10,
+ "title": "Nederlandse spreekwoorden",
+ "lede": "{{count}} spreekwoorden en gezegden, uitgebeeld in één oud-Hollands dorp, in de geest van Bruegel.",
+ "desc": "Eén reusachtig geschilderd dorp in de traditie van Pieter Bruegel de Oude en de Gouden Eeuw, waar mensen Nederlandse spreekwoorden letterlijk uitbeelden. Zoom in en zoek ze.",
+ "ui": {
+  "scene": "Tafereel {i} van {n}",
+  "prev": "Vorige",
+  "next": "Volgende",
+  "share": "Link kopiëren",
+  "copied": "Link gekopieerd",
+  "close": "Sluiten",
+  "find": "Zoek een spreekwoord",
+  "hint": "kat, paard, geld…",
+  "none": "Dit spreekwoord staat niet in dit dorp. Probeer een korter woord.",
+  "zin": "Inzoomen",
+  "zout": "Uitzoomen",
+  "home": "Hele schilderij",
+  "marks": "Cirkels aan of uit",
+  "full": "Volledig scherm",
+  "list": "Alle spreekwoorden",
+  "how": "Scrol of knijp om te zoomen. Druk op een cirkel om te lezen."
+ }
+}

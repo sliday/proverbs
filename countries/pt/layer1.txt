@@ -1,0 +1,140 @@
+@ r0 | 0.135 0.260 0.150 | 16 | roofs and upper walls
+Quem tem telhados de vidro não atira pedras ao do vizinho | a man on a cracked glass roof throws a stone at the tiled roof next door while his own panes shatter
+As paredes têm ouvidos | big human ears grow from a whitewashed wall beside two whispering women
+Patrão fora, dia santo na loja | shop boys dance, drink and nap on the counter in an open shopfront while the master leaves with a suitcase
+Atirar o dinheiro pela janela | a man leans from an upper window and empties a chest of gold coins on delighted people below
+Fazer castelos no ar | a dreamer on a roof ridge lays stones on a small castle that floats in the air in front of him
+Roma e Pavia não se fizeram num dia | on a flat roof a patient mason lays the first brick of a tiny domed city while a snail watches
+@ r1 | 0.275 0.320 0.150 | 20 | roofs and upper walls
+Quando uma porta se fecha, abre-se uma janela | a door slams on a man's nose while a woman opens the window beside it and offers him soup
+Zangam-se as comadres, descobrem-se as verdades | two women shout from facing windows and shake out sheets, from which hidden hams and love letters fall
+Quem casa quer casa | a bride and groom carry a little whitewashed house on their shoulders past the crowded window of their parents
+Subir pelas paredes | an enraged man climbs straight up a white wall on his hands and feet like a lizard
+Entre marido e mulher não metas a colher | a neighbour pushes a giant wooden spoon through a window between a quarrelling couple, who both turn on him
+Dar com o nariz na porta | a visitor with flowers flattens his long nose against a locked door as a cat watches from the sill
+@ w2 | 0.775 0.430 0.152 | 28 | water and its banks
+Águas passadas não movem moinhos | a miller begs a puddle behind his still waterwheel to come back while the river bed is dry
+Quem vai ao mar perde o lugar | a fisherman steps back ashore and finds a fat man on his stool with his plate and his wife's soup
+Quem vai ao mar avia-se em terra | a fisherman loads a tiny boat with a stove, bed, hens and barrels until it nearly sinks at the quay
+Tudo o que vem à rede é peixe | a fisherman happily hauls in a net with a boot, a chair, a hat and a confused goat
+Remar contra a maré | a red-faced man rows with all his might against big waves and his boat slides backward past a duck
+Quem anda à chuva molha-se | a soaked man wades in the shallows under one dark cloud and looks amazed at his dripping sleeves
+@ w3 | 0.430 0.130 0.126 | 13 | water and its banks
+Estar como peixe na água | a happy man in shirt and hat floats among fish in the river and smokes a pipe
+Afogar-se em pouca água | a man yells for help and flails in water that reaches only his ankles while a child stands beside him
+Meter água | a captain in a big hat boasts on deck while water spouts through ten holes in his painted boat
+Estar no mesmo barco | a cat, a mouse, a rich man and a beggar row one small painted boat together
+Levar a água ao seu moinho | a sly man digs a channel that turns the whole river toward his own little watermill, and neighbours protest
+Nem tanto ao mar, nem tanto à terra | a man stands exactly on the waterline, one leg in a fishing boat and one on shore, as a fisherman and a farmer pull his arms
+@ k4 | 0.640 0.010 0.150 | 27 | the sky
+Uma andorinha não faz a primavera | a single swallow flies over a shivering man in summer clothes on a patch of snow
+Andar nas nuvens | a dreamy man with a flower strolls on top of a white cloud and is about to step off its edge
+Cair do céu | a roast chicken on a plate floats down on a tiny cloth canopy toward a hungry family with raised hands
+Prometer mundos e fundos | a suitor on a cloud holds out a big round earth globe and a sack that spills endless gold coins to a doubtful girl
+Quem cospe para o ar, na testa lhe cai | a proud man leans from a cloud, spits upward and looks cross-eyed at the drop that falls back on him
+@ f5 | 0.195 0.120 0.130 | 13 | fields and hills in the distance
+Abril, águas mil | a farmer in a straw cape stands to his waist in rain in a field and empties water from his boot
+Março, marçagão, manhã de inverno, tarde de verão | a man wears a fur coat and snow on his left side, bare arm and a sunflower on his right side
+No São Martinho, vai à adega e prova o vinho | villagers roast chestnuts by a barrel among the vines and a man lies with his mouth under the tap
+Quem não trabuca não manduca | a tired reaper eats a big bowl of soup in the field while a lazy man under a tree turns his empty bowl upside down
+Quem semeia colhe | a smiling man pulls a giant pumpkin from his field, his idle neighbour sits on bare soil with an empty basket
+A montanha pariu um rato | a crowd with telescopes stares at a big cracked hill as one tiny mouse walks out and bows
+@ f6 | 0.000 0.130 0.130 | 13 | fields and hills in the distance
+Uma mão lava a outra | two muddy farm workers at a trough each scrub only the other's hand with great care
+Andar com a cabeça na lua | a ploughman walks a crooked furrow, his head is hidden inside a small pale moon that floats above his collar
+O fruto proibido é o mais apetecido | boys climb over each other to reach one apple on a fenced tree and ignore a full basket at their feet
+Pelo fruto se conhece a árvore | an old man in spectacles studies a square orange in his hand under a tree full of square oranges
+@ g7 | 0.485 0.490 0.157 | 32 | open ground between the scenes that are already there
+Quem não tem cão caça com gato | a hunter with a gun strides along with a proud tabby cat on a leash that sniffs the ground like a hound
+A cavalo dado não se olha o dente | a horse with a red ribbon, a man prises its mouth open to count the teeth while the giver looks hurt
+Cão que ladra não morde | a huge dog barks wildly at a calm old man, and its open mouth has no teeth at all
+Gato escaldado de água fria tem medo | a wet cat with a bandaged tail leaps in terror from a tiny puddle of water beside a tipped bucket
+Mais vale um pássaro na mão do que dois a voar | a man clutches one small bird in his fist and looks up at two birds that flap just above his hat
+Grão a grão enche a galinha o papo | a hen with an enormous round crop picks up single grains from a long neat line on the ground
+@ g8 | 0.630 0.590 0.165 | 38 | open ground between the scenes that are already there
+De noite todos os gatos são pardos | a man with a lantern under a dark blanket tent peers at five identical grey cats
+Quem vê caras não vê corações | a sweetly smiling man bows to a lady and hides a wolf's tail and a big stick behind his back
+O hábito não faz o monge | a fox in a brown hooded monk's robe walks with folded paws while hens stare at its bushy tail
+Em casa de ferreiro, espeto de pau | a blacksmith at his anvil among iron tools roasts sardines on a crooked wooden stick
+Quem conta um conto acrescenta um ponto | a chain of gossiping women pass on a fish, and in each pair of hands the same fish is bigger
+Quem semeia ventos colhe tempestades | a farmer sows puffs of wind from a basket and behind him small whirlwinds grow from the furrows and steal his hat
+@ g9 | 0.785 0.630 0.169 | 40 | open ground between the scenes that are already there
+Quem tudo quer tudo perde | a man with his arms piled too high with hams, cheeses and jugs drops everything at once, and dogs run off with it
+Quem espera sempre alcança | an old man with a beard down to the ground sits under a fig tree as a ripe fig drops into his open hand
+Quem corre por gosto não cansa | a beaming barefoot runner skips in circles with a sack on his back while others lie exhausted on the ground
+Quem não arrisca não petisca | a bold boy reaches over a sleeping bulldog to take a snack from a plate while a timid boy watches with an empty hand
+Quem canta seus males espanta | a woman sings at the top of her voice and small gloomy grey imps run away from her with their ears covered
+@ g10 | 0.440 0.750 0.179 | 46 | open ground between the scenes that are already there
+Quem cala consente | a man with a cloth over his mouth sits still while neighbours cheerfully carry off his chairs and table
+Quem parte e reparte e não fica com a melhor parte, ou é tolo ou não tem arte | a grinning man cuts a big cake, keeps a huge slice and hands thin crumbs to a row of children
+Quem dá aos pobres empresta a Deus | an old woman puts bread in a beggar's hat while a hand from a small bright cloud drops a coin in her apron pocket
+Quem te avisa teu amigo é | a man pulls his friend back by the coat tail one step before an open well
+@ g11 | 0.605 0.750 0.179 | 46 | open ground between the scenes that are already there
+Quem brinca com o fogo queima-se | a grown man juggles burning sticks and the tail of his own coat smokes while he dances
+Quem feio ama bonito lhe parece | a girl gazes with love at a warty big-nosed man, and in her hand mirror he appears as a handsome prince
+Quem desdenha quer comprar | a man turns up his nose at a donkey on sale and secretly holds an open purse behind his back
+Quem com ferros mata com ferros morre | two angry men have locked each other by the neck in the same pair of long iron fire tongs
+@ g12 | 0.265 0.770 0.180 | 46 | open ground between the scenes that are already there
+Quem sai aos seus não degenera | a grandfather, father, son and baby with the same giant nose and moustache stand in a row by size
+Tal pai, tal filho | a stout father and a tiny son walk with the same waistcoat, same pipe, same belly and same limp
+Filho de peixe sabe nadar | a big fish in a waistcoat stands by a wash tub and applauds a small fish that swims fancy strokes in it
+Deus escreve direito por linhas tortas | a big hand from a cloud draws a perfectly straight furrow with a quill across a crooked ploughed patch
+@ g13 | 0.770 0.790 0.182 | 47 | open ground between the scenes that are already there
+Deitar cedo e cedo erguer dá saúde e faz crescer | a boy in a nightshirt far too short for him stretches beside his bed at cockcrow, already taller than his amazed parents
+Devagar se vai ao longe | a snail with a tiny traveller's bundle passes a runner who lies collapsed beside the road
+A pressa é inimiga da perfeição | a rushing tailor holds up a coat with three sleeves, one on the back, to a horrified customer
+Água mole em pedra dura, tanto bate até que fura | a patient old woman drips water from a jug through a neat hole worn in a big granite boulder
+@ g14 | 0.095 0.810 0.184 | 48 | open ground between the scenes that are already there
+Tantas vezes vai o cântaro à fonte que um dia lá fica | a girl at a tiled fountain holds only the handle of a clay pitcher whose pieces lie at her feet
+Vozes de burro não chegam ao céu | a donkey brays at the sky with its neck stretched on a tall stool, and an angel on a cloud calmly reads on
+Burro velho não aprende línguas | an old donkey with spectacles sits asleep at a school desk while a desperate teacher waves a book
+@ g15 | 0.495 0.360 0.146 | 24 | open ground between the scenes that are already there
+Albarda-se o burro à vontade do dono | a donkey wears its pack saddle upside down under its belly as its proud owner nods and a servant shrugs
+Presunção e água benta, cada um toma a que quer | a strutting man with a peacock tail splashes himself by the bucket from a stone holy water font
+Santos da casa não fazem milagres | a family ignores its own small wooden saint on a shelf and kneels before a visitor's identical saint
+Cada macaco no seu galho | five monkeys sit each on its own branch of a cork oak, and one slaps the hand of a sixth that climbs on
+Cada cabeça, sua sentença | five men at one table point in five different directions with five different hats
+Cada um puxa a brasa à sua sardinha | men round a charcoal grill each drag the glowing coals with a hook toward their own single sardine
+@ g16 | 0.475 0.600 0.166 | 38 | open ground between the scenes that are already there
+Pela boca morre o peixe | a chattering fish in a hat stands on its tail and speaks to a crowd with a fishing hook in its lip
+Em boca fechada não entra mosca | a man with tightly shut lips smiles while flies stream into the open mouth of the talker beside him
+Em terra de cegos quem tem um olho é rei | a man with one eye patch and a crown sits on a chair among kneeling men with blindfolds
+O pior cego é aquele que não quer ver | a man holds his own hands over his eyes while his friends show him a cow that eats his hat
+@ g17 | 0.355 0.460 0.154 | 30 | open ground between the scenes that are already there
+Longe da vista, longe do coração | a sailor waves from far down the road while his girl already dances with another man, a heart locket on the ground
+Olho por olho, dente por dente | two men across a table solemnly exchange one glass eye and one false tooth
+Diz-me com quem andas, dir-te-ei quem és | a man walks arm in arm with a band of foxes in coats and has begun to grow a fox tail himself
+Mais vale só do que mal acompanhado | a content man eats alone at a small table with his back to a bench of brawling, spilling drunkards
+@ g18 | 0.000 0.410 0.150 | 27 | open ground between the scenes that are already there
+Mais vale tarde do que nunca | a white-haired bridegroom runs with flowers to a white-haired bride who waits at an altar covered in cobwebs
+Mais vale prevenir do que remediar | a man in the sun wears three hats, a straw rain cape and pillows tied all round him, next to one with a bandaged head
+Mais depressa se apanha um mentiroso do que um coxo | a lame man with a crutch hops past calmly as villagers catch a running man with a very long nose
+A mentira tem perna curta | a liar with a grand hat and tiny short legs runs in vain from an old woman who grabs his collar
+A ocasião faz o ladrão | a respectable gentleman tiptoes off with a ham from an unwatched market stall and looks round
+@ g19 | 0.435 0.810 0.184 | 48 | open ground between the scenes that are already there
+Ladrão que rouba a ladrão tem cem anos de perdão | a thief with a sack lifts a purse from the sack of a second thief who is busy with a lock
+Casa roubada, trancas à porta | a man nails ten bars and locks on the door of a small shed whose side wall is gone and whose inside is empty
+@ g20 | 0.745 0.290 0.140 | 19 | open ground between the scenes that are already there
+Casa onde não há pão, todos ralham e ninguém tem razão | a whole family shouts and points fingers round a table with one empty bread basket
+A galinha da vizinha é sempre melhor do que a minha | a woman with a fat hen under her arm stares with envy over a wall at her neighbour's scrawny hen
+A união faz a força | ten tiny children pull one rope together and drag a huge ox backward
+O barato sai caro | a man sits on the ground among the pieces of a cheap collapsed chair and pays a carpenter with a full purse
+Nem tudo o que luz é ouro | a man bites a shiny yellow pebble and holds his jaw, with a barrow of the same pebbles beside him
+Nem oito nem oitenta | a man between a table with one single olive and a table that breaks under a mountain of olives holds up a modest bowl
+@ g21 | 0.000 0.810 0.184 | 48 | open ground between the scenes that are already there
+Roupa suja lava-se em casa | a housewife pulls a giant wash tub of dirty shirts through her door and shoos away curious neighbours
+Guardado está o bocado para quem o há de comer | a crowd leaps for a cake on a high pole and the cake falls in the lap of a small child who sits quietly
+@ g22 | 0.630 0.450 0.153 | 30 | open ground between the scenes that are already there
+Não há fome que não dê em fartura | a very thin man stares at an avalanche of sausages, loaves and cheeses that rolls toward him
+Não há bela sem senão | a beautiful lady in fine lace lifts her hem and shows one enormous hairy foot
+Não há duas sem três | a man with two bumps on his head looks up in fear at a third flowerpot that falls
+Não há fumo sem fogo | a boy sits on a barrel lid to hide a fire, and thick smoke pours out between his legs
+@ g23 | 0.605 0.810 0.184 | 48 | open ground between the scenes that are already there
+Não deixes para amanhã o que podes fazer hoje | a man sleeps in a hammock under a mountain of unwashed plates that leans over him
+Não se fazem omeletas sem ovos | a cook proudly tosses an empty frying pan while his hungry guests look at a hen with an empty nest
+@ g24 | 0.820 0.810 0.184 | 48 | open ground between the scenes that are already there
+Não ponhas o carro à frente dos bois | two puzzled oxen push a wooden cart with their foreheads while the driver scratches his head
+Ovelha que berra, bocado que perde | a sheep bleats with a wide open mouth and a tuft of grass drops out, which its neighbour eats
+@ g25 | 0.835 0.630 0.169 | 40 | open ground between the scenes that are already there
+De boas intenções está o inferno cheio | small red devils stack gift boxes and flowers down a smoking trapdoor that is already full to the brim
+De pequenino se torce o pepino | a gardener gently bends a tiny cucumber into a curl beside a small boy who learns to bow

@@ -1,0 +1,4 @@
+{"lang":"en-US","name":"United States","order":4,"title":"American Proverbs",
+"lede":"{{count}} sayings acted out word for word in one old American town.",
+"desc":"One huge painting of a 19th-century American prairie town, where people act out American sayings word for word. Zoom in and find them all.",
+"ui":{"scene":"Scene {i} of {n}","prev":"Previous","next":"Next","share":"Copy link","copied":"Link copied","close":"Close","find":"Find a saying","hint":"dog, wagon, pie…","none":"No such saying in this town. Try a shorter word.","zin":"Zoom in","zout":"Zoom out","home":"Whole painting","marks":"Show or hide the rings","full":"Full screen","list":"All sayings","how":"Scroll or pinch to zoom. Press a ring to read."}}

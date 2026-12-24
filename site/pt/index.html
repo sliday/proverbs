@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Provérbios portugueses: Quantos reconhece?</title>
+<meta name="description" content="Um enorme quadro de uma aldeia portuguesa onde as pessoas representam provérbios à letra. Amplie e descubra-os.">
+<meta property="og:title" content="Provérbios portugueses: Quantos reconhece?">
+<meta property="og:description" content="Um enorme quadro de uma aldeia portuguesa onde as pessoas representam provérbios à letra. Amplie e descubra-os.">
+<meta property="og:image" content="https://sliday-proverbs.vercel.app/pt/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#231a12">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23a53a22'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23f3e6c8' stroke-width='3'/></svg>">
+<link rel="preload" href="/fonts/im-fell-dw-pica-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main id="map" aria-label="Zoomable painting"></main>
+
+<header class="title">
+  <div class="intro">
+    <p class="land">Provérbios portugueses</p>
+    <h1>Quantos reconhece?</h1>
+    <p id="how">Neste único quadro há 138 provérbios e expressões. Toque numa cena e escreva o provérbio. Tem 3 tentativas para cada um.</p>
+    <p id="by" class="by" hidden></p>
+    <nav class="lands"><a href="/en/" lang="en">England</a><a href="/pl/" lang="pl">Polska</a><a href="/uk/" lang="uk">Україна</a><a href="/us/" lang="en-US">United States</a><a href="/fr/" lang="fr">France</a><a href="/de/" lang="de">Deutschland</a><a href="/it/" lang="it">Italia</a><a href="/es/" lang="es">España</a><a href="/pt/" lang="pt" aria-current=page>Portugal</a><a href="/nl/" lang="nl">Nederland</a></nav>
+  </div>
+  <div class="hud">
+    <p id="score" aria-live="polite"></p>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="acts"><button id="give">Desisto, mostrar tudo</button><button id="results" hidden>O meu resultado</button></div>
+  </div>
+</header>
+
+<nav class="tools" aria-label="Map controls">
+  <button id="zin" aria-label="Ampliar" title="Ampliar (+)"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button id="zout" aria-label="Reduzir" title="Reduzir (-)"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button id="home" aria-label="Quadro completo" title="Quadro completo (0)"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM8 10h8v4H8z"/></svg></button>
+  <button id="marks" aria-label="Mostrar ou ocultar marcas" aria-pressed="true" title="Mostrar ou ocultar marcas (H)"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+  <button id="full" aria-label="Ecrã inteiro" title="Ecrã inteiro (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button id="list" aria-label="Todos os provérbios" aria-expanded="false" aria-controls="index" title="Todos os provérbios (/)"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+</nav>
+
+<article id="card" class="card" hidden>
+  <button id="close" class="x" aria-label="Quase."><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <form id="play" autocomplete="off">
+    <h2><label for="g">Que provérbio é este?</label></h2>
+    <div class="try"><input id="g" maxlength="140" placeholder="Escreva o provérbio" enterkeyhint="go" autocapitalize="sentences" spellcheck="false"><button id="go">Tentar</button></div>
+    <p class="left"><span id="pips" aria-hidden="true"></span><span id="left"></span></p>
+    <p id="say" aria-live="polite"></p>
+    <div class="walk"><button type="button" id="skip">Saltar</button><button type="button" id="friend" class="quiet">Perguntar a um amigo</button></div>
+  </form>
+  <div id="read">
+    <p id="stamp"></p>
+    <h2 id="p"></h2>
+    <p id="m"></p>
+    <div class="walk"><button id="prev">Anterior</button><button id="next">Seguinte</button><button id="share" class="quiet">Copiar ligação</button></div>
+  </div>
+</article>
+
+<aside id="index" class="index" hidden aria-label="Todos os provérbios">
+  <label for="q">Procurar um provérbio</label>
+  <input id="q" type="search" placeholder="gato, burro, peixe…" autocomplete="off">
+  <ol id="rows"></ol>
+</aside>
+
+<dialog id="end">
+  <button id="shut" class="x" aria-label="Quase."><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <img id="pic" alt="" width="1080" height="1350">
+  <div>
+    <h2 id="done"></h2>
+    <p id="rank"></p>
+    <button id="dare" class="main">Desafiar amigos</button>
+    <p class="links"><a id="x" target="_blank" rel="noopener">X</a><a id="wa" target="_blank" rel="noopener">WhatsApp</a><a id="tg" target="_blank" rel="noopener">Telegram</a><button id="copy">Copiar ligação</button><a id="save" download="proverbs.png">Guardar imagem</a></p>
+    <button id="again" class="quiet">Jogar outra vez</button>
+  </div>
+</dialog>
+<dialog id="sure"><p>Mostrar todas as respostas e acabar o jogo?</p><div class="walk"><button id="yes">Mostrar tudo</button><button id="no" class="quiet">Continuar a jogar</button></div></dialog>
+
+<noscript><img src="/pt/painting.jpg" alt="Provérbios portugueses" style="width:100%"></noscript>
+<script src="/vendor/openseadragon.min.js"></script>
+<script src="/pt/scenes.js"></script>
+<script>window.UI={"scene": "Cena {i} de {n}", "prev": "Anterior", "next": "Seguinte", "share": "Copiar ligação", "copied": "Ligação copiada", "close": "Quase.", "find": "Procurar um provérbio", "hint": "gato, burro, peixe…", "none": "Esse provérbio não existe nesta aldeia. Experimente uma palavra mais curta.", "zin": "Ampliar", "zout": "Reduzir", "home": "Quadro completo", "marks": "Mostrar ou ocultar marcas", "full": "Ecrã inteiro", "list": "Todos os provérbios", "how": "Desloque ou belisque para ampliar. Prima uma marca para ler.", "goal": "Quantos reconhece?", "howto": "Neste único quadro há 138 provérbios e expressões. Toque numa cena e escreva o provérbio. Tem 3 tentativas para cada um.", "ask": "Que provérbio é este?", "ph": "Escreva o provérbio", "guess": "Tentar", "left": "Tentativas restantes: {n}", "think": "A olhar para o quadro…", "right": "Sim, é esse!", "wrong": "Não.", "out": "Sem mais tentativas. Era:", "skip": "Saltar", "friend": "Perguntar a um amigo", "give": "Desisto, mostrar tudo", "sure": "Mostrar todas as respostas e acabar o jogo?", "yes": "Mostrar tudo", "no": "Continuar a jogar", "score": "{n} de {t} certos", "mine": "Acertei {n} de {t}", "done": "Acertou {n} de {t}", "all": "Acertou todos!", "beat": "Consegue fazer melhor?", "cardq": "E este, sabe qual é?", "stuck": "Não chego lá. Ajuda!", "again": "Jogar outra vez", "challenge": "Desafiar amigos", "save": "Guardar imagem", "by": "Resultado a bater: {n}. Consegue?", "by0": "Alguém ficou preso aqui. Pode ajudar?", "err": "O juiz não respondeu. Esta tentativa não conta.", "empty": "Os provérbios certos ficam aqui.", "text": "Acertei {n} de {t} provérbios escondidos num só quadro. Consegue fazer melhor?", "textq": "Que provérbio é este? Não chego lá.", "results": "O meu resultado", "ranks": ["De passagem", "Ajuda na cavalariça", "Voz do mercado", "Alma da taberna", "Voz da experiência", "Braço direito de Bruegel"]};window.LAND="pt"</script>
+<script src="/app.js"></script>
+</body>
+</html>

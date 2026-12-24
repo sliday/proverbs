@@ -1,0 +1,27 @@
+@ f0 | 0.450 0.160 0.111 | 15 | fields and hills in the distance
+Tall in the saddle | a cowboy with legs as long as stilts sits on a small horse, and his hat touches the branches
+@ g1 | 0.500 0.420 0.128 | 17 | open ground between the scenes that are already there
+Running around like a chicken with its head cut off | a frantic man with a chicken costume of feathers runs in circles with his collar pulled right up over his head
+It's a dog-eat-dog world | dogs in business vests sit in a circle at a table, and each one nibbles the tail of the next dog
+Sticking to your guns | a stubborn man is glued with sticky tar to two old muskets, and three friends pull at his coat
+Quick on the draw | an artist in a cowboy hat sketches at an easel so fast that pencils fly, and his model has only begun to sit
+Burying the hatchet | two old enemies lay a small axe in a hole and shake hands as a boy shovels the earth
+Flying off the handle | an axe head shoots off its handle past a woodcutter's hat, and his furious wife shouts with raised fists
+@ g2 | 0.340 0.840 0.158 | 34 | open ground between the scenes that are already there
+Let the chips fall where they may | a woodcutter swings his axe with closed eyes, and wood chips rain on the hats and soup of the people around
+Knock on wood | a nervous man raps with his knuckles on the wooden head of his friend, who has a barrel on top
+Like a bump on a log | a lazy boy sits stiff and round on a fallen log between two real knots of the same shape
+As easy as falling off a log | a line of cheerful people tips one by one backward off a big log on the grass
+If all you have is a hammer, everything looks like a nail | a man with a large hammer swings at a cucumber, a boiled egg and a teapot in a row, with nails nowhere
+@ g3 | 0.525 0.840 0.158 | 34 | open ground between the scenes that are already there
+Throwing a monkey wrench into the works | a laughing man tosses a big iron wrench in the gears of a threshing machine, and straw bursts out
+A chip on your shoulder | a scowling boy balances a big wood chip on his shoulder and dares other boys to knock it off
+Between hay and grass | a skinny teenage boy stands puzzled between a haystack and a green lawn, too big for his short trousers
+Hitting the hay | a yawning farmer in a nightshirt punches a haystack with his fist
+Cute as a button | a crowd coos at a huge pink-cheeked smiling button that lies in a baby carriage
+@ g4 | 0.270 0.710 0.149 | 30 | open ground between the scenes that are already there
+The best thing since sliced bread | people kneel in wonder round a loaf that a baker cuts in neat slices, as a sunbeam lights it
+Stubborn as a mule | a mule sits on its haunches with crossed forelegs as five men push and pull it with ropes
+The whole nine yards | two girls unroll a bolt of cloth that runs far over the ground, round a cow and up a tree
+Riding shotgun | a man sits astride a giant shotgun with a saddle on it, next to a stagecoach driver
+Rode hard and put away wet | an exhausted dripping horse with wild hair leans on a stable post beside a rider in the same state

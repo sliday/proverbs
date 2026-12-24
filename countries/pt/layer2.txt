@@ -1,0 +1,32 @@
+@ g0 | 0.300 0.840 0.158 | 57 | open ground between the scenes that are already there
+De médico e de louco todos temos um pouco | a man wears half a doctor's black coat and half a jester's suit and takes his own pulse
+Depois da tempestade vem a bonança | half a man stands under a small black raincloud with an umbrella, his other side is in sun with butterflies
+@ g1 | 0.545 0.840 0.158 | 57 | open ground between the scenes that are already there
+Dá Deus nozes a quem não tem dentes | a toothless old man sits before a heap of walnuts and shows his bare gums
+Engolir sapos | a polite man at a dinner table swallows a big green frog, its legs still out of his lips, as his master talks
+@ g2 | 0.630 0.370 0.124 | 28 | open ground between the scenes that are already there
+Fazer uma tempestade num copo de água | a man clings to the table in terror as a tiny storm with waves and lightning rages in one drinking glass
+Meter o nariz onde não se é chamado | a man with a metre-long nose pokes it into the soup pot of a couple who sit at dinner
+Partir a loiça toda | a triumphant dancer kicks a whole market stall of painted plates into the air and the crowd applauds
+Pôr a carne toda no assador | a man heaps a whole cow's worth of joints and hams on one tiny grill that sags in the middle
+Vender gato por lebre | a market seller offers a cat with long false hare ears tied on its head to a suspicious buyer
+Matar dois coelhos de uma cajadada | a shepherd swings one long crook and two rabbits topple over dizzily with stars round their heads
+@ g3 | 0.855 0.680 0.147 | 49 | open ground between the scenes that are already there
+Ter macaquinhos no sótão | a man lifts the top of his head like a lid and tiny monkeys dance and swing inside
+Estar com os azeites | a furious man sits with crossed arms and olive oil drips from his hair and ears, with oil jars round him
+@ g4 | 0.550 0.540 0.137 | 40 | open ground between the scenes that are already there
+Ficar a ver navios | a man in his wedding suit sits on a hill of luggage with a spyglass, and all the ships sail away
+Dar com os burros na água | a driver stands on the road and tears his hair as his two loaded donkeys sit in a deep puddle
+Pão, pão, queijo, queijo | a stern man sets loaves on the left table and round cheeses on the right table with a rope between them
+@ g5 | 0.640 0.720 0.150 | 51 | open ground between the scenes that are already there
+Pagar o pato | a poor bystander empties his purse to a cook while the real eater sneaks off with a roast duck leg
+Tirar o cavalinho da chuva | a man leads a tiny soaked horse from under one small raincloud to a dry shed
+@ g6 | 0.760 0.310 0.120 | 23 | open ground between the scenes that are already there
+Fazer das tripas coração | a man at a butcher's table shapes a long string of sausages into a big heart with a brave face
+Meter a pata na poça | a goose in a bonnet steps with one big foot into a mud puddle and splashes a well-dressed family
+Muita parra e pouca uva | a grower drowns in giant vine leaves and holds up one single tiny grape
+Procurar agulha em palheiro | a man is waist-deep in a scattered haystack with a candle and huge spectacles
+Chover no molhado | a man with a watering can waters a drenched friend who already stands in a puddle under a raincloud
+Ter o rei na barriga | a haughty man struts with a huge belly, and a small crowned king looks out through his unbuttoned waistcoat
+@ g7 | 0.490 0.390 0.126 | 29 | open ground between the scenes that are already there
+Quem tem boca vai a Roma | a pilgrim with a giant open mouth asks the way, and ten villagers all point down the same road

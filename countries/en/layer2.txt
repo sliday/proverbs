@@ -1,0 +1,45 @@
+# second pass: offset crops over the borders of the first pass
+@ x_lane | 0.24 0.46 0.22 | 29 | the lane between the tavern and the barn
+A fool and his money are soon parted | a jester in cap and bells gladly hands his full purse to a grinning trickster with three cups
+You scratch my back and I'll scratch yours | two bare-backed old men stand back to front in a ring and scratch each other's backs
+A watched pot never boils | an old woman sits with chin in hands and stares at a cold pot on a small fire, cobwebs on her hat
+All that glitters is not gold | an alchemist bites a shiny yellow lump and breaks a tooth, a heap of painted stones beside him
+@ x_fore | 0.21 0.78 0.22 | 34 | the rutted road in the foreground
+Pulling yourself up by your own bootstraps | a man floats a foot above the ground as he pulls up hard on the straps of his own boots
+Ants in your pants | a man hops wildly and holds his breeches while big ants march in and out of them
+The final nail in the coffin | a carpenter hammers a last huge nail in a plain coffin, whose lid is lifted by a hand from inside
+Like pulling teeth | a barber with his foot on a patient's chest pulls one tooth with a rope and pliers
+@ x_yard | 0.45 0.46 0.20 | 30 | the square between the barn and the tower
+Beating about the bush | a man walks round a bush and beats all round it with a stick, but never the bush, while a hare looks out of it
+Leaving no stone unturned | a man on his knees turns over stones, a long trail of turned stones behind him
+Putting your foot in your mouth | a man sits on the ground with his own whole foot in his mouth, a lady beside him is shocked
+Pulling the wool over someone's eyes | a wife pulls a thick woollen fleece down over her husband's eyes while a lover tiptoes away
+Keeping your ear to the ground | a man lies flat with one very large ear pressed to the earth
+@ x_hills | 0.38 0.01 0.22 | 12 | the sky, distant hills and fields behind the church
+Once in a blue moon | a small round blue moon with a sleepy face hangs in the sky, and three peasants point up at it
+Chasing rainbows | a man with a net runs after the end of a small pale rainbow, where a pot of gold stands
+A wild goose chase | five men in a line run across a field after one goose that looks back at them
+Between a rock and a hard place | a man is squeezed between two huge boulders, only his arms and red face free
+@ x_garden | 0.55 0.30 0.17 | 25 | the garden lane and fences by the cottages
+Leading someone up the garden path | a smiling girl leads a dreamy man by a ribbon tied to his nose along a garden path that ends in a thorn hedge
+You can't get blood out of a stone | two men turn a big wooden screw press with only a grey stone in it and an empty cup below
+Too big for his boots | a proud man struts in torn boots from which giant bare toes burst out
+Wearing your heart on your sleeve | a sighing young man has a big red heart sewn on his upper sleeve, and a crow looks at it
+@ x_bank | 0.79 0.43 0.19 | 25 | the right-hand river bank
+A red herring | a sly boy drags a bright red fish on a string across the path, and a pack of hounds follows it the wrong way
+Birds of a feather flock together | a row of identical fat birds in identical small ruffs sit pressed together on a fence, one odd bird sits alone
+Teaching your grandmother to suck eggs | a know-all boy with a pointer lectures an old woman who calmly sucks an egg, many empty shells at her feet
+Fishing in troubled waters | a man fishes from the bank in water that a second man stirs up with a big pole
+@ x_reeds | 0.65 0.58 0.18 | 29 | the lane between shed, jetty and farmyard
+Walking on eggshells | a husband tiptoes barefoot over a carpet of white eggshells past his cross wife with a ladle
+Gilding the lily | a painter covers a tall white lily with gold paint
+Paying through the nose | a customer bends over a merchant's table and gold coins drop from his nostrils in a dish
+Making a silk purse out of a sow's ear | a tailor measures the ear of a patient sow, with a pink silk purse in his other hand
+@ x_hedge | 0.13 0.18 0.16 | 22 | the hedge between mill hill and orchard
+Not seeing the wood for the trees | a traveller with a big map stands with his nose against a tree trunk
+Running with the hare and hunting with the hounds | one man in a coat half hare-fur half hunting-green runs beside a hare and blows a horn to the dogs behind
+Wild horses wouldn't drag it out of me | two horses pull ropes on a man who holds both hands over his mouth
+@ x_beach | 0.57 0.09 0.16 | 19 | the sandy beach and bay
+A house built on sand | a mason proudly finishes a small brick house that already tilts and sinks in the beach sand
+Time and tide wait for no man | a king on a throne at the water's edge holds up his hand to stop the waves, which wet his feet, a sand-glass beside him
+The world is your oyster | a happy man stands in a giant open oyster shell and lifts a pearl as large as his head

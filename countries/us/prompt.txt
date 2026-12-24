@@ -1,0 +1,12 @@
+Image 1 is one crop of a huge oil painting of an old American small town at the edge of the prairie, in the tradition of 19th-century American genre painting (George Caleb Bingham, William Sidney Mount, Winslow Homer). The place is the rural United States, 1850s to 1880s. It shows {where}. Image 2 shows only how American genre painters paint faces, cloth and light: never copy its people or buildings.
+
+Edit Image 1 as a strict local inpaint. Same camera, same framing, same zoom, same buildings in the same place, same colours. Keep a band of about 7% along all four edges exactly as it is. Keep every person, animal and object that is already there.
+
+Add these {n} separate small scenes. Each one must be complete, readable at a glance, and acted out literally:
+{items}
+
+Composition: spread the scenes over the whole crop at natural, irregular places on the ground, on roofs, in windows, on water or in the sky as each one needs. Not in rows, not in a grid. Let them overlap in depth a little, some partly behind walls, carts or other people, as in a crowded genre picture. Do not merge two scenes in one, do not leave one out, do not paint one twice.
+Scale: a standing adult is about {pct}% of the image height, a bit smaller higher up in the picture. Scenes stand close together and fill the ground: little bare earth stays between scenes, yet every scene still reads separately.
+Proportions matter: people at the same depth have the same height; people higher up in the picture (further away) are smaller; an adult is never taller than a normal door of the nearest house and must fit through it; match the size of people who are already painted at that depth; children are clearly smaller; horses, cows, dogs, cats, hens and tools have true natural size next to a person unless the scene says giant or tiny.
+Style: American townsfolk, farmers, boatmen and cowboys of the 19th century: homespun shirts, suspenders, denim and wool trousers, vests, straw hats, slouch hats, some top hats, boots or bare feet, calico dresses, aprons, sunbonnets; people of varied backgrounds, all shown with equal dignity and warmth; expressive, funny faces; rich realistic oil brushwork, clear golden afternoon light, soft contact shadows on the ground.
+No text, no letters, no labels, no numbers, no frame, nothing modern.

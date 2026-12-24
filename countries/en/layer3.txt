@@ -1,0 +1,67 @@
+@ r0 | 0.115 0.490 0.172 | 29 | roofs and upper walls
+To shout it from the rooftops | a man on a chimney shouts through his hands to the whole village
+Like a cat on hot bricks | a cat hops on glowing red bricks beside a chimney, all four paws in the air
+If it isn't broken, don't fix it | a man with a hammer mends a perfect roof and has made a big hole in it
+To climb the greasy pole | men slide down over each other on a tall greased pole with a ham at the top
+A burnt child dreads the fire | a child with a bandaged hand hides behind a chimney from one small candle
+@ w1 | 0.860 0.130 0.145 | 12 | water and its banks
+All in the same boat | a king, a beggar, a monk and a pig sit together in one small leaking boat
+Don't change horses in midstream | in the middle of the shallow water a man falls between two horses as he steps from one to the other
+As slippery as an eel | a man hugs a giant eel that slides up out of his arms
+Any port in a storm | a bishop climbs from the water through the door of a floating dog kennel
+Like a duck to water | a baby swims happily behind a row of ducklings
+To dip a toe in the water | an elegant lady lifts her skirts and dips one single toe in the river
+@ w2 | 0.725 0.150 0.147 | 12 | water and its banks
+To miss the boat | a man with two bags leaps from the bank, too late, after a boat
+To fish for compliments | a vain lady fishes with a rod in front of kneeling admirers who hold up flowers
+It never rains but it pours | a man under one small raining cloud tips water from his hat, a bucket falls on him also
+To swallow it hook, line and sinker | a man with a fishing hook, line and weight hanging from his mouth is reeled in by a smiling fish
+@ k3 | 0.590 0.010 0.172 | 23 | the sky
+To cry for the moon | a child on a roof reaches up and weeps at a pale thin moon with a face
+Up with the lark | a yawning man in a nightcap flies through the sky held up by a large lark
+Time flies | an hourglass with feathered wings flies past and an old man runs after it
+The sky is the limit | a man at the top of a very long swaying ladder knocks his head on the blue sky
+@ f4 | 0.000 0.140 0.149 | 11 | fields and hills in the distance
+To sow your wild oats | a laughing young man throws oats by the handful over his shoulder as he dances with two girls
+To cry wolf | a shepherd boy shouts and points at nothing, and the villagers walk away while a real wolf sits behind him
+As mad as a March hare | two hares box on their hind legs, one wears a fool's cap
+You can't run before you can walk | a baby tries to run in giant boots and falls
+Out to grass | an old horse in a nightcap sits in an armchair in a meadow and chews
+Faith will move mountains | a small old woman pushes a whole green hill with one hand
+@ f5 | 0.270 0.130 0.149 | 11 | fields and hills in the distance
+A nod is as good as a wink to a blind horse | a man winks at a horse with a blindfold
+The bigger they are, the harder they fall | a giant falls flat on his back, and a small boy stands beside him with a sling
+@ g6 | 0.420 0.210 0.153 | 12 | open ground between the scenes that are already there
+Putting the cart before the horse | a loaded cart stands in front and a brown horse behind it pushes the cart's back board with its forehead, nose against the wood, the driver scratches his head
+A skeleton in the cupboard | a nervous man leans with his whole weight against the doors of a big wooden wardrobe that stands outdoors, a skeleton's head, arm and leg stick out of the gap
+Hanging on by the skin of your teeth | a thick rope is stretched high between two posts, and a man hangs from it only by his teeth, arms and legs spread in the air
+All that glitters is not gold | an alchemist bites a shiny yellow lump and holds his sore cheek, a sack of painted yellow stones beside him with grey stone showing under the paint
+Penny wise and pound foolish | a miser picks up one small penny with tweezers while a big sack behind him pours coins through a hole
+Don't judge a book by its cover | a scholar kicks away a shabby muddy book that shines with golden light between its pages
+@ g7 | 0.010 0.640 0.195 | 35 | open ground between the scenes that are already there
+The pen is mightier than the sword | a small clerk with a man-high goose quill makes an armoured knight kneel
+Money burns a hole in his pocket | a dancing man slaps at his breeches pocket, from which flames and hot coins fall
+Every rose has its thorn | a lover offers a rose and howls, his thumb full of big thorns
+Make your bed and lie in it | a man lies stiff in a bed full of stones that he made up himself in the open street
+@ g8 | 0.265 0.590 0.190 | 33 | open ground between the scenes that are already there
+It takes two to make a quarrel | two red-faced women pull each other's caps, noses almost touching
+If the cap fits, wear it | a man tries on a fool's cap with donkey ears before a mirror and it fits him exactly
+One swallow does not make a summer | a shivering man in only his shirt stands in snow on a tiny patch of ground and points happily at a single swallow
+Empty vessels make the most noise | a loud man with an open lid on his hollow head bangs two empty barrels, people cover their ears
+@ g9 | 0.510 0.380 0.169 | 22 | open ground between the scenes that are already there
+A leopard cannot change its spots | a leopard sits in a washtub while a woman scrubs its spots in vain with a brush
+Set a thief to catch a thief | a masked thief with a sack chases another masked thief with a sack
+The devil finds work for idle hands | a grinning little devil gives a hammer to a lazy youth who leans on a post beside a window
+Give the devil his due | a man counts coins into the clawed hand of a polite horned devil with a ledger
+He who pays the piper calls the tune | a fat man drops coins in a piper's hat and dictates with a raised finger
+Practise what you preach | a drunken friar with a mug lectures a boy about an empty mug
+@ g10 | 0.795 0.790 0.209 | 41 | open ground between the scenes that are already there
+Actions speak louder than words | a big talker gestures in vain while a quiet woman lifts a fallen man from the mud
+Honey catches more flies than vinegar | one man with a honey pot is covered with happy flies, the man beside him holds a vinegar jug and has none
+@ g11 | 0.590 0.170 0.149 | 11 | open ground between the scenes that are already there
+A fly in the ointment | an apothecary lifts one enormous black fly by the leg from a jar of white cream
+Like a red rag to a bull | a boy shakes a red cloth at a snorting bull
+Many a slip between cup and lip | a man lifts a goblet to his mouth and trips, the wine flies over his face
+The proof of the pudding is in the eating | a judge-like man with a napkin tastes a huge round steaming pudding
+An empty sack cannot stand upright | a thin hungry man folds over like an empty sack that lies beside him
+Hunger is the best sauce | a ragged man eats an old boot with delight, a knife and fork in his hands

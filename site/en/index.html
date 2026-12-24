@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>English Proverbs: How many can you name?</title>
+<meta name="description" content="One huge painted village in the manner of Pieter Bruegel the Elder, where people act out English proverbs word for word. Zoom in and find them.">
+<meta property="og:title" content="English Proverbs: How many can you name?">
+<meta property="og:description" content="One huge painted village in the manner of Pieter Bruegel the Elder, where people act out English proverbs word for word. Zoom in and find them.">
+<meta property="og:image" content="https://sliday-proverbs.vercel.app/en/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#231a12">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%23a53a22'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23f3e6c8' stroke-width='3'/></svg>">
+<link rel="preload" href="/fonts/im-fell-dw-pica-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main id="map" aria-label="Zoomable painting"></main>
+
+<header class="title">
+  <div class="intro">
+    <p class="land">English Proverbs</p>
+    <h1>How many can you name?</h1>
+    <p id="how">257 proverbs are acted out in this one painting. Tap a scene and type the saying. You get 3 guesses for each.</p>
+    <p id="by" class="by" hidden></p>
+    <nav class="lands"><a href="/en/" lang="en" aria-current=page>England</a><a href="/pl/" lang="pl">Polska</a><a href="/uk/" lang="uk">Україна</a><a href="/us/" lang="en-US">United States</a><a href="/fr/" lang="fr">France</a><a href="/de/" lang="de">Deutschland</a><a href="/it/" lang="it">Italia</a><a href="/es/" lang="es">España</a><a href="/pt/" lang="pt">Portugal</a><a href="/nl/" lang="nl">Nederland</a></nav>
+  </div>
+  <div class="hud">
+    <p id="score" aria-live="polite"></p>
+    <div class="bar"><i id="bar"></i></div>
+    <div class="acts"><button id="give">I give up, show all</button><button id="results" hidden>My score</button></div>
+  </div>
+</header>
+
+<nav class="tools" aria-label="Map controls">
+  <button id="zin" aria-label="Zoom in" title="Zoom in (+)"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+  <button id="zout" aria-label="Zoom out" title="Zoom out (-)"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button id="home" aria-label="Whole painting" title="Whole painting (0)"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM8 10h8v4H8z"/></svg></button>
+  <button id="marks" aria-label="Rings on or off" aria-pressed="true" title="Rings on or off (H)"><svg viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.500 12 21.500 12 18 18.500 12 18.500 2.500 12 2.500 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+  <button id="full" aria-label="Full screen" title="Full screen (F)"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button id="list" aria-label="All proverbs" aria-expanded="false" aria-controls="index" title="All proverbs (/)"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></button>
+</nav>
+
+<article id="card" class="card" hidden>
+  <button id="close" class="x" aria-label="Close."><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <form id="play" autocomplete="off">
+    <h2><label for="g">Which proverb is this?</label></h2>
+    <div class="try"><input id="g" maxlength="140" placeholder="Type the proverb" enterkeyhint="go" autocapitalize="sentences" spellcheck="false"><button id="go">Guess</button></div>
+    <p class="left"><span id="pips" aria-hidden="true"></span><span id="left"></span></p>
+    <p id="say" aria-live="polite"></p>
+    <div class="walk"><button type="button" id="skip">Skip</button><button type="button" id="friend" class="quiet">Ask a friend</button></div>
+  </form>
+  <div id="read">
+    <p id="stamp"></p>
+    <h2 id="p"></h2>
+    <p id="m"></p>
+    <div class="walk"><button id="prev">Previous</button><button id="next">Next</button><button id="share" class="quiet">Copy link</button></div>
+  </div>
+</article>
+
+<aside id="index" class="index" hidden aria-label="All proverbs">
+  <label for="q">Find a proverb</label>
+  <input id="q" type="search" placeholder="cat, horse, money…" autocomplete="off">
+  <ol id="rows"></ol>
+</aside>
+
+<dialog id="end">
+  <button id="shut" class="x" aria-label="Close."><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <img id="pic" alt="" width="1080" height="1350">
+  <div>
+    <h2 id="done"></h2>
+    <p id="rank"></p>
+    <button id="dare" class="main">Challenge friends</button>
+    <p class="links"><a id="x" target="_blank" rel="noopener">X</a><a id="wa" target="_blank" rel="noopener">WhatsApp</a><a id="tg" target="_blank" rel="noopener">Telegram</a><button id="copy">Copy link</button><a id="save" download="proverbs.png">Save image</a></p>
+    <button id="again" class="quiet">Play again</button>
+  </div>
+</dialog>
+<dialog id="sure"><p>Show every answer and end the game?</p><div class="walk"><button id="yes">Show all</button><button id="no" class="quiet">Keep playing</button></div></dialog>
+
+<noscript><img src="/en/painting.jpg" alt="English Proverbs" style="width:100%"></noscript>
+<script src="/vendor/openseadragon.min.js"></script>
+<script src="/en/scenes.js"></script>
+<script>window.UI={"scene": "Scene {i} of {n}", "prev": "Previous", "next": "Next", "share": "Copy link", "copied": "Link copied", "close": "Close.", "find": "Find a proverb", "hint": "cat, horse, money…", "none": "No such proverb in this village. Try a shorter word.", "zin": "Zoom in", "zout": "Zoom out", "home": "Whole painting", "marks": "Rings on or off", "full": "Full screen", "list": "All proverbs", "how": "Scroll or pinch to zoom. Press a ring to read.", "goal": "How many can you name?", "howto": "257 proverbs are acted out in this one painting. Tap a scene and type the saying. You get 3 guesses for each.", "ask": "Which proverb is this?", "ph": "Type the proverb", "guess": "Guess", "left": "Guesses left: {n}", "think": "Looking at the picture…", "right": "Yes, that is it!", "wrong": "No.", "out": "No guesses left. It was:", "skip": "Skip", "friend": "Ask a friend", "give": "I give up, show all", "sure": "Show every answer and end the game?", "yes": "Show all", "no": "Keep playing", "score": "{n} of {t} named", "mine": "I named {n} of {t}", "done": "You named {n} of {t}", "all": "You named them all!", "beat": "Can you beat me?", "cardq": "Can you name this one?", "stuck": "I am stuck. Help!", "again": "Play again", "challenge": "Challenge friends", "save": "Save image", "by": "Your friend named {n}. Can you beat that?", "by0": "Your friend is stuck here. Can you help?", "err": "The judge did not answer. This guess does not count.", "empty": "Proverbs that you name go here.", "text": "I named {n} of {t} proverbs hidden in one painting. Can you beat me?", "textq": "Which proverb is this? I am stuck.", "results": "My score", "ranks": ["Passing stranger", "Stable hand", "Market gossip", "Tavern wit", "Village elder", "Bruegel’s right hand"]};window.LAND="en"</script>
+<script src="/app.js"></script>
+</body>
+</html>

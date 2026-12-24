@@ -1,0 +1,39 @@
+@ g0 | 0.480 0.310 0.120 | 14 | open ground between the scenes that are already there
+Mit Kanonen auf Spatzen schießen | three soldiers fire an enormous cannon at one small sparrow that sits calmly on a fence post
+Da liegt der Hase im Pfeffer | a live hare lies in a huge mound of black pepper and sneezes, a cook points at it
+Keine Rose ohne Dornen | a suitor picks a wonderful big red rose and jumps with pain, his coat sleeve hangs on huge thorns
+Mit ihm ist nicht gut Kirschen essen | a grim man with a bowl of cherries spits the stones at the faces of his table guests, who hide behind their hats
+Wenn zwei sich streiten, freut sich der Dritte | two men pull each other's beards in the dust while a third one sneaks off with their roast goose
+Krokodilstränen vergießen | a crocodile in a black mourning veil weeps huge tears in a handkerchief, a duck's hat lies before it
+@ g1 | 0.325 0.600 0.141 | 31 | open ground between the scenes that are already there
+Einen Frosch im Hals haben | a singer holds his swollen throat and a green frog looks out of his open mouth, the choir stares
+Jemandem einen Floh ins Ohr setzen | a sly old woman places a big flea with tongs in the ear of a listening farmer, who already dances about
+Hummeln im Hintern haben | a schoolboy hops from his stool because fat bumblebees fly in and out of the seat of his trousers
+Jemandem die Würmer aus der Nase ziehen | a constable patiently pulls a long worm out of the nose of a silent man on a chair
+Unter dem Pantoffel stehen | a small husband stands bent under a slipper as big as a roof while his wife leans on top of it
+@ g2 | 0.310 0.440 0.130 | 22 | open ground between the scenes that are already there
+Den Gürtel enger schnallen | a thin family stands in a row and each one pulls a belt tight round a tiny waist, the table is bare
+Wie auf glühenden Kohlen sitzen | a nervous man with a pocket watch sits on a heap of red glowing coals and smoke rises from his trousers
+Öl ins Feuer gießen | two people quarrel across a bonfire and a third one smiles and pours a jug of oil on the high flames
+Gebranntes Kind scheut das Feuer | a child with a bandaged thumb hides behind a chair from one tiny candle flame
+Für jemanden die Kastanien aus dem Feuer holen | a singed cat picks hot chestnuts out of a fire for a comfortable monkey with a napkin
+Sein Licht unter den Scheffel stellen | a shy scholar covers a bright shining lamp with a wooden grain measure, rays escape from the cracks
+@ g3 | 0.000 0.720 0.150 | 37 | open ground between the scenes that are already there
+Ein Brett vor dem Kopf haben | a puzzled man with a thick wooden plank tied over his forehead and eyes walks straight into a tree
+Den Löffel abgeben | an old man politely hands his wooden spoon to a skeleton in a black cloak who collects spoons in a basket
+Ihm ist das Herz in die Hose gerutscht | a frightened hunter faces a tiny mouse and a big red heart glows through the knee of his leather trousers
+Zwischen zwei Stühlen sitzen | a man falls with his seat on the ground right between two empty chairs, both chairs tip away
+@ g4 | 0.860 0.620 0.143 | 32 | open ground between the scenes that are already there
+Die Suppe auslöffeln, die man sich eingebrockt hat | a guilty man sits before a tub-sized bowl of grey soup with boots and bread lumps in it, his wife hands him a spoon
+Alter schützt vor Torheit nicht | a white-bearded grandfather in a jester's cap rides a hobby horse in front of serious children
+Man muss das Eisen schmieden, solange es heiß ist | a smith strikes a white-hot horseshoe with flying sparks, a late helper beside him bends over a cold bar in vain
+Eulen nach Athen tragen | a sweating porter in a toga carries a back basket full of owls to a crowd that already has an owl on each shoulder
+Abwarten und Tee trinken | a man in a dressing gown sips tea calmly in an armchair while people run in panic round him with buckets
+@ g5 | 0.575 0.840 0.158 | 43 | open ground between the scenes that are already there
+Das fünfte Rad am Wagen sein | a sad man is tied as a fifth wheel on the side of a coach with four wheels, two couples laugh inside
+Den Ast absägen, auf dem man sitzt | a man sits at the end of a branch of the linden tree and saws it off between himself and the trunk
+Ins Fettnäpfchen treten | a polite gentleman bows to a noble lady and steps with one boot in a little pot of white lard that splashes on her dress
+@ g6 | 0.765 0.560 0.138 | 29 | open ground between the scenes that are already there
+Wasser predigen und Wein trinken | a stout mayor on a barrel praises a glass of water to the crowd while he sucks wine through a long straw behind his back
+Den Kopf in den Sand stecken | a gentleman in a tailcoat kneels with his whole head buried in a sand heap while a bull runs toward him
+Kleinvieh macht auch Mist | tiny chicks, rabbits and mice stand proudly in front of a dung heap as high as a man, a huge ox looks impressed

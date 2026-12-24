@@ -1,0 +1,8 @@
+@ r0 | 0.760 0.630 0.112 | 33 | roofs and upper walls
+Daar kan de schoorsteen niet van roken | a thin man on a roof holds one tiny coin over a cold chimney and looks down it, his family shivers at the window
+@ w1 | 0.880 0.250 0.102 | 17 | water and its banks
+Achter het net vissen | a sad fisherman lowers his small net right behind a huge full net that others have already pulled across the water
+@ f2 | 0.275 0.160 0.098 | 17 | fields and hills in the distance
+Bergen verzetten | a small tireless woman pushes a whole little mountain on a wheelbarrow across the flat meadow
+@ g3 | 0.505 0.320 0.107 | 16 | open ground between the scenes that are already there
+Een vinger in de pap hebben | a sly man sticks one finger in the big porridge pot of a family that eats, and stirs with it

@@ -1,0 +1,138 @@
+@ r0 | 0.145 0.250 0.150 | 11 | roofs and upper walls
+Vom Regen in die Traufe kommen | a man flees from the rain under the eaves of a timbered house and a gutter pours its whole stream on his head
+Die Spatzen pfeifen es von den Dächern | a long row of sparrows on the roof ridge whistle with puffed cheeks, below at the window a man puts a finger to his lips in vain
+Besser ein Spatz in der Hand als eine Taube auf dem Dach | a man on a ladder at the eaves holds a sparrow in his fist and looks up at a fat pigeon on the chimney
+Wenn die Katze aus dem Haus ist, tanzen die Mäuse auf dem Tisch | mice in little skirts dance on a table on the balcony to a mouse fiddler, a cat with a travel bag walks away below
+Nicht alle Tassen im Schrank haben | a wild-haired man at an open window shows a cupboard with one cup, the other cups sit on his head and ears
+Einen Dachschaden haben | a man with a small tiled roof on his head, with a hole and loose tiles in it, leans out of a dormer and grins
+@ r1 | 0.065 0.430 0.150 | 19 | roofs and upper walls
+Jemandem aufs Dach steigen | an angry neighbour with a rolling pin climbs over the roof tiles and scolds down the chimney at a man who peeps out of it
+Mit der Tür ins Haus fallen | a hasty visitor with flowers falls flat in the inn on top of the door he has knocked off its hinges
+Die Wände haben Ohren | large pink human ears grow out of the plaster between the timber beams, next to two whispering women
+Den Teufel an die Wand malen | a frightened man on a ladder paints a big red devil on a white house wall, and the painted devil winks at him
+Das Geld zum Fenster hinauswerfen | a laughing gentleman empties a chest of gold coins out of an upper window, people below catch them in hats
+Jemandem einen Korb geben | a proud girl at a window lowers a basket without a bottom on a suitor with a lute, he falls through it
+@ r2 | 0.000 0.570 0.150 | 28 | roofs and upper walls
+Sich zu weit aus dem Fenster lehnen | a boastful speaker hangs with his whole body out of an attic window, his wife holds him by one boot
+@ w3 | 0.725 0.320 0.142 | 13 | water and its banks
+Stille Wasser sind tief | a quiet shy man stands beside a smooth pool and drops a very long measuring rope in it, a big sea monster smiles deep below
+Steter Tropfen höhlt den Stein | single drops fall from a wooden pipe on a boulder with a deep round hole, an old man with a long beard sits by and counts
+Jemandem das Wasser abgraben | a sly man with a spade digs a side ditch that leads the stream away from his neighbour's mill, whose wheel stands dry
+Ins kalte Wasser springen | a man in a striped nightshirt jumps with a pinched nose from the jetty among floating blocks of ice
+Gegen den Strom schwimmen | one stubborn man in a hat swims up the river while a whole crowd of swimmers and fish comes toward him
+Im selben Boot sitzen | a baron, a beggar, a cook, a pig and a night watchman sit squeezed in one small leaking boat and bail water together
+@ w4 | 0.850 0.460 0.154 | 21 | water and its banks
+Der Fisch stinkt vom Kopf her | a giant fish with a mayor's hat on its green head lies on the bank, and people with clothespins on their noses point at the head
+Im Trüben fischen | a crafty angler stirs up thick brown mud with a pole and pulls a purse from the dirty water with his net
+Das Wasser steht ihm bis zum Hals | a worried merchant stands in the river with only his head and top hat above water and holds unpaid bills high
+Einen dicken Fisch an der Angel haben | a thin angler leans back with all his strength, on his bent rod hangs an enormously fat fish in a gold chain
+Nah am Wasser gebaut haben | a weeping man sits at the window of a tiny house at the river's edge and his streams of tears flow in the river
+Der Klügere gibt nach | two goats meet head to head on a narrow plank over the stream, the one with glasses lies down and lets the other climb over
+@ w5 | 0.750 0.430 0.152 | 19 | water and its banks
+Die Kuh vom Eis holen | men on the bank pull with ropes at a frightened cow that slides with spread legs on a drifting ice floe
+@ k6 | 0.380 0.010 0.150 | 27 | the sky
+Es ist noch kein Meister vom Himmel gefallen | a craftsman in a master's robe with a compass and hammer drops out of the clouds, apprentices below hold out a blanket
+Der Himmel hängt voller Geigen | dozens of violins hang on strings from the clouds, a couple in love floats between them
+Aus allen Wolken fallen | a man with a shocked face tumbles down through three clouds one after the other, each with a hole in his shape
+Eine Schwalbe macht noch keinen Sommer | one lone swallow with a tiny sunshade flies alone through thick falling snowflakes from one dark cloud
+Luftschlösser bauen | a dreamy mason on a cloud lays bricks on a shining castle with many towers that floats in the air
+@ f7 | 0.780 0.110 0.130 | 13 | fields and hills in the distance
+Die Flinte ins Korn werfen | a tired hunter hurls his long gun in a high arc over a golden wheat field and walks away
+Den Wald vor lauter Bäumen nicht sehen | a man with a spyglass stands with his nose against a fir trunk at the forest edge and searches with a map
+Wie man in den Wald hineinruft, so schallt es heraus | a man shouts at the dark firs with cupped hands and a giant mouth among the trees shouts back and blows off his hat
+Wo sich Fuchs und Hase gute Nacht sagen | a fox and a hare in nightshirts with candles shake paws at a lonely forest edge before two tiny beds
+Auf dem Holzweg sein | a confident hiker marches along a road of logs that ends in the middle of nowhere at a wood pile
+Viele Hunde sind des Hasen Tod | one hare with a white flag stands on a hillock, surrounded by a wide ring of a dozen hunting dogs
+@ f8 | 0.000 0.120 0.130 | 13 | fields and hills in the distance
+Der Glaube versetzt Berge | a small calm old woman pushes a whole rocky hill across the field with one finger, a farmer drops his hoe
+Wie der Ochs vorm Berg stehen | an ox with a travelling hat stands with its nose against a steep hill and scratches its head with a hoof
+Die Spreu vom Weizen trennen | a farmer tosses grain in the air from a flat basket, gold grains fall on a cloth and the chaff blows on a sneezing man
+Wer Wind sät, wird Sturm ernten | a sower throws small puffs of wind from his seed bag in the furrows, behind him tall whirlwinds grow and tear off his hat
+@ g9 | 0.335 0.480 0.156 | 22 | open ground between the scenes that are already there
+Viele Köche verderben den Brei | seven cooks in white caps fight over one big pot of porridge with salt, ladles and an old boot, thick porridge spills over the rim
+Man soll den Tag nicht vor dem Abend loben | a man raises his mug and cheers at the morning sun while a black little storm cloud creeps up right behind his back
+Wer andern eine Grube gräbt, fällt selbst hinein | a man with a spade tumbles head first in the pit he has dug, his intended victim strolls past with a flower
+Einem geschenkten Gaul schaut man nicht ins Maul | a horse with a huge red gift bow, a man holds its lips apart and studies the teeth with a magnifying glass, the giver looks hurt
+Man soll das Fell des Bären nicht verteilen, bevor er erlegt ist | two hunters with tape and chalk mark out portions on the back of a living brown bear that turns round and stares at them
+Morgenstund hat Gold im Mund | a man in a nightshirt and nightcap yawns at the rising sun and gold coins pour out of his wide open mouth
+@ g10 | 0.330 0.630 0.169 | 29 | open ground between the scenes that are already there
+Der frühe Vogel fängt den Wurm | a cheerful blackbird in a nightcap pulls a long worm from the grass while other birds still snore in a row on a fence
+Die Katze im Sack kaufen | a buyer pays a grinning market trader for a tied sack, a cat's tail and one angry paw stick out of it
+Wie man sich bettet, so liegt man | a man lies in pain on a bed that he has filled himself with logs, stones and thistles, his neighbour sleeps on thick feathers
+Der Krug geht so lange zum Brunnen, bis er bricht | a girl at the stone fountain holds only the handle of a big clay jug, the jug lies in pieces in a puddle
+Kleider machen Leute | a poor tailor in a splendid velvet coat is bowed to by a whole row of citizens, his bare patched trousers show behind
+Perlen vor die Säue werfen | an elegant lady scatters long strings of white pearls in a trough in front of three muddy pigs
+@ g11 | 0.805 0.630 0.169 | 29 | open ground between the scenes that are already there
+Den Bock zum Gärtner machen | a billy goat in a green gardener's apron and straw hat holds a watering can and eats all the cabbages of the garden
+Da liegt der Hund begraben | a man with a spade points at a small grave mound with a bone on it, from which a dog's tail sticks out
+Schlafende Hunde soll man nicht wecken | a boy tiptoes with a trumpet to the ear of an enormous sleeping dog, his mother waves in fright
+Hunde, die bellen, beißen nicht | a big dog without a single tooth barks wildly, a small child strokes its nose without fear
+Jemandem einen Bären aufbinden | a grinning joker ties a live brown bear with ropes on the back of a trusting man who bends under the weight
+Einen Kater haben | a pale man with a wet cloth round his head sits at a beer table with a huge heavy tomcat lying on top of his head
+@ g12 | 0.485 0.770 0.180 | 34 | open ground between the scenes that are already there
+Um den heißen Brei herumreden | four men walk in a circle round a big steaming bowl of porridge, they talk and wave their arms and nobody looks at it
+Seinen Senf dazugeben | a stranger leans between two talking men and slaps a big spoon of yellow mustard on the table from a huge pot
+Die beleidigte Leberwurst spielen | a fat liver sausage with arms, legs and a sulky face sits with crossed arms and its back to the others on a bench
+Alles hat ein Ende, nur die Wurst hat zwei | two men pull at the two ends of one endlessly long sausage and compare the ends with wonder
+Jetzt geht es um die Wurst | two runners race in a crowd toward a fat golden sausage that hangs on a pole at the finish
+Den Nagel auf den Kopf treffen | a carpenter hits a man-sized iron nail with a face right on top of its flat head, people clap
+@ g13 | 0.255 0.790 0.182 | 35 | open ground between the scenes that are already there
+Mit dem Kopf durch die Wand wollen | a stubborn man runs head first at a brick wall, a round crack shows and his hat is flat, the open gate is right beside him
+Das Kind mit dem Bade ausschütten | a woman empties a wooden bathtub in a big splash and a surprised laughing baby in a long white shirt slides out with the water in the hay
+Das Pferd von hinten aufzäumen | a groom puts bridle and reins on the tail end of a horse, the horse looks back in surprise
+Aus einer Mücke einen Elefanten machen | an excited man blows with a bellows on a gnat that swells to an elephant with gnat wings
+Wie ein Elefant im Porzellanladen | an elephant stands in the middle of an open market stall of white china, plates and cups crash down, the seller tears her hair
+Lügen haben kurze Beine | a liar with a very long body and tiny legs runs in vain from a woman who already holds him by the coat
+@ g14 | 0.655 0.790 0.182 | 35 | open ground between the scenes that are already there
+Eine Hand wäscht die andere | two merchants wash each other's hands in one basin and slip each other a small purse
+Wer zuerst kommt, mahlt zuerst | a long queue of farmers with grain sacks waits at a hand mill, the first one grinds happily and the last one looks at the sky
+Der Apfel fällt nicht weit vom Stamm | an apple tree with a bearded man's face in its trunk, the apples in the grass below have the same nose and beard
+In den sauren Apfel beißen | a man bites in a bright green apple with a horribly twisted face, others watch and suck in their cheeks
+Auch ein blindes Huhn findet mal ein Korn | a hen with a cloth tied over its eyes proudly holds one golden grain in its beak, the other hens stare
+Mit jemandem ein Hühnchen rupfen | two angry neighbours sit face to face on stools and pull feathers from the same chicken, feathers fly like snow
+@ g15 | 0.000 0.810 0.184 | 36 | open ground between the scenes that are already there
+Hahn im Korb sein | a proud rooster in a waistcoat sits in a big basket, admired by a ring of hens with bonnets
+Wie Hund und Katze sein | a dog in a jacket and a cat in a dress shout at each other across a small breakfast table
+Schwein haben | a lucky man hugs and kisses a pink pig with a clover leaf in its mouth while a flower pot falls just beside him
+Den inneren Schweinehund überwinden | a sweating man pins down in a wrestling match a lazy creature that is half pig and half dog
+Ich glaub, mein Schwein pfeift | a pig on its hind legs whistles with two trotters in its mouth, its farmer drops his bucket in amazement
+Ein Wolf im Schafspelz | a wolf with a woolly sheepskin buttoned over its back stands among the sheep, its grey tail and teeth show
+@ g16 | 0.480 0.470 0.155 | 21 | open ground between the scenes that are already there
+Wenn man vom Teufel spricht, kommt er | gossiping women at a table freeze as a polite red devil with a hat in his hand steps up behind them
+Der Teufel steckt im Detail | a clockmaker looks through a big lens in an open clock, where a tiny red devil sits between the cogwheels
+In der Not frisst der Teufel Fliegen | a thin hungry devil with a napkin round his neck sits at a table and eats a plate of flies with knife and fork
+Eine Nadel im Heuhaufen suchen | a man with a lantern digs waist-deep in a huge torn haystack, hay flies in all directions and a cow helps him look
+Jemandem den Kopf waschen | an angry wife scrubs the soapy head of her grown husband in a bucket with a big brush
+Jemandem den Kopf verdrehen | a pretty girl in a dirndl walks by and a young man's head is turned right round to his back like a screw
+@ g17 | 0.470 0.340 0.144 | 14 | open ground between the scenes that are already there
+Jemandem auf der Nase herumtanzen | two tiny children in clogs dance on the enormously long nose of a helpless schoolmaster
+Jemanden an der Nase herumführen | a cheeky boy leads a well-dressed gentleman round the square by a ribbon tied to his nose
+Sich an die eigene Nase fassen | a scolding man points at another person with one hand and holds his own giant red nose with the other
+Haare auf den Zähnen haben | a fierce landlady opens her mouth wide and combs the long hair that grows on her teeth, men step back
+Auf großem Fuß leben | a rich dandy with two boat-sized shoes sits at a feast in the open while a servant polishes one toe with a broom
+Mit dem falschen Fuß aufstehen | a furious man in a nightshirt climbs out of a bed, one of his feet is a big duck's foot and steps in the chamber pot
+@ g18 | 0.465 0.610 0.167 | 28 | open ground between the scenes that are already there
+Zwei linke Hände haben | a clumsy man with two left hands holds a bent hammer beside a chair that has fallen to pieces
+Tomaten auf den Augen haben | a man with two big red tomatoes over his eyes walks straight past a waving giant pretzel cart
+Jemandem reinen Wein einschenken | a serious innkeeper pours clear wine in a guest's glass, the guest looks in it and grows pale
+Alte Liebe rostet nicht | two very old lovers kiss beside a rusty plough and hold a shining polished iron heart between them
+Liebe geht durch den Magen | a woman feeds dumplings to a happy man, and a red heart glows through the front of his waistcoat over the belly
+Was sich liebt, das neckt sich | a boy pulls a girl's plait and she tips a jug over his hat, both blush and small hearts float up
+@ g19 | 0.170 0.810 0.184 | 36 | open ground between the scenes that are already there
+Scherben bringen Glück | a bridal pair sweeps up a heap of broken plates, and four-leaf clovers sprout between the pieces
+Ohne Fleiß kein Preis | a sweating man chops a mountain of wood and gets a laurel wreath, a lazy one in a hammock reaches out in vain
+Handwerk hat goldenen Boden | a joiner planes a board in an open workshop whose floor planks are of shining gold
+Schuster, bleib bei deinem Leisten | a cobbler with a shoe on one hand tries to paint a grand portrait, an old man pulls him back to his bench by the apron
+@ g20 | 0.425 0.810 0.184 | 36 | open ground between the scenes that are already there
+Übung macht den Meister | a juggler keeps ten plates in the air beside an enormous heap of plates broken in earlier tries
+Was Hänschen nicht lernt, lernt Hans nimmermehr | a huge bearded man sits squeezed in a tiny school bench among children and counts on his fingers in despair
+Reden ist Silber, Schweigen ist Gold | a chatterer spits silver coins from his mouth, beside him a silent man with a finger on his lips sits on a heap of gold
+@ g21 | 0.820 0.810 0.184 | 36 | open ground between the scenes that are already there
+Den Faden verlieren | a speaker on a barrel searches his pockets while a red thread runs from his mouth to a kitten far away with the ball
+Alles in Butter | a smiling family, their dog and their chairs sit up to the waist in one giant tub of yellow butter
+Jemandem Honig um den Bart schmieren | a flatterer brushes golden honey on the long beard of a pleased mayor, bees circle round
+@ g22 | 0.650 0.640 0.169 | 29 | open ground between the scenes that are already there
+Wer im Glashaus sitzt, soll nicht mit Steinen werfen | a man inside a small glass greenhouse throws a stone outward, the panes round him crack and shatter
+Jedes Wort auf die Goldwaage legen | a pedant with tweezers catches little soap bubbles from a talking man's mouth and weighs them on fine golden scales
+Da ist Hopfen und Malz verloren | a brewer weeps over an overturned vat, green hop cones and brown grain wash away in the gutter
+Das Fass zum Überlaufen bringen | a girl adds one single drop with a spoon to a full barrel and a great flood pours over the rim on everybody

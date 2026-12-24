@@ -1,0 +1,26 @@
+{
+ "lang": "es",
+ "name": "España",
+ "order": 8,
+ "title": "Refranes de España",
+ "lede": "{{count}} refranes y dichos representados en un pueblo español, a la manera de Goya.",
+ "desc": "Un enorme pueblo pintado a la manera de Francisco de Goya, donde la gente representa refranes y dichos españoles al pie de la letra. Acércate y encuéntralos.",
+ "ui": {
+  "scene": "Escena {i} de {n}",
+  "prev": "Anterior",
+  "next": "Siguiente",
+  "share": "Copiar enlace",
+  "copied": "Enlace copiado",
+  "close": "Cerrar",
+  "find": "Busca un refrán",
+  "hint": "gato, pan, río…",
+  "none": "No hay ningún refrán así en este pueblo. Prueba con una palabra más corta.",
+  "zin": "Acercar",
+  "zout": "Alejar",
+  "home": "Cuadro completo",
+  "marks": "Mostrar u ocultar los círculos",
+  "full": "Pantalla completa",
+  "list": "Todos los refranes",
+  "how": "Usa la rueda o pellizca para acercar. Pulsa un círculo para leer."
+ }
+}

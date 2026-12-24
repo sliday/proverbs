@@ -1,0 +1,43 @@
+@ r0 | 0.380 0.150 0.128 | 13 | roofs and upper walls
+Lepszy wróbel w garści niż gołąb na dachu | a man on a ladder at the eaves holds a sparrow in his fist and looks at a fat pigeon on the roof ridge
+@ g1 | 0.640 0.300 0.119 | 24 | open ground between the scenes that are already there
+Szlachcic na zagrodzie równy wojewodzie | a poor nobleman in patched robes and a sabre stands proudly on a stool, eye to eye with a grand governor
+Zastaw się, a postaw się | a man in only his shirt carries out his last chair to a pawnbroker while guests feast at his rich table
+Nadzieja matką głupich | a dreamy mother in green feeds three grown men in fool's caps on her lap
+Z pustego i Salomon nie naleje | a crowned king tips a jug upside down over a cup and nothing comes out
+Czym chata bogata, tym rada | a poor smiling couple offer a single onion and a jug on a cloth to guests
+Kto daje i odbiera, ten się w piekle poniewiera | a boy tugs a toy horse back from a little girl, and a small devil pulls him by the trouser leg to a smoking hole
+@ g2 | 0.815 0.840 0.158 | 58 | open ground between the scenes that are already there
+Gdzie dwóch się bije, tam trzeci korzysta | two men wrestle in the dust while a third walks off with their sausage
+Indyk myślał o niedzieli, a w sobotę łeb mu ścięli | a turkey in a Sunday hat dreams on a stump, and behind it a cook hides an axe behind her back
+@ g3 | 0.505 0.110 0.106 | 16 | open ground between the scenes that are already there
+Kogut na własnych śmieciach śmielszy | a small rooster with puffed chest stands on a dung heap and scares a large dog
+Uderz w stół, a nożyce się odezwą | a man bangs his fist on a table, and a pair of scissors with a face jumps up and shouts
+Mieć węża w kieszeni | a miser reaches in his coat pocket and a big snake looks out of it, a waiter stands with the bill board
+Wiercić dziurę w brzuchu | a small woman turns a big carpenter's hand drill against the padded belly of a bored husband
+Stroić się w cudze piórka | a crow with peacock feathers tied to its tail struts before laughing birds
+Nie szata zdobi człowieka | a pig in a rich embroidered nobleman's coat stands beside a noble old man in rags
+@ g4 | 0.000 0.400 0.127 | 32 | open ground between the scenes that are already there
+Jak cię widzą, tak cię piszą | a clerk with a quill draws a portrait of a man in a fine hat, whose back side is all rags
+Czego Jaś się nie nauczył, tego Jan nie będzie umiał | a big bearded man sits squeezed in a tiny school bench among small children and cannot read
+Czym skorupka za młodu nasiąknie, tym na starość trąci | an old woman sniffs a broken clay pot and holds her nose, beside her a child pours milk in a new pot
+Niedaleko pada jabłko od jabłoni | an apple tree with a man's face, and under it apples with the same face and moustache
+Stara miłość nie rdzewieje | two very old lovers hug a shining heart-shaped padlock beside a heap of rusty iron
+Kto się lubi, ten się czubi | a boy and a girl pull each other's hair and blush
+@ g5 | 0.560 0.650 0.145 | 48 | open ground between the scenes that are already there
+Serce nie sługa | a big red heart with legs runs away from a master who holds out a servant's apron
+Jak pies z kotem | a dog and a cat in peasant clothes quarrel across a small table with a broken plate
+Dobrymi chęciami piekło jest wybrukowane | a devil lays paving stones shaped like red hearts on a road that ends in a smoking pit
+@ g6 | 0.320 0.100 0.105 | 16 | open ground between the scenes that are already there
+Mówił dziad do obrazu | an old beggar talks and gestures to a painted portrait on an easel that stares away
+Porywać się z motyką na słońce | a small man on a haystack swings a hoe at a low golden sun with a face
+Na złodzieju czapka gore | a thief runs through the crowd with his fur cap in flames
+Okazja czyni złodzieja | a man looks at an open unguarded purse on a bench and his hand already grows long toward it
+Diabeł tkwi w szczegółach | a watchmaker looks through a big lens at a clock, in whose wheels sits a tiny red devil
+Mieć dwie lewe ręce | a clumsy man with two left hands holds a broken chair and a hammer
+@ g7 | 0.425 0.600 0.141 | 45 | open ground between the scenes that are already there
+Siedzieć jak na szpilkach | a nervous man sits on a stool full of long upright pins
+Złapał Kozak Tatarzyna, a Tatarzyn za łeb trzyma | two warriors in old costume hold each other tight by collar and hair, neither can move
+Obiecywać gruszki na wierzbie | a smooth talker shows a crowd a willow tree hung with big yellow pears
+@ g8 | 0.900 0.100 0.105 | 16 | open ground between the scenes that are already there
+Modli się pod figurą, a diabła ma za skórą | a pious man kneels at the roadside shrine while a little red devil looks out from under the collar of his coat

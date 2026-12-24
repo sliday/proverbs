@@ -1,0 +1,26 @@
+{
+"lang": "de",
+"name": "Deutschland",
+"order": 6,
+"title": "Deutsche Sprichwörter",
+"lede": "{{count}} Sprichwörter und Redensarten, wörtlich gespielt in einer alten deutschen Kleinstadt.",
+"desc": "Ein riesiges Gemälde einer alten deutschen Kleinstadt im Stil von Carl Spitzweg, in der die Leute deutsche Sprichwörter wörtlich nehmen. Zoome hinein und finde sie alle.",
+"ui": {
+"scene": "Szene {i} von {n}",
+"prev": "Zurück",
+"next": "Weiter",
+"share": "Link kopieren",
+"copied": "Link kopiert",
+"close": "Schließen",
+"find": "Sprichwort suchen",
+"hint": "Katze, Wurst, Teufel…",
+"none": "Dieses Sprichwort gibt es in dieser Stadt nicht. Versuche ein kürzeres Wort.",
+"zin": "Vergrößern",
+"zout": "Verkleinern",
+"home": "Ganzes Gemälde",
+"marks": "Ringe ein- oder ausblenden",
+"full": "Vollbild",
+"list": "Alle Sprichwörter",
+"how": "Scrolle oder ziehe zwei Finger auseinander, um zu zoomen. Tippe auf einen Ring, um zu lesen."
+}
+}

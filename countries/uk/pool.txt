@@ -1,0 +1,159 @@
+# kind | proverb | visual | meaning
+g | Де багато господинь, там хата неметена | five housewives with brooms quarrel and point at each other in the middle of a huge heap of rubbish that nobody sweeps | Коли всі відповідають разом, роботу не робить ніхто.
+g | Без труда нема плода | a sweating gardener waters a tree full of red apples, beside him a lazy man lies under a dry bare tree | Хто не працює, той нічого не має.
+g | Не кажи гоп, поки не перескочиш | a man throws his arms up in triumph in mid-air over a muddy ditch and is about to land in the mud | Не радій успіхові, поки справу не закінчено.
+g | Дарованому коневі в зуби не заглядають | a man prises open the mouth of a horse with a big red bow and studies its teeth, the giver looks hurt | Подарунків не критикують.
+g | Баба з воза — кобилі легше | an angry stout old woman jumps off a wagon with her bundle, the mare in front grins and kicks up her heels | Без зайвої людини справа йде легше.
+g | Не копай іншому яму, бо сам у неї впадеш | a man with a spade falls head first into the pit he has just dug, his intended victim strolls by | Хто шкодить іншим, сам від того постраждає.
+g | Хто рано встає, тому Бог дає | a man in a nightshirt stretches at sunrise as loaves and apples drop from a ray of light into his arms | Хто рано береться до діла, той більше встигає.
+g | Найшла коса на камінь | a mower's scythe hits a big boulder, sparks fly and the blade bends, the mower shakes from head to foot | Впертий натрапив на такого самого впертого.
+g | Яблуко від яблуні далеко не падає | a bald father with a huge nose sits under an apple tree, beside him a tiny son with the same huge nose, an apple lies between them | Діти схожі на своїх батьків.
+g | На злодієві шапка горить | a thief with a goose under his coat walks through a market while his sheepskin hat burns like a torch | Винний сам себе видає.
+g | Купити кота в мішку | a buyer at the market opens a sack and an angry cat looks out, the seller sneaks away with the coins | Придбати щось, не перевіривши.
+g | Вовків боятися — в ліс не ходити | a trembling man with a mushroom basket hides behind his wife, she marches toward a bush full of wolf eyes | Хто всього боїться, той нічого не зробить.
+g | Вовка як не годуй, а він усе в ліс дивиться | a woman feeds a wolf in an embroidered shirt from a bowl at a table, the wolf turns its head and stares at the far trees | Справжню вдачу не змінити добром.
+g | Про вовка помовка, а вовк до хати | gossips at a table freeze with open mouths as a wolf politely walks in on two legs with its hat in its paw | З'явився той, про кого саме говорили.
+g | І вовки ситі, і вівці цілі | fat wolves with full bellies and napkins sit at a table with happy woolly sheep and shake paws | Рішення влаштувало обидві сторони.
+g | Коня кують, а жаба ногу підставляє | a blacksmith shoes a horse, a big green frog in the queue holds up its own foot for a horseshoe | Нікчемний лізе рівнятися до поважних.
+g | Слово — срібло, мовчання — золото | a chatterer pours silver coins from his mouth, beside him a silent man with a finger on his lips sits on a heap of gold | Часом краще промовчати, ніж говорити.
+g | Слово не горобець: вилетить — не спіймаєш | a sparrow flies out of a man's wide open mouth and he chases it with a net | Сказаного назад не повернеш.
+g | Як дбаєш, так і маєш | two neighbours side by side, one polishes a fat cow beside full baskets, the other yawns beside a skinny goat and an empty basket | Маєш стільки, скільки докладаєш старань.
+g | Сім раз відмір, один раз відріж | a tailor wrapped in measuring tape measures one small cloth again while seven worn measuring sticks lie round him and huge scissors wait | Добре подумай, перш ніж щось робити.
+g | Дай Боже нашому теляті вовка з'їсти | a tiny calf with a napkin round its neck and a fork in its hoof walks bravely up to a surprised big wolf | Побажання слабшому здолати сильнішого.
+g | Не мала баба клопоту, та купила порося | an old woman is dragged through the dust on her belly by a squealing piglet on a rope | Людина сама знайшла собі зайві турботи.
+g | Як кота дома нема, то миші по столу бігають | mice in little boots dance and play a fiddle on a table with cheese while a cat walks away with a travel bundle | Без нагляду всі роблять, що хочуть.
+g | Не все коту масниця, буде й великий піст | a fat cat with a smear of sour cream on its whiskers stares sadly at one radish on a plate, empty dumpling bowls lie behind it | Добрі часи не тривають вічно.
+g | Гусак свині не товариш | a proud goose in a neck scarf turns its back on a muddy pig that offers it a hoof | Надто різні люди не дружать.
+g | Знає кіт, чиє сало з'їв | a guilty fat cat hides its face behind its paws beside a gnawed slab of white pork fat, a woman stands over it with hands on hips | Винний добре знає свою провину.
+g | Посади свиню за стіл, вона й ноги на стіл | a big pig sits at a laid table and leans back with its hooves among the dishes, the hosts are shocked | Нахаба не знає міри, коли йому дозволяють.
+g | Гості першого дня — золото, другого — срібло, а третього — мідь, хоч додому їдь | three guests in a row on one bench, the first painted shining gold, the second silver, the third dull copper, the host hands the third his travel bag | Не варто гостювати надто довго.
+g | Чужими руками жар загрібати | a sly man holds another man by the wrists and uses his hands to rake hot coals out of a fire | Користуватися чужою працею для своєї вигоди.
+g | Товкти воду в ступі | a man pounds water in a tall wooden mortar with a heavy pestle, it splashes all over him | Займатися марною справою.
+g | Носити воду решетом | a woman runs from the well with a big round sieve full of water that pours out through the holes on her feet | Працювати без жодної користі.
+g | Як горохом об стіну | an angry woman throws handfuls of dry peas at a whitewashed wall, they all bounce back in her face | Марно комусь щось казати.
+g | Робити з мухи слона | a man on a stool pumps up a fly with bellows, and the fly already has an elephant's trunk, ears and thick legs | Дуже перебільшувати дрібницю.
+g | Шукати голку в копиці сіна | a man is head down in a haystack with only his legs out, hay flies everywhere, a friend holds a huge magnifying glass | Шукати те, що майже неможливо знайти.
+g | Водити за носа | a sly girl leads a big simple man across the square on a string tied to his nose | Обманювати когось обіцянками.
+g | Пекти раків | a shy lad with a face as red as fire bakes bright red crayfish on a pan over a small fire while two girls giggle | Червоніти від сорому.
+g | Ловити ґав | a dreamy man with open mouth tries to catch crows with a net while a goat eats the bread out of his bag | Бути неуважним і марнувати час.
+g | Байдики бити | a lazy man lies on his back on straw and taps small wooden blocks with a tiny stick, his plough rusts beside him | Нічого не робити, ледарювати.
+g | Облизати макогін | a disappointed lad licks a long wooden pestle beside an empty clay bowl, others walk off with full plates | Залишитися ні з чим.
+g | Піднести гарбуза | a proud girl puts a giant orange pumpkin in the arms of a kneeling suitor with flowers, the matchmakers are horrified | Відмовити хлопцеві, який сватається.
+g | Замилювати очі | a trader rubs thick soap foam into the eyes of a customer with a brush while he hides a rotten fish behind his back | Обманювати, приховувати правду.
+g | Накивати п'ятами | a runaway lad flees so fast that only two enormous bare heels are seen in front of a cloud of dust, a man shakes a stick after him | Швидко втекти.
+g | Накрити мокрим рядном | an angry wife throws a dripping wet striped blanket over her husband's head, water runs off him | Різко накинутися з докорами.
+g | Передати куті меду | a cook pours a whole barrel of honey over a small bowl of wheat porridge, honey floods the table and sticks to the guests | Перейти міру, перестаратися.
+g | Розбити глека | two old friends turn their backs on each other with crossed arms, a big smashed clay jug lies between them | Посваритися з другом.
+g | Не вистачає клепки в голові | a cheerful man whose head is a small wooden barrel with one stave missing, a cooper offers him the missing stave | Людина не дуже розумна.
+g | Як кіт наплакав | a cat weeps one tiny tear into a huge empty tub, three thirsty people look in with candles | Дуже мало.
+g | Вискочив, як Пилип з конопель | a wild-haired man leaps out of a patch of tall hemp with spread arms in front of startled people | Сказав щось раптово й недоречно.
+g | П'яте колесо до воза | a wagon with four good wheels, a fifth wheel is nailed on top in the way of the annoyed driver | Хтось або щось зовсім зайве.
+g | Собака на сіні | a growling dog lies on a pile of hay and drives off a hungry cow with a sad face | Сам не користується й іншим не дає.
+g | Жити, як кіт із собакою | a cat and a dog in the clothes of husband and wife fight over one blanket on a small bed | Постійно сваритися.
+g | Як вареник у маслі | a blissful round man lies in a giant bowl of melted butter among huge dumplings and is as shiny as they are | Жити в достатку й розкоші.
+g | Тримати язик за зубами | a man shuts a big gate made of teeth over his own very long tongue with both hands and a padlock | Мовчати, не видавати таємниці.
+g | Брехнею світ пройдеш, та назад не вернешся | a smirking man with a sack of masks walks along a plank road while the planks behind him fall into a hole | Обманом довіри не повернеш.
+g | Правда очі коле | a woman holds up a mirror, sharp shining rays come out of it at a man who covers his eyes | Правду про себе неприємно слухати.
+g | Без сокири не тесляр, без голки не кравець | a carpenter bites a log with his teeth, next to him a tailor tries to join two cloths with his fingers | Без інструмента майстер нічого не зробить.
+g | Швець без чобіт | a cobbler sits barefoot among a mountain of fine new boots, his own toes are wrapped in straw | Майстер не має того, що робить іншим.
+g | Куй залізо, поки гаряче | a blacksmith hammers a glowing iron bar at top speed, his helper runs beside him with bellows | Роби справу вчасно, не зволікай.
+g | Клин клином вибивають | a man drives a wooden wedge into a split log with a mallet and another wedge shoots out at the other end | Одне лихо долають подібним засобом.
+g | Як постелиш, так і виспишся | a man makes his own bed in the open from stones and thistles, he already lies on half of it with a grimace | Наслідки залежать від твоїх власних дій.
+g | Ласкаве телятко дві матки ссе | a sweet calf with a flower wreath stands between two cows that both lick it, the calf drinks from one and hugs the other | Лагідна людина всюди знайде підтримку.
+g | Битливій корові Бог рогів не дає | a furious cow without horns charges a fence and hits it with a soft round forehead, a boy laughs | Злий не має сили, щоб шкодити.
+g | Чия б корова мукала, а твоя б мовчала | one cow bellows, beside it an owner ties a scarf round the mouth of his own muddy cow, a neighbour wags a finger at him | Не дорікай іншим тим, у чому сам винен.
+g | Куди кінь з копитом, туди й рак з клешнею | a horse trots along with a raised hoof, a red crayfish on two legs marches after it with a raised claw | Слабший хоче рівнятися до сильнішого.
+g | За двома зайцями поженешся — жодного не впіймаєш | a man with one leg stretched each way tries to run after two hares that flee in opposite directions | Не берися за дві справи водночас.
+g | Не бійся собаки, що бреше, а бійся тієї, що ластиться | a traveller backs away from a small barking dog and pats a smiling big dog that already chews his coat tail | Тихий підлесник небезпечніший за крикуна.
+g | Крук крукові ока не виклює | two black ravens in fine coats bow to each other and cover each other's eyes with a wing | Свій своєму не зашкодить.
+g | Яйця курку не вчать | three eggs with little legs, one with spectacles, lecture an amazed hen from a stump with a pointer | Молодим не варто повчати досвідчених.
+g | Курчат восени лічать | a farmer in a pile of yellow autumn leaves counts a long line of chicks on his fingers | Результат видно лише наприкінці справи.
+g | Сліпій курці все пшениця | a hen with a scarf over its eyes happily pecks at buttons, pebbles and nails on the ground | Хто не розуміється, тому все добре.
+g | Ділити шкуру невбитого ведмедя | two hunters draw chalk lines on the back of a living bear that looks round at them | Ділити прибуток, якого ще немає.
+g | Риба від голови смердить | porters carry a giant fish on a pole, the ones at the head hold their noses, green steam rises from the head | Безлад починається з керівників.
+g | Сім мішків гречаної вовни | a chatterbox pulls fluffy wool out of his mouth and fills a row of seven sacks, his listener sleeps | Багато пустих балачок.
+g | Не так пани, як підпанки | a small steward in a too large hat shouts from a stool at peasants, the real lord naps calmly in a chair behind him | Дрібні начальники гірші за великих.
+g | Пани б'ються, а в мужиків чуби тріщать | two lords pull a rope against each other, the rope is made of the long forelocks of two peasants between them | За чвари панів розплачуються прості люди.
+g | Ситий голодного не розуміє | a fat man with a goose leg shrugs in front of a very thin man with an empty bowl | Хто має все, не розуміє чужої біди.
+g | Обіцянка-цяцянка, а дурневі радість | a rich man grandly holds out an empty open hand, a simple man dances with joy round it | Не вір порожнім обіцянкам.
+g | З миру по нитці — голому сорочка | a poor man in a barrel waits while a circle of villagers each pulls one thread from their clothes and a woman sews a shirt | Кожен дасть трохи, і бідному вистачить.
+g | Громада — великий чоловік | a giant figure built of villagers who stand on each other's shoulders lifts a whole wagon with one arm | Разом люди мають велику силу.
+g | Терпи, козаче, отаманом будеш | a young Cossack sits stiffly on a hedgehog cushion with tears in his eyes, an old chief holds a commander's mace just above him | Витримай труднощі, і досягнеш успіху.
+g | Аби хліб, а зуби знайдуться | a toothless grandfather hugs a huge loaf while neighbours run up to him with sets of wooden teeth | Було б добро, а охочі будуть.
+g | Хліб — усьому голова | a figure in an embroidered shirt has a giant round loaf in place of a head, villagers bow low to it | Хліб найважливіший у житті.
+g | Голодній кумі хліб на умі | a thin hungry woman stares into the air, a dream cloud of loaves and buns floats round her head while her friend talks | Кожен думає про те, чого йому бракує.
+g | Кашу маслом не зіпсуєш | a grinning cook drops a butter block as big as a pillow into a pot of porridge, a queue of people claps | Корисного забагато не буває.
+g | Заварив кашу — сам і їж | a miserable man sits up to his chest in an overflowing cauldron of porridge with a spoon, the crowd refuses to help | Сам створив проблему, сам її й розв'язуй.
+g | Як мед, то й ложкою | a greedy man eats honey from a barrel with a spoon as large as a shovel, bees and the owner stare at him | Не будь жадібним до доброго.
+g | Ложка дьогтю зіпсує бочку меду | a rascal lets one spoon of black tar drip into a golden barrel of honey, the beekeeper tears his hair | Дрібна вада псує велике добро.
+g | Дорога ложка до обіду | a man rushes up with a jewelled spoon on a cushion, but the diners already sleep over empty bowls, soup on their fingers | Допомога цінна лише вчасно.
+g | На чужий коровай очей не поривай | a man's eyes stretch out on long stalks toward a huge decorated wedding loaf that a woman shields with her arms | Не зазіхай на чуже.
+g | Своя сорочка ближче до тіла | a man hugs his own patched shirt on his chest and pushes away a splendid shirt that another man holds out | Власні інтереси людині найважливіші.
+g | По своєму ліжку простягай ніжку | a very tall man lies on a tiny child's bed in the yard, his long legs stick far out over the end across a goat | Живи відповідно до своїх можливостей.
+g | У кого що болить, той про те й говорить | a man with a cheek swollen as big as a melon and tied in a scarf talks to a man who points at his own giant bandaged toe | Людина говорить про те, що її турбує.
+g | Береженого й Бог береже | a man walks wrapped in pillows with a pot on his head and three umbrellas, an apple bounces off him | Обережність рятує від біди.
+g | Дурна голова ногам спокою не дає | exhausted legs in worn boots run in circles round a well, the man on top looks the wrong way and scratches his head | Хто не думає, той має зайву роботу.
+g | Два коти в одному мішку не помиряться | a tied sack bulges and hops, two cat heads poke through holes and hiss at each other | Двоє суперників не вживуться разом.
+g | Чорт не такий страшний, як його малюють | a painter paints a terrible monster on canvas, his model is a small shy devil on a stool | Справа не така важка, як здається.
+g | Де чорт не може, туди бабу пошле | a worn-out little devil leans on a fence and points the way, an old woman rolls up her sleeves and marches off | Жінка впорається там, де іншим не вдалося.
+g | Тікати, як чорт від ладану | a little devil flees with a singed tail from a puff of smoke out of a swinging brass incense burner on a branch | Уникати чогось із великим страхом.
+g | Бідному завжди вітер в очі | a ragged man leans against a gale that blows leaves in his face, one step away a rich man stands in calm air | Бідній людині ніколи не щастить.
+g | Багатому чорт діти колише | a polite devil in a nurse's cap rocks a golden cradle while a rich man sleeps on his money chest | Багатим усе дається легко.
+g | За одного битого двох небитих дають | a trader hands over two smooth clean lads and gets one battered man with bandages and a proud smile | Досвідчена людина цінніша за недосвідчених.
+g | Лежачого не б'ють | a man lies flat on the ground with folded arms and a smug smile, his angry rival has to lower his pillow | Не можна кривдити безпорадного.
+g | Не лізь поперед батька в пекло | an impatient boy squeezes past his father toward a smoking hole in the ground where a surprised devil holds the trapdoor | Не поспішай поперед старших чи досвідчених.
+g | Не святі горщики ліплять | a clumsy potter with clay up to his ears proudly shapes a crooked pot on the wheel, a row of good pots stands beside him | Кожен може навчитися будь-якої справи.
+g | Добрий борщик, та малий горщик | a big family with giant spoons crowds round one tiny pot of red beet soup and licks its lips | Смачно, але замало.
+g | Хто порося вкрав, у того у вухах пищить | a thief holds his ears in pain as tiny piglets squeal out of both of them, a piglet's tail sticks out of his coat | Винного мучить сумління.
+g | Гречана каша сама себе хвалить | a pot of buckwheat porridge with arms and a face pats its own belly and hangs a medal on itself | Хвалько розповідає про власні чесноти.
+g | Як з цапа молока | a milkmaid sits with an empty pail beside a bearded billy goat that looks at her with great offence | Користі від когось немає ніякої.
+g | Як баран на нові ворота | a ram stands with bulging eyes and open mouth in front of a brand new carved wooden gate | Дивитися здивовано й нічого не розуміти.
+g | Пізнати пана по халявах | two villagers kneel and study the huge shiny boots of a lord with a magnifying glass, his hat hides his face | Людину видно з її вигляду та звичок.
+g | Кидати камінці в чужий город | a sly woman tosses pebbles over a wattle fence, they bounce off the pumpkins and the hat of her neighbour | Робити натяки на чужі вади.
+g | Ні в тин ні в ворота | a rider on a cow is stuck halfway in a wattle fence right beside a wide open gate | Зовсім не до ладу.
+g | Два чоботи — пара | two identical grumpy men stand arm in arm, each has one leg in one of a pair of giant boots | Обидва однакові, один вартий другого.
+g | Яке їхало, таке здибало | a ragged man who rides backward on a goat meets a ragged woman who rides backward on a pig, they bow to each other | Зустрілися двоє дуже схожих людей.
+w | Лити воду на чужий млин | a foolish man runs with buckets and pours water over the wheel of a small mill, the fat miller applauds | Допомагати суперникові, а не собі.
+w | Кожен кулик своє болото хвалить | a long-billed snipe on a tussock proudly shows off its muddy marsh to other birds with a spread wing | Кожному миле те, що своє.
+w | Риба шукає, де глибше, а людина — де краще | a big fish dives down into deep water, a man on the bank steps from a poor boat to a fine boat with cushions | Кожен шукає собі кращого життя.
+w | Тиха вода греблю рве | a smooth calm stream has burst a hole in a wooden dam, astonished men try to stop it with their hats | Тиха людина може виявити велику силу.
+w | Не знаючи броду, не лізь у воду | a man in boots steps off the bank and only his hat and hand stay above the river, a friend holds a measuring pole | Не берися за справу, якої не знаєш.
+w | Вийти сухим із води | an elegant man walks up out of the river perfectly dry with a flower in his hat, soaked men crawl out behind him | Уникнути покарання за провину.
+w | Ловити рибу в каламутній воді | a crafty fisherman stirs up brown mud with a pole and scoops fish into his net | Мати зиск із чужого безладу.
+w | І щуку кинули у річку | solemn judges in robes throw a guilty pike into the river, the pike winks and waves its fin | Покарали так, що винному тільки краще.
+w | Хто тоне, той і за соломинку хапається | a man in the water up to his chin clings with both hands to one thin yellow straw | У біді людина чіпляється за будь-яку надію.
+w | Козак з бідою, як риба з водою | a calm Cossack with a pipe floats on his back in the waves beside a storm cloud, friendly fish swim round him | Козак звик до труднощів.
+w | У тихому болоті чорти водяться | small horned devils peep out between water lilies in a calm pond while a girl admires the flowers | Тиха людина може приховувати погане.
+w | Вилами по воді писано | a man in a boat scratches the surface of the river with a pitchfork and stares at the rings that vanish | Справа дуже непевна.
+w | Вивести на чисту воду | a woman pulls a muddy thief by the ear from a dark puddle into clear water, stolen spoons shine in his shirt | Викрити чиїсь нечесні вчинки.
+w | Під лежачий камінь вода не тече | a lazy man sleeps on a big boulder in the stream, the water flows round it and the ground at the stone stays dry | Без зусиль нічого не досягнеш.
+w | Хоч греблю гати | villagers build a dam across a stream out of thousands of pumpkins and cucumbers | Чогось дуже багато.
+r | Моя хата скраю, нічого не знаю | a man sits on the ridge of a thatched roof with fingers in his ears and closed eyes while neighbours below call for help | Мене це не стосується, не втручатимуся.
+r | Пустити червоного півня | a huge bright red rooster with a tail of flames struts on a thatched roof, a man with a torch tiptoes away, people run with buckets | Навмисне підпалити чиєсь майно.
+r | Як сніг на голову | a pile of white snow slides off a sunny summer roof straight on the head of a man in a straw hat | Зовсім несподівано.
+r | З дощу та під ринву | a wet man runs from a rain cloud and stops right under a wooden gutter that pours a waterfall on him | З однієї біди потрапити в іншу, гіршу.
+r | І стіни мають вуха | big pink ears grow out of a whitewashed wall beside two women who whisper on a bench | Нас можуть підслухати, говори обережно.
+r | Кидати гроші на вітер | a grinning rich man on a roof throws handfuls of coins in the wind, his wife below tries to catch them in her apron | Витрачати гроші марно.
+r | Не винось сміття з хати | a man at a door carries out a basket of rubbish, his wife pulls him back in by the belt as neighbours stretch their necks | Не розповідай чужим про родинні сварки.
+r | В своїй хаті своя й правда | a man in a straw crown sits like a king on a chair on his own roof with a ladle as a sceptre, a cat and a hen bow to him | Удома людина сама собі господар.
+r | Без господаря двір плаче, а без господині — хата | big tears run from the two windows of an empty house with a crooked chimney, a broken gate weeps next to it | Господарство занепадає без дбайливих рук.
+r | Яка хата, такий тин, який батько, такий син | a crooked house leans to the left, its fence leans the same way, and a father and son with patched hats lean with them | Діти переймають вдачу батьків.
+r | Лізти на стіну | a man purple with rage climbs straight up a white wall like a spider, his family stares from below | Бути в нестямі від люті чи болю.
+r | Бачить око, та зуб не йме | a hungry man on a too short ladder snaps his teeth below a ring of sausages that hangs from a chimney | Дуже хочеться, але не дістати.
+f | Гора з горою не сходиться, а людина з людиною зійдеться | two hills with stone faces turn away from each other, on the road between them two old friends run into each other's arms | Люди завжди можуть зустрітися знову.
+f | Як гукнеш, так і відгукнеться | a man shouts rudely with cupped hands at a hill, the hill has a huge mouth and shouts back so that his hat flies off | Як ставишся до людей, так і вони до тебе.
+f | Що посієш, те й пожнеш | a man sows thistle seeds from a basket, behind him he already reaps giant prickly thistles with a sickle | Результат залежить від твоїх вчинків.
+f | Старий віл борозни не псує | a white-bearded old ox with spectacles pulls a plough in a perfectly straight furrow, a young ox beside it has made a zigzag | Досвідчена людина справи не зіпсує.
+f | На городі бузина, а в Києві дядько | a woman points at an elder bush with black berries in a vegetable patch, an old uncle waves from the top of a tiny far golden-domed city | Говорити речі, не пов'язані між собою.
+f | Не все те золото, що блищить | a peasant bites a shiny yellow stone in a field and holds his sore jaw, a heap of the same stones glitters beside him | Гарний вигляд може бути оманливим.
+f | Язик до Києва доведе | a traveller with a bundle follows his own enormous tongue that rolls out before him like a red road to far golden domes | Розпитуючи, знайдеш будь-яку дорогу.
+f | Готуй сани влітку, а воза взимку | a sweating man in a summer field paints a big snow sleigh, reapers in straw hats laugh at him | Готуйся до справи заздалегідь.
+f | Воювати з вітряками | a thin man on a skinny horse charges a wooden windmill with a pitchfork | Боротися з уявним ворогом.
+f | Вовка ноги годують | a lean wolf in worn boots runs across a field with a wooden spoon and a plate in its paws after a rolling sausage | Щоб мати щось, треба рухатися й старатися.
+f | Як рак на горі свисне | a red crayfish on top of a hill puts two claws in its mouth to whistle, people below wait with long grey beards down to the ground | Невідомо коли або ніколи.
+k | Краще синиця в жмені, ніж журавель у небі | a man on a tall ladder holds a small blue tit tight in one fist, a big crane flies far above him | Краще мати мале, ніж мріяти про велике.
+k | Одна ластівка весни не робить | one single swallow flies over a snow cloud, a shivering man in summer clothes sits on the cloud and looks at it | Одна добра ознака ще нічого не доводить.
+k | Дружні сороки й орла заклюють | a flock of black and white magpies in tight formation chases a big frightened eagle across the sky | Разом слабкі здолають сильного.
+k | Витати в хмарах | a dreamer lies on a soft white cloud with his hands behind his head, his boots hang down on strings | Мріяти й не помічати дійсності.
+k | Неба прихилити | a loving man on a cloud pulls the blue sky down like a curtain with a rope to wrap it round his sweetheart | Зробити для когось усе можливе.
+k | Сорока на хвості принесла | a magpie flies with a sealed letter and a little bag tied to its long tail, a curious woman's face looks up from a cloud | Новина прийшла невідомо звідки.

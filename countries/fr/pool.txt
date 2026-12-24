@@ -1,0 +1,144 @@
+# kind | proverb | visual | meaning
+g | L'habit ne fait pas le moine | a grinning fox in a brown monk's robe folds its paws, its bushy tail sticks out behind and a stolen hen peeps from the sleeve | Il ne faut pas juger sur l'apparence.
+g | Mettre la charrue avant les bœufs | a farmer pushes his plough in front of two puzzled oxen that stand behind it | Faire les choses dans le mauvais ordre.
+g | Qui vole un œuf vole un bœuf | a small boy hides an egg in his cap while his bigger twin next to him drags away a huge ox on a rope | Un petit voleur peut en devenir un grand.
+g | Il ne faut pas vendre la peau de l'ours avant de l'avoir tué | two hunters sell a furrier the coat of a living brown bear that stands behind them and listens | Ne pas compter trop tôt sur un succès.
+g | Pierre qui roule n'amasse pas mousse | a clean round boulder rolls down the path past three still stones thick with green moss, a man runs after it with a handful of moss | À toujours changer, on ne construit rien.
+g | C'est en forgeant qu'on devient forgeron | an apprentice at an anvil hammers a horseshoe beside a long row of crooked ones that get better and better, the old smith nods | On apprend un métier en le pratiquant.
+g | Quand on parle du loup, on en voit la queue | gossiping women at a table freeze as a long grey wolf's tail waves from behind the wall beside them | La personne dont on parle arrive soudain.
+g | Les cordonniers sont les plus mal chaussés | a cobbler at his bench full of splendid boots has bare toes that stick out of his ruined shoes | On néglige pour soi son propre savoir-faire.
+g | Chat échaudé craint l'eau froide | a wet cat with a bandaged paw leaps in terror from a small bowl of cold water, a steaming kettle stands behind | Une mauvaise expérience rend très prudent.
+g | À cheval donné on ne regarde pas les dents | a horse with a big ribbon bow has its lips pulled open by a man with a magnifying glass, the giver looks hurt | On ne critique pas un cadeau.
+g | L'appétit vient en mangeant | a man at a table eats a mountain of food and opens his mouth wider for a whole ham, empty plates tower beside him | Plus on a, plus on veut avoir.
+g | On ne fait pas d'omelette sans casser des œufs | a cook with a huge frying pan stands knee-deep in broken eggshells and smashes one more egg | Tout résultat demande quelques sacrifices.
+g | Mieux vaut tard que jamais | a very old bridegroom with a white beard hurries with flowers to an equally old bride who waits with cobwebs on her veil | Agir en retard vaut mieux que ne rien faire.
+g | Tout ce qui brille n'est pas or | a man bites a shiny yellow pebble and holds his sore jaw, a pile of the same glittering pebbles lies at his feet | Les belles apparences sont parfois trompeuses.
+g | La nuit porte conseil | a man sleeps in a bed in the open while an owl in spectacles whispers in his ear under a small lantern | Mieux vaut dormir avant de décider.
+g | Rien ne sert de courir, il faut partir à point | a tortoise steps calmly over a finish ribbon as a sweating hare races far behind it | Mieux vaut commencer à temps que se presser.
+g | Qui va à la chasse perd sa place | a hunter with a gun comes back to find a big dog seated in his armchair at the table with his napkin on | Qui s'absente risque d'être remplacé.
+g | Qui se ressemble s'assemble | three men with identical huge noses, moustaches and red hats walk arm in arm with three dogs that look the same | Les gens semblables se recherchent.
+g | Tel père, tel fils | a man with a big moustache and pipe walks beside a small boy with the same moustache, pipe, hat and paunch | Le fils ressemble à son père.
+g | Quand le vin est tiré, il faut le boire | a man lies under the open tap of a barrel and gulps as the red wine keeps running and friends point at his mouth | Il faut aller au bout de ce qu'on commence.
+g | Après la pluie, le beau temps | a man half under a dripping umbrella holds out his hand, half of him soaked and half in bright sun among flowers | Les jours heureux suivent les jours tristes.
+g | Loin des yeux, loin du cœur | a man at the far end of a long road shades his eyes, and a red heart on a thread has dropped from the hand of his distracted sweetheart | L'absence affaiblit l'affection.
+g | Bien mal acquis ne profite jamais | a thief opens his stolen sack and finds that the gold coins run away on tiny legs | Un gain malhonnête ne porte pas bonheur.
+g | Charité bien ordonnée commence par soi-même | a plump man at a soup pot ladles the first huge bowl to himself while a line of people waits with bowls | Il faut d'abord s'occuper de soi.
+g | Il n'y a pas de fumée sans feu | villagers follow a thick column of smoke to a haystack, a man sits on it and tries to hide the flames with his coat | Une rumeur a souvent une part de vérité.
+g | L'argent ne fait pas le bonheur | a rich man weeps on a heap of gold coins while a ragged family dances round a fiddle | La richesse ne suffit pas pour être heureux.
+g | L'enfer est pavé de bonnes intentions | a little red devil lays heart-shaped paving stones on a path that ends at a smoking hole | Les bonnes intentions ne suffisent pas.
+g | Qui aime bien châtie bien | a mother hugs her muddy son with one arm and pulls his ear with the other | On corrige ceux qu'on aime.
+g | Tourner autour du pot | a nervous man walks round and round a giant clay pot in a worn circular track while his listener yawns | Ne pas dire clairement ce qu'on veut.
+g | Mettre les pieds dans le plat | a man stands with both boots in a huge dish of stew on the table before shocked dinner guests | Parler d'un sujet gênant sans précaution.
+g | Poser un lapin | a young man with flowers waits by a bench and finds a large rabbit in a bonnet seated in his sweetheart's place | Ne pas venir à un rendez-vous.
+g | Avoir un chat dans la gorge | a singer with a wide open mouth has a cat's head and paws sticking out of it | Être enroué.
+g | Donner sa langue au chat | a puzzled man offers his very long tongue on a plate to a pleased cat | Renoncer à deviner.
+g | Appeler un chat un chat | a schoolmaster points with a stick at a cat on a stool and bows to it, pupils with fancy hats offer it a crown | Dire les choses franchement.
+g | Avoir d'autres chats à fouetter | a harassed man with a feather whisk faces a long line of impatient cats and waves away a neighbour | Avoir des affaires plus importantes à régler.
+g | Il n'y a pas de quoi fouetter un chat | a stern man lifts a whip and stops before a tiny innocent kitten beside one drop of spilt milk | C'est une faute sans importance.
+g | Acheter chat en poche | a market buyer pays for a tied sack from which a cat's paw and tail stick out | Acheter sans vérifier ce qu'on achète.
+g | S'entendre comme chien et chat | a dog and a cat in peasant clothes pull at two ends of one tablecloth over a laid table | Se disputer sans cesse.
+g | Se regarder en chiens de faïence | two glazed white china dogs with blue spots sit nose to nose and stare, two angry men sit behind them in the same pose | Se fixer froidement sans se parler.
+g | Les chiens aboient, la caravane passe | three small dogs bark at a line of calm loaded camels that walks past with noses in the air | Il faut avancer sans écouter les critiques.
+g | Bon chien chasse de race | a proud old hound watches her tiny puppy point at a partridge in exactly her own pose | On hérite des qualités de ses parents.
+g | Peigner la girafe | a man on a tall ladder combs the neck of a bored giraffe with a big comb | Faire un travail long et inutile.
+g | Verser des larmes de crocodile | a crocodile in a black mourning veil weeps huge tears in a handkerchief beside an empty plate | Pleurer sans être vraiment triste.
+g | Prendre le taureau par les cornes | a small farmer grips a large bull by both horns and looks it in the eye | Affronter une difficulté avec courage.
+g | Ménager la chèvre et le chou | a man stands between a hungry goat and a giant cabbage and strokes them both at arm's length | Éviter de choisir entre deux camps.
+g | Devenir chèvre | an exasperated man at a desk sprouts goat's horns and a beard as children scream round him | Perdre patience, s'énerver complètement.
+g | Revenons à nos moutons | a lost talker on a stool is turned round by the shoulders toward a patient flock of sheep | Reprenons le sujet principal.
+g | Sauter du coq à l'âne | a man in mid-air leaps from the back of a giant rooster to the back of a donkey | Passer d'un sujet à un autre sans lien.
+g | Être comme un coq en pâte | a happy rooster lies tucked up in a bed of golden pie crust while a servant fans it | Vivre dans un grand confort.
+g | Quand les poules auront des dents | a hen opens her beak and shows a full set of big white teeth to an astonished farmer | Cela n'arrivera jamais.
+g | Avoir la chair de poule | a shivering man has the plucked bumpy skin and little wings of a hen, a real hen looks at him | Frissonner de froid ou de peur.
+g | Tuer la poule aux œufs d'or | a greedy man with a kitchen knife chases a hen that sits on a pile of golden eggs | Détruire par avidité une source de profit.
+g | Faire l'autruche | an ostrich and a gentleman side by side have their heads stuck in the ground | Refuser de voir un problème.
+g | Être le dindon de la farce | a turkey in a jester's cap sits on a small stage while actors laugh and empty its purse | Être la victime d'une tromperie.
+g | Avoir une araignée au plafond | the top of a dreamy man's head opens like a lid and a big spider hangs there in its web | Être un peu fou.
+g | Avoir une peur bleue | a trembling man bright blue from head to foot stares at a tiny mouse | Avoir une très grande peur.
+g | Chercher midi à quatorze heures | a man with a lantern and spyglass looks behind a sundial in full sun while others already eat lunch | Compliquer les choses sans raison.
+g | Chercher la petite bête | a man with a huge magnifying glass searches the hair of an annoyed neighbour for one tiny bug | Critiquer des détails sans importance.
+g | Chercher une aiguille dans une botte de foin | a man digs head first in a haystack with his legs in the air, a needle shines on the ground behind him | Chercher une chose presque introuvable.
+g | Raconter des salades | a smooth talker pulls lettuce after lettuce from his mouth and hands them to a trusting crowd | Dire des mensonges.
+g | Mettre son grain de sel | a busybody leans between two talkers and drops one huge grain of salt in their soup | Donner son avis sans y être invité.
+g | Mettre de l'eau dans son vin | a red-faced man pours water from a jug in his wine glass and offers his hand to his rival | Modérer ses exigences.
+g | Avoir le beurre et l'argent du beurre | a sly dairywoman hugs a big block of butter and also grips the buyer's bag of coins | Vouloir tous les avantages à la fois.
+g | Ne pas être sorti de l'auberge | a weary traveller with a trunk pulls at the inn door while the fat landlord holds him by the coat | Avoir encore bien des difficultés devant soi.
+g | Avoir du pain sur la planche | a baker faces an endless wooden plank covered with hundreds of loaves of dough | Avoir beaucoup de travail à faire.
+g | Rouler quelqu'un dans la farine | two sly millers roll a trusting man like dough in a trough of white flour | Tromper quelqu'un.
+g | Avoir les yeux plus gros que le ventre | a thin boy with eyes as large as plates sits before a pie bigger than himself | Prendre plus qu'on ne peut manger.
+g | Avoir un poil dans la main | a lazy man lies by a spade while one very long thick hair grows from his palm like a sapling | Être très paresseux.
+g | Avoir le cœur sur la main | a smiling woman holds out a glowing red heart on her open palm to a beggar | Être très généreux.
+g | Avoir deux mains gauches | a carpenter with two left hands looks at a chair whose legs he has nailed on upside down | Être très maladroit.
+g | Avoir la main verte | a gardener with bright green hands touches a dry stick, which bursts in flower | Être doué pour le jardinage.
+g | Prendre ses jambes à son cou | a fleeing thief runs with his own long legs wrapped round his neck like a scarf | S'enfuir très vite.
+g | Avoir l'estomac dans les talons | a hungry man looks down at his heels, where two round bellies growl in his socks | Avoir très faim.
+g | Se mettre le doigt dans l'œil | a boastful man points at a map with one hand and pokes his own eye with the other | Se tromper complètement.
+g | Mener quelqu'un par le bout du nez | a small woman leads a huge meek man by a ribbon tied to his nose | Faire faire à quelqu'un tout ce qu'on veut.
+g | Se serrer la ceinture | a thin family pull their belts tighter and tighter in front of one small potato | Se priver pour faire des économies.
+g | Retourner sa veste | a man between a red band and a blue band turns his coat inside out from red to blue | Changer d'opinion par intérêt.
+g | Porter le chapeau | an innocent man bends under a gigantic hat that three guilty men lower on his head | Être accusé à la place des autres.
+g | Travailler du chapeau | a wild-eyed man wears a tall hat with cogs, cranks and steam that work on its top | Être un peu fou.
+g | Tirer les marrons du feu | a cat pulls hot chestnuts from a fire with a singed paw while a monkey behind it eats them | Prendre des risques au profit d'un autre.
+g | Jeter de l'huile sur le feu | a man pours oil from a jug on a bonfire between two quarrelling women | Aggraver une dispute.
+g | Brûler la chandelle par les deux bouts | a tired dancer holds a long candle sideways that burns at both ends | Gaspiller sa santé ou son argent.
+g | Le jeu n'en vaut pas la chandelle | two men play cards for one walnut beside an enormous costly candle that has nearly melted away | Le résultat ne mérite pas tant d'efforts.
+g | Faire d'une pierre deux coups | a boy throws one stone that bounces off one apple on a wall and knocks down a second | Obtenir deux résultats par une seule action.
+g | Battre le fer pendant qu'il est chaud | a smith hammers a glowing red iron bar at full speed while his helper points at the clock | Profiter vite d'une bonne occasion.
+g | Enfoncer une porte ouverte | a man in a helmet charges with a battering ram at a door frame whose door stands wide open | Démontrer une chose évidente.
+g | Entre l'arbre et l'écorce il ne faut pas mettre le doigt | a man yells with his finger trapped between the bark and the trunk of a tree, a married couple quarrels on both sides | Ne pas se mêler des querelles de famille.
+g | C'est l'arbre qui cache la forêt | a man with a spyglass stares at one tree right in front of his nose and does not see the thick wood behind | Un détail empêche de voir l'ensemble.
+g | Au royaume des aveugles, les borgnes sont rois | a man with an eyepatch and a crown sits on a throne while blindfolded courtiers bow in the wrong directions | Un médiocre brille parmi les ignorants.
+g | Les absents ont toujours tort | a circle of people point accusing fingers at an empty chair with a hat on it | On accuse facilement ceux qui sont absents.
+g | Les bons comptes font les bons amis | two friends divide a pile of coins with a pair of scales and shake hands over it | Régler ses dettes préserve l'amitié.
+g | L'union fait la force | ten tiny villagers pull together on one rope and drag a giant boulder, a strong man alone fails beside them | Ensemble, on est plus fort.
+g | Ventre affamé n'a point d'oreilles | a hungry man with no ears and a giant open belly-mouth ignores a preacher who reads to him | Qui a faim n'écoute personne.
+g | Déshabiller Pierre pour habiller Paul | a tailor pulls the coat off a shivering man and puts it on another who stood in his shirt | Régler un problème en créant un autre.
+g | Il ne faut pas mettre tous ses œufs dans le même panier | a woman trips with one giant basket and every egg flies out, her neighbour walks by with five small baskets | Ne pas tout risquer sur une seule chose.
+g | Qui sème le vent récolte la tempête | a farmer sows puffs of wind from a seed bag and a whirlwind behind him lifts his hat and cart | Qui provoque le désordre en subit les suites.
+g | Un tiens vaut mieux que deux tu l'auras | a man hugs one real fat goose while a trader points at two geese drawn in chalk on a board | Une chose sûre vaut mieux qu'une promesse.
+g | À la Saint-Glinglin | a creditor covered in cobwebs waits with his hand out beside a giant calendar wheel with no marks | Jamais, ou à une date inconnue.
+g | Faire la grasse matinée | a very fat man sleeps in a bed under the midday sun while workers eat lunch round him and a rooster gives up | Dormir tard le matin.
+g | Être tiré à quatre épingles | a very neat dandy stands stiff while four giant pins stretch the corners of his coat | Être habillé avec un soin parfait.
+g | Tirer le diable par la queue | a poor man with empty pockets pulls hard on the tail of a red devil that walks away with a purse | Avoir du mal à vivre avec peu d'argent.
+r | Crier sur tous les toits | a man on a roof ridge shouts through a big brass horn while others on each roof cup their ears | Annoncer une nouvelle à tout le monde.
+r | Les murs ont des oreilles | large pink ears grow from the stone wall beside two whispering men | Quelqu'un peut écouter, soyez discret.
+r | Jeter l'argent par les fenêtres | a gentleman at an upper window throws handfuls of gold coins out while people below catch them in aprons | Dépenser sans compter.
+r | Quand le chat n'est pas là, les souris dansent | mice in clogs dance in a ring to a fiddle on the roof while a cat with a suitcase walks away below | Sans surveillance, chacun fait ce qu'il veut.
+r | Grimper aux rideaux | an overjoyed man in a nightshirt climbs the long curtains that hang out of an upper window | Être très excité ou très enthousiaste.
+r | Mettre la clé sous la porte | a sad innkeeper with a bundle on his back kneels to slide a giant key under the closed door | Fermer son commerce et partir.
+r | Il faut qu'une porte soit ouverte ou fermée | a stubborn man holds a door exactly half open while two people push it from both sides | Il faut choisir entre deux solutions.
+r | À bon chat, bon rat | a fat cat and an equally big rat with a wooden sword fence on the roof ridge | L'adversaire est aussi habile que l'attaquant.
+r | Être au bout du rouleau | a worn-out man on a gallery hangs from the last strip of a long unrolled scroll that falls down the wall | Être épuisé, sans force ni ressources.
+r | Avoir pignon sur rue | a proud merchant leans from a window and strokes the pointed gable of his fine house while passers-by bow | Être connu et bien établi.
+r | Avoir la tête près du bonnet | a furious man at a window with a tight steaming cap on his head shakes his fist at a tiny bird | Se mettre facilement en colère.
+r | La nuit, tous les chats sont gris | five grey cats of the same shape sit on the roof under a dark cloth held like night, a woman with a lantern cannot find hers | Dans l'obscurité, on ne distingue rien.
+w | Il n'est pire eau que l'eau qui dort | a quiet pool snores under a nightcap while a giant pike's jaws rise behind a carefree bather in shirt and hat | Méfiez-vous des gens trop calmes.
+w | Les petits ruisseaux font les grandes rivières | children pour tiny cups of water from the bank in small streams that join in the wide river | De petites sommes finissent par compter.
+w | Se noyer dans un verre d'eau | a panicking man splashes and calls for help inside a giant drinking glass on the river bank | S'affoler pour une très petite difficulté.
+w | Noyer le poisson | a man at the bank pours a jug of water over a big indignant fish and holds it under | Embrouiller une question pour l'éviter.
+w | Être heureux comme un poisson dans l'eau | a smiling man in shirt and hat floats among smiling fish and smokes a pipe | Se sentir parfaitement à l'aise.
+w | Tant va la cruche à l'eau qu'à la fin elle se casse | a girl at the wash-house holds only the handle of a jug as the pieces and water fall at her feet | À trop s'exposer, on finit mal.
+w | Donner un coup d'épée dans l'eau | a knight in armour strikes the river with a long sword and only splashes himself | Faire un effort inutile.
+w | Mener quelqu'un en bateau | a winking boatman rows a trusting gentleman round in small circles in a flat boat | Tromper quelqu'un avec une histoire.
+w | Se jeter à l'eau | a nervous man in his Sunday suit pinches his nose and leaps from the bridge toward the river | Oser enfin se lancer.
+w | Nager entre deux eaux | a swimmer in a frock coat glides under the surface between a red boat and a blue boat and waves to both | Ne pas prendre parti.
+w | Vogue la galère | a cheerful family with a feast drifts away in a leaking galley without oars and waves goodbye | Advienne que pourra.
+w | Tomber à l'eau | a proud inventor on the bank watches his big rolled plan and model machine drop in the river | Échouer, en parlant d'un projet.
+w | De l'eau a coulé sous les ponts | an old man on the bridge looks down at the river that carries away his toy horse, wedding hat and calendar | Beaucoup de temps a passé.
+f | Avoir une faim de loup | a man in a field with a wolf's head and a napkin devours a whole roast ham at a small table | Avoir très faim.
+f | Séparer le bon grain de l'ivraie | a farmer with a sieve sorts golden wheat in one heap and black weeds in another | Distinguer les bons des mauvais.
+f | Marcher sur des œufs | a man on tiptoe crosses a field path covered with white eggs | Agir avec beaucoup de prudence.
+f | Être haut comme trois pommes | a tiny child stands back to back with a stack of three apples of the same height | Être très petit.
+f | Couper l'herbe sous le pied | a sly man with a scythe cuts the grass right under the lifted foot of a walker who loses balance | Devancer quelqu'un et lui ôter son avantage.
+f | En avril, ne te découvre pas d'un fil | a man in spring blossom wears five coats and a scarf while his neighbour in a shirt shivers under snowflakes | Le froid peut encore revenir au printemps.
+f | Noël au balcon, Pâques aux tisons | a couple in shirtsleeves holds a decorated fir on a sunny balcony, next to them a couple with painted eggs shivers by a fire | Un hiver doux annonce un printemps froid.
+f | On récolte ce que l'on sème | a surprised farmer digs up thistles where he drops thistle seeds, his neighbour lifts big turnips | On subit les conséquences de ses actes.
+f | Faire l'école buissonnière | three boys with slates and satchels hide and laugh inside a bush while a teacher looks for them | Manquer l'école pour aller s'amuser.
+f | Ne pas y aller par quatre chemins | a man walks straight through a hedge from a crossroads where four winding paths begin | Aller droit au but.
+k | Une hirondelle ne fait pas le printemps | one swallow flies over a shivering man in summer clothes on a small cloud of snow | Un seul signe ne prouve rien.
+k | Bâtir des châteaux en Espagne | a dreamer with a trowel builds a shining castle on a floating cloud | Rêver de projets irréalisables.
+k | Décrocher la lune | a man on an endless ladder unhooks a pale crescent moon from a nail in the sky | Obtenir ou réussir l'impossible.
+k | Avoir la tête dans les nuages | a giraffe-necked dreamer rises with his head inside a small white cloud, his hat floats beside it | Être distrait et rêveur.
+k | Il pleut des cordes | thick brown ropes fall from a dark cloud on a man with an umbrella | Il pleut très fort.
+g | Petit à petit, l'oiseau fait son nid | a tiny bird sets one more twig on a huge nest on a low post while a man with a single brick watches | Avec de la patience, on arrive au but.
+g | Il faut rendre à César ce qui est à César | a sheepish villager gives a laurel wreath back to a stern man in a Roman toga | Il faut reconnaître à chacun son mérite.

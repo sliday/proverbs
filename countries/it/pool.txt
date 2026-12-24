@@ -1,0 +1,151 @@
+# kind | proverb | visual | meaning
+g | Tra i due litiganti il terzo gode | two men fight over an empty tablecloth while a third man behind them walks off smiling with their roast chicken | Mentre due litigano, un altro ne approfitta.
+g | A caval donato non si guarda in bocca | a horse with a red ribbon round its neck, a man pulls its lips apart to inspect the teeth, the giver looks hurt | I regali non si criticano.
+g | Non dire gatto se non l'hai nel sacco | a man proudly shows a tied sack to his friends while the cat sneaks away through a hole in the bottom | Non cantare vittoria prima del tempo.
+g | Can che abbaia non morde | a huge barking dog has no teeth at all, and a small child calmly pats its nose | Chi minaccia molto di solito non agisce.
+g | Non svegliare il can che dorme | a grinning man tickles the nose of an enormous sleeping mastiff with a feather while his friends run away | Non provocare chi per ora sta tranquillo.
+g | Il lupo perde il pelo ma non il vizio | a bald pink wolf with heaps of fallen fur around it creeps toward a sheep with a fork in its paw | Le cattive abitudini non si perdono mai.
+g | In bocca al lupo | a cheerful traveller with a bundle sits inside the wide open mouth of a giant wolf and waves goodbye | Augurio di buona fortuna.
+g | Avere una fame da lupo | a man with a wolf's head sits at a table and gulps a whole string of sausages, a knife and fork in his fists | Avere moltissima fame.
+g | Chi pecora si fa, il lupo se la mangia | a timid man in a sheep's fleece kneels on all fours while a wolf ties a napkin round its own neck | Chi è troppo debole viene sopraffatto dai prepotenti.
+g | Troppi cuochi guastano la cucina | seven cooks throw salt at once into one pot that boils over, a hungry guest holds his nose | Se comandano in troppi, il lavoro riesce male.
+g | L'abito non fa il monaco | a fox in a brown hooded habit folds its paws, its bushy tail and a stolen hen stick out from under the cloth | Non bisogna giudicare dalle apparenze.
+g | Chi la fa l'aspetti | a boy empties a bucket of water over a friend while another bucket tips over his own head from behind | Chi fa un torto deve aspettarsi la risposta.
+g | Chi troppo vuole nulla stringe | a greedy man hugs far too many melons and they all roll out of his arms and smash | Chi vuole troppo finisce con niente.
+g | Una mano lava l'altra | two merchants at one basin each soap the other man's hand and wink | Ci si aiuta a vicenda per interesse.
+g | Avere le mani bucate | a rich young man holds up his palms with round holes in them, and gold coins fall through onto the ground | Spendere troppo e senza controllo.
+g | Avere il braccino corto | a rich man with one tiny short arm cannot reach the purse on his belt while an innkeeper waits with open hand | Essere molto avari.
+g | Costare un occhio della testa | a buyer hands a big glass eye to a cloth merchant for a hat, one of his own eyes is covered by a patch | Costare moltissimo.
+g | Avere gli occhi più grandi della pancia | a thin man with eyes as big as plates sits before a mountain of food and cannot take one more bite | Prendere più cibo di quanto si può mangiare.
+g | Avere le mani in pasta | a well dressed man stands with both arms sunk to the elbows in a giant lump of dough and whispers with officials | Essere ben introdotti in un affare.
+g | Cercare il pelo nell'uovo | a man studies a peeled egg with a huge magnifying lens and tweezers, a pile of rejected eggs beside him | Essere pignoli fino all'eccesso.
+g | Meglio un uovo oggi che una gallina domani | a man happily hugs one egg while another man sits by an empty nest with a plate and waits for a hen | Meglio poco e certo che molto e incerto.
+g | Rompere le uova nel paniere | a clumsy man sits down on a woman's basket full of eggs, yolk runs out and she throws up her hands | Rovinare i piani di qualcuno.
+g | Camminare sulle uova | a nervous man in stockings walks on tiptoe over a long carpet of eggs with his arms spread | Muoversi con estrema prudenza.
+g | Gallina vecchia fa buon brodo | an old hen with spectacles and a shawl stirs a steaming pot of broth and proud diners hold out their bowls | L'età porta esperienza e qualità.
+g | Andare a letto con le galline | a man in a nightcap lies under one blanket in a row with six sleepy hens while the sun is still up | Andare a dormire molto presto.
+g | Essere come un pulcino nella stoppa | a small chick is hopelessly tangled in a big heap of flax fibre beside a spinner's distaff | Essere impacciati e non sapersela cavare.
+g | Quando il gatto non c'è i topi ballano | mice in tiny jackets dance in a ring on a kitchen table, behind them the cat leaves with a travel bundle | Senza controllo ognuno fa quello che vuole.
+g | Avere altre gatte da pelare | a tired man holds a comb and shears before a long queue of furious hairy cats and waves a visitor away | Avere già altri problemi da risolvere.
+g | La gatta frettolosa fece i gattini ciechi | a cat in running shoes rushes past while her kittens with blindfolds bump into one another behind her | Le cose fatte in fretta riescono male.
+g | Tanto va la gatta al lardo che ci lascia lo zampino | a cat has one paw caught in a wooden trap beside a big slab of lard and howls | Chi rischia troppo spesso alla fine paga.
+g | Essere quattro gatti | exactly four bored cats sit on long rows of empty benches before a puzzled musician | Essere pochissime persone.
+g | Fare la gatta morta | a cat lies stiff on its back with its tongue out and one eye open while trusting mice bring flowers | Fingersi innocui per ottenere qualcosa.
+g | Chiudere la stalla quando i buoi sono scappati | a farmer bolts the door of an empty barn with a big key while two white oxen trot off behind his back | Prendere provvedimenti quando è troppo tardi.
+g | Mettere il carro davanti ai buoi | a hay cart stands in front of two puzzled white oxen that push it with their foreheads, the driver scratches his head | Fare le cose nell'ordine sbagliato.
+g | Tagliare la testa al toro | two quarrelling men watch a carpenter saw the head off a big wooden statue of a bull | Risolvere una questione in modo netto.
+g | Prendere il toro per le corna | a small determined woman grips a huge snorting bull by both horns and stops it | Affrontare un problema con decisione.
+g | Chi lava la testa all'asino perde il ranno e il sapone | a man scrubs the soapy head of a bored donkey in a tub, the lye bucket and the soap are used up | Aiutare chi non vuole è tempo perso.
+g | Raglio d'asino non sale al cielo | a donkey brays upward with all its strength, but the sounds fall back as pebbles on its own head | Le parole degli sciocchi non hanno peso.
+g | Lega l'asino dove vuole il padrone | a servant ties a donkey to the top of a tall ladder as his stern master points up there | Conviene obbedire anche agli ordini strani.
+g | Qui casca l'asino | a donkey in a scholar's gown trips over a single small stone and falls flat before a board of judges | Ecco il punto dove emerge la difficoltà.
+g | Gettare le perle ai porci | a lady throws strings of pearls from a jewel box into a trough where pigs sniff and turn away | Dare cose preziose a chi non le apprezza.
+g | Fare il passo più lungo della gamba | a man with short legs does an impossible wide split across a ditch and his breeches rip at the knee | Tentare qualcosa oltre le proprie possibilità.
+g | Darsi la zappa sui piedi | a peasant hops on one leg and holds his swollen toe, his own hoe stands on his other wooden clog | Danneggiarsi da soli.
+g | Avere il coltello dalla parte del manico | at a big cheese one smug man holds a knife by its handle, his rival grips only the padded blade end | Essere in posizione di vantaggio.
+g | Nella botte piccola c'è il vino buono | drinkers ignore a row of giant barrels and queue at one tiny barrel with a golden tap | Le cose piccole possono valere molto.
+g | Dare un colpo al cerchio e uno alla botte | a cooper with two hammers strikes the iron hoop and the barrel at once, two customers both nod | Cercare di accontentare entrambe le parti.
+g | Essere in una botte di ferro | a calm man sits with a cup inside an iron barrel while stones and arrows bounce off it | Sentirsi completamente al sicuro.
+g | Reggere il moccolo | an embarrassed man holds a dripping candle stub between a couple who gaze at each other on a bench | Essere di troppo tra due innamorati.
+g | Avere sale in zucca | a wise old man has a pumpkin for a hat and a cook spoons white salt into it, onlookers nod with respect | Essere una persona assennata.
+g | Essere una buona forchetta | a big wooden fork as tall as a man, with a happy round face, eats a mountain of tagliatelle at a table | Mangiare molto e con gusto.
+g | Rendere pan per focaccia | one woman hits a man with a flat focaccia and he swings a long loaf of bread back at her | Rispondere a un torto con un altro torto.
+g | Dire pane al pane e vino al vino | a plain peasant points with one hand at a loaf and with the other at a wine flask, courtiers cover their ears | Parlare in modo chiaro e diretto.
+g | Non tutte le ciambelle riescono col buco | a baker shows a tray of ring cakes and looks sadly at the one that is a solid lump without a hole | Non tutto riesce come si vorrebbe.
+g | Finire a tarallucci e vino | two enemies with dropped cudgels hug at a table with a basket of small ring biscuits and a flask of wine | Un litigio che finisce in modo amichevole.
+g | Se non è zuppa è pan bagnato | a cook offers a bowl of soup in one hand and a dripping piece of bread in the other to an unimpressed guest | Sono due cose praticamente uguali.
+g | Cavolo riscaldato non fu mai buono | a man serves a woman a steaming old cabbage on a plate with a bow, she pushes it away and holds her nose | Riprendere una vecchia relazione non funziona.
+g | Salvare capra e cavoli | a man carries a goat on his shoulders and holds a basket of cabbages high out of reach of its mouth | Risolvere tutto senza sacrificare niente.
+g | Avere il prosciutto sugli occhi | a man walks with a slice of ham over each eye and does not see a thief who takes his purse | Non vedere ciò che è evidente.
+g | Cercare un ago in un pagliaio | a man on his knees combs a giant haystack straw by straw with a candle in his hand | Cercare qualcosa quasi impossibile da trovare.
+g | Mangiare la foglia | a sharp-eyed man chews a big fig leaf and looks sideways at a swindler with a tray of fake jewels | Capire subito l'inganno.
+g | Cadere dalla padella nella brace | a fish with a frightened face jumps out of a giant frying pan and lands on glowing coals | Passare da una situazione brutta a una peggiore.
+g | Battere il ferro finché è caldo | a blacksmith hammers a glowing horseshoe in a frenzy while his apprentice holds an hourglass | Bisogna agire al momento giusto.
+g | Gettare olio sul fuoco | a man empties an oil jug on a bonfire that burns between two men who shout at each other | Peggiorare una lite o una tensione.
+g | Mettere la mano sul fuoco | a confident man holds his flat hand over a brazier and with the other hand points at his honest friend | Essere sicurissimi di qualcosa o qualcuno.
+g | Mettere troppa carne al fuoco | a desperate cook tries to turn ten spits of meat at once over one small fire and all begins to smoke | Iniziare troppe cose insieme.
+g | Le bugie hanno le gambe corte | a boaster with tiny short legs runs away and an old woman catches him by the collar in two steps | Le menzogne si scoprono presto.
+g | Ride bene chi ride ultimo | three laughing men have fallen into a mud puddle, and an old man on a dry stone now laughs at them | Conta solo il risultato finale.
+g | Ambasciator non porta pena | a trembling messenger points at a sealed scroll and then at himself with a shrug before an angry lord | Chi riferisce un messaggio non ne ha colpa.
+g | L'ospite è come il pesce, dopo tre giorni puzza | a guest with a big fish's head lounges in an armchair, and his hosts pinch their noses | Chi resta ospite troppo a lungo dà fastidio.
+g | Chi trova un amico trova un tesoro | a man with a spade opens a treasure chest and his best friend sits up in it with open arms among gold coins | Un vero amico è preziosissimo.
+g | Meglio soli che male accompagnati | a contented man eats alone at a tiny table with his back to a noisy table where rascals throw food | Meglio la solitudine di una cattiva compagnia.
+g | Una mela al giorno leva il medico di torno | a rosy old woman throws an apple at a doctor with a black bag and he runs away | Mangiare frutta mantiene sani.
+g | Una mela marcia ne guasta cento | one brown apple with a wicked face coughs in a basket and the red apples around it turn spotted | Un cattivo esempio rovina tutto il gruppo.
+g | Attaccare bottone | a chatterbox sews a huge button onto the coat of a trapped passer-by who tries to pull away | Trattenere qualcuno con chiacchiere.
+g | Avere un diavolo per capello | a furious woman's hair stands on end and a tiny red devil swings from each lock | Essere molto arrabbiati.
+g | Il diavolo fa le pentole ma non i coperchi | a red devil at a potter's stall searches in panic for lids while steam and secrets in the shape of mice escape from his pots | Le malefatte prima o poi si scoprono.
+g | Piangere sul latte versato | a man kneels and sobs over a white puddle beside an overturned milk pail as a cat licks it up | È inutile disperarsi per ciò che è successo.
+g | Fare orecchie da mercante | a cloth merchant with huge ears stuffs wool into them while a poor customer begs | Fingere di non sentire.
+g | Avere la coda di paglia | a nervous man has a long straw tail under his cloak and pulls it away from a candle | Sentirsi colpevoli e quindi sospettosi.
+g | Tirare la cinghia | a thin man pulls his belt so tight that his waist is as narrow as a wrist, an empty plate before him | Fare economia e rinunciare a molto.
+g | Non vendere la pelle dell'orso prima di averlo ucciso | two hunters take coins from a furrier while the live bear stands behind them with crossed arms | Non contare su ciò che non hai ancora.
+g | Menare il can per l'aia | a man leads a dizzy dog on a rope round and round a threshing floor, and a waiting creditor yawns | Tirare in lungo per non concludere.
+g | Perdere le staffe | a red-faced rider kicks in the air above his horse as both stirrups fly off | Perdere la pazienza.
+g | Non si può cavare sangue da una rapa | a tax collector squeezes a white turnip with both hands over an empty cup, and nothing comes out | Non si ottiene niente da chi non ha niente.
+g | Il gioco non vale la candela | two card players argue over one tiny coin while a big expensive candle burns down beside them | Il risultato non ripaga la fatica.
+g | Sfortunato al gioco, fortunato in amore | a man throws down losing cards at a table and a pretty girl puts a flower wreath on his head | Chi perde alle carte si consola in amore.
+g | Non è tutto oro quello che luccica | a man bites a shiny golden goblet and yellow paint peels off to show grey tin, the seller slips away | Le apparenze possono ingannare.
+g | Chi va piano va sano e va lontano | an old man on a big tortoise passes calmly by a fast rider whose horse has thrown him in a bush | Con calma si arriva meglio alla meta.
+g | Avere grilli per la testa | a dreamy youth has large green crickets that hop and fiddle in his hair, his mother sighs | Avere idee strane e poco realistiche.
+g | Sputare il rospo | a man with bulging cheeks lets a big green toad jump out of his mouth before relieved listeners | Dire finalmente ciò che si teneva nascosto.
+g | Avere la lingua lunga | a gossip's enormous tongue rolls down to the ground like a red carpet and a chicken walks on it | Parlare troppo e a sproposito.
+g | Non avere peli sulla lingua | a bold woman sticks out a clean tongue at a judge while a barber beside her puts his razor away | Parlare con assoluta franchezza.
+g | La lingua batte dove il dente duole | a man with a cloth tied round his swollen jaw pokes his tongue at one huge sore tooth | Si torna sempre a parlare dei propri problemi.
+g | Avere la puzza sotto il naso | a haughty lady walks with her nose in the air and a smelly cheese balanced on her upper lip | Essere snob e altezzosi.
+g | Restare con un pugno di mosche | a disappointed man opens his fist and only flies buzz out of it, a rival leaves with the money bag | Ritrovarsi senza niente in mano.
+g | Prendere lucciole per lanterne | a man in a dark archway tries to hang a glowing firefly on a lantern hook | Confondere una cosa con un'altra.
+g | Essere nato con la camicia | a midwife holds up a laughing swaddled baby that already wears a fine lace shirt and a tiny crown of clover | Essere molto fortunati.
+g | Sudare sette camicie | a man who pushes a boulder wears a wet shirt, and six more soaked shirts hang on a line behind him | Fare una fatica enorme.
+g | Tutti i nodi vengono al pettine | a woman pulls a giant comb through a man's long beard and it sticks at a row of big knots | I problemi nascosti prima o poi emergono.
+g | Predicare bene e razzolare male | an orator on a barrel lifts a finger in noble advice while his chicken feet scratch in the dirt for stolen corn | Dare buoni consigli e non seguirli.
+g | Chi rompe paga e i cocci sono suoi | a man with a goose under his arm pays a potter and leaves with an armful of broken pot pieces | Chi fa un danno deve rimediare.
+g | Prendere per il naso | a sly boy leads a grown man by a string tied to his long nose | Ingannare e prendere in giro qualcuno.
+g | Mettere la pulce nell'orecchio | a whispering gossip places a giant flea with tweezers in the ear of a worried husband | Far nascere un dubbio in qualcuno.
+g | Essere come pane e cacio | a round loaf and a wheel of cheese with happy faces walk arm in arm on little legs | Andare molto d'accordo.
+g | Al contadino non far sapere quanto è buono il formaggio con le pere | a landowner hides a plate of cheese and pears behind his back as a curious peasant sniffs the air | Chi ha un privilegio preferisce tenerlo nascosto.
+g | Chi fa da sé fa per tre | one busy man with six arms saws, hammers and paints while three idle helpers sleep on a bench | Il lavoro fatto da soli rende di più.
+g | L'occasione fa l'uomo ladro | a respectable man reaches for a ham on an unguarded stall while the butcher sleeps on his stool | Le circostanze favorevoli spingono a sbagliare.
+g | Tra moglie e marito non mettere il dito | a meddler yells with his finger pinched between the foreheads of a quarrelling husband and wife | Non bisogna intromettersi nelle liti di coppia.
+g | Pestare l'acqua nel mortaio | a sweating man pounds water in a big stone mortar and it splashes in his face | Fare una fatica del tutto inutile.
+g | Perdersi in un bicchier d'acqua | a tiny frightened man swims and calls for help inside a giant drinking glass on a table | Agitarsi per una difficoltà minima.
+g | L'appetito vien mangiando | a man who was already full loosens his belt and reaches for a fifth plate, empty dishes tower beside him | Più si ha, più si desidera.
+r | Prendere due piccioni con una fava | a boy on a tiled roof holds out one broad bean on a string and two pigeons bite both ends of it | Ottenere due risultati con una sola azione.
+r | Anche i muri hanno orecchie | two whispering men lean on a house wall from which big stone ears grow between the windows | Qualcuno può sempre ascoltare di nascosto.
+r | Buttare i soldi dalla finestra | a laughing man shovels gold coins out of an upper window and people below catch them in hats | Spendere denaro in modo inutile.
+r | O mangi questa minestra o salti dalla finestra | a stern wife in an upper window holds out a bowl of soup and her husband sits with one leg over the sill | Bisogna accettare l'unica scelta possibile.
+r | Troppi galli a cantar non fa mai giorno | six roosters on a roof ridge crow at one another while a man in a nightcap yawns at a dark window | Se comandano in troppi, non si decide mai.
+r | Chi ha tetti di vetro non tiri sassi al vicino | a man on a cracked glass roof throws a stone at the next house, his neighbour lifts a bigger stone | Chi ha difetti non deve criticare gli altri.
+r | Far ridere i polli | a row of hens on a roof roll on their backs with laughter at a pompous man who poses on a balcony | Essere davvero ridicoli.
+r | Stare alla finestra | a man leans on a cushion at his window with a bowl of cherries and watches neighbours fight a chimney fire | Guardare senza intervenire.
+r | Arrampicarsi sugli specchi | a sweating man tries to climb a giant mirror fixed to a house wall and slides down it | Difendere con scuse deboli una tesi insostenibile.
+r | Di notte tutti i gatti sono bigi | in the dark shade of a roof loggia a man with a lamp stares at a row of identical grey cats | Al buio non si vedono le differenze.
+r | Chiodo scaccia chiodo | a man on a ladder hammers a new nail into a wall and an old bent nail shoots out of the other side | Una nuova passione fa dimenticare la vecchia.
+r | Chiusa una porta, si apre un portone | a man is pushed from a tiny shut door on a terrace as an enormous gate beside it opens with golden light | Dopo una delusione arriva un'occasione migliore.
+w | Chi dorme non piglia pesci | a fisherman snores in his boat with a slack line while fish leap and dance around him | Chi è pigro non ottiene niente.
+w | Tirare l'acqua al proprio mulino | a miller drags the whole stream like a blue blanket on a rope toward his own small mill wheel | Fare solo il proprio interesse.
+w | Fare un buco nell'acqua | a man with a carpenter's drill bores a round hole in the surface of the water and looks disappointed | Fallire completamente un tentativo.
+w | Tirare i remi in barca | an old rower lays both oars inside his boat and leans back with folded hands as the boat drifts | Smettere di impegnarsi e ritirarsi.
+w | L'acqua cheta rovina i ponti | a stone bridge crumbles over perfectly smooth water with a sly smiling face, a man on the bridge clings to a stone | Chi sembra tranquillo può fare grossi danni.
+w | Sentirsi un pesce fuor d'acqua | a large fish in a hat and boots stands on the quay among elegant guests and looks lost | Sentirsi a disagio in un ambiente estraneo.
+w | Il pesce grosso mangia il pesce piccolo | a row of ever larger fish at the surface, each with its mouth open round the tail of the next smaller one | I potenti si impongono sui deboli.
+w | Tra il dire e il fare c'è di mezzo il mare | a boaster on one shore points across a wide strip of water to unused tools and a half-built house | Parlare è facile, realizzare è difficile.
+w | Essere sulla stessa barca | a rich man, a peasant, a goat and a cook sit squeezed in one leaking boat and all bail water together | Trovarsi nella stessa situazione difficile.
+w | Avere l'acqua alla gola | a man stands in water up to his chin and holds a bundle of unpaid bills above his head | Essere in grave difficoltà, senza tempo.
+w | Portare l'acqua al mare | a sweating man empties two buckets on a yoke into the wide bay and goes back for more | Fare una cosa del tutto inutile.
+w | Non sapere che pesci pigliare | a confused fisherman on the bank scratches his head between three nets full of quite different fish | Non sapere quale decisione prendere.
+f | Chi semina vento raccoglie tempesta | a farmer sows little puffs of wind from a sack in a field and behind him a whirlwind lifts his hat | Chi provoca il male ne subisce le conseguenze.
+f | L'erba del vicino è sempre più verde | a man on dry yellow grass leans over a hedge and stares with envy at his neighbour's bright green meadow | Ci sembra sempre migliore ciò che hanno gli altri.
+f | Fare di tutta l'erba un fascio | a farmer ties grass, thistles, flowers and a surprised rabbit into one giant sheaf | Giudicare tutti allo stesso modo.
+f | Campa cavallo che l'erba cresce | a bony horse with a bib and a fork stares at one tiny blade of grass on a bare field | Bisognerà aspettare ancora moltissimo.
+f | Se son rose fioriranno | a gardener sits on a stool with a watering can and a patient smile before a bush of closed buds | Solo il tempo dirà come andrà a finire.
+f | Non c'è rosa senza spine | a man in love pulls back his pricked finger from a giant red rose with thorns as long as knives | Ogni cosa bella ha un lato spiacevole.
+f | La montagna ha partorito un topolino | a crowd with drums waits before a rumbling hill, and one tiny mouse walks out of a crack in it | Grandi attese, risultato minimo.
+f | Darsi alla macchia | a man with a sack hides in a thick bush with only his eyes and shoes in view as two guards walk past | Nascondersi per sfuggire a qualcuno.
+f | Tutte le strade portano a Roma | travellers on five winding roads over the hills all meet at the same small gate with a domed city behind it | Si può arrivare allo stesso scopo in modi diversi.
+f | Gridare al lupo | a shepherd boy shouts through his hands and laughs while bored farmers turn away, a real wolf sits behind him | Lanciare falsi allarmi.
+k | Una rondine non fa primavera | one lonely swallow in a scarf flies through falling snowflakes over a man in summer clothes | Un solo segno non basta per trarre conclusioni.
+k | Cielo a pecorelle, acqua a catinelle | small clouds shaped like woolly sheep fill the sky and pour water down from wash basins | Le nuvole a fiocchi annunciano la pioggia.
+k | Il mattino ha l'oro in bocca | a rising sun with a round face holds gold coins between its teeth and drops them to a man up early | Chi si alza presto combina di più.
+k | Fare castelli in aria | a man on a cloud lays the last brick on a small castle that floats with no ground under it | Fare progetti impossibili da realizzare.
+k | Avere la testa fra le nuvole | a very tall thin man has his head inside a small white cloud and birds sit on his shoulders | Essere sempre distratti.
